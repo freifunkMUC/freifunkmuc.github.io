@@ -45,10 +45,12 @@ Alle Communitys mit Parker:
 | München | `muenchen.freifunk.net/<Domäne>` | `muenchen.freifunk.net` | `muenchen.freifunk.net/encrypted` |
 | Donau-Ries | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries/encrypted` |
 | Wertingen | `wertingen.freifunk.net` | `wertingen.freifunk.net` | `wertingen.freifunk.net/encrypted` |
-| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | keine |
-| Bachtal | `@Bachtal` | `@Bachtal` | keine |
+| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de/enc` ¹ |
+| Bachtal | `@Bachtal` | `@Bachtal` | `@Bachtal/encrypted` ¹ |
 
 In Donau-Ries werden die 3 Domänen (Mitte, Nordwest, Süd) eine Domäne. In Wertingen werden die 2 Domänen (City, Events) eine Domäne.
+
+¹ Neu ab parker-next3 und im nächsten Parker-Release. In parker12 ist sie noch nicht. Damit hat jede Domäne eine verschlüsselte SSID. Dillingen nutzt `/enc` statt `/encrypted`. Der Grund: Eine SSID hat höchstens 32 Bytes. `freifunk-dillingen-donau.de/encrypted` hat 37 Bytes.
 
 ## Neues Mesh: `ffmuc-mesh`
 
@@ -151,10 +153,12 @@ All communities with Parker:
 | Munich | `muenchen.freifunk.net/<domain>` | `muenchen.freifunk.net` | `muenchen.freifunk.net/encrypted` |
 | Donau-Ries | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries/encrypted` |
 | Wertingen | `wertingen.freifunk.net` | `wertingen.freifunk.net` | `wertingen.freifunk.net/encrypted` |
-| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | none |
-| Bachtal | `@Bachtal` | `@Bachtal` | none |
+| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de/enc` ¹ |
+| Bachtal | `@Bachtal` | `@Bachtal` | `@Bachtal/encrypted` ¹ |
 
 In Donau-Ries, the 3 domains (Mitte, Nordwest, Süd) become one domain. In Wertingen, the 2 domains (City, Events) become one domain.
+
+¹ New in parker-next3 and in the next Parker release. It is not in parker12. With this, every domain has an encrypted SSID. Dillingen uses `/enc`, not `/encrypted`. The reason: an SSID has a maximum of 32 bytes. `freifunk-dillingen-donau.de/encrypted` has 37 bytes.
 
 ## New mesh: `ffmuc-mesh`
 
@@ -257,10 +261,12 @@ Toutes les communautés avec Parker :
 | Munich | `muenchen.freifunk.net/<domaine>` | `muenchen.freifunk.net` | `muenchen.freifunk.net/encrypted` |
 | Donau-Ries | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries/encrypted` |
 | Wertingen | `wertingen.freifunk.net` | `wertingen.freifunk.net` | `wertingen.freifunk.net/encrypted` |
-| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | aucun |
-| Bachtal | `@Bachtal` | `@Bachtal` | aucun |
+| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de/enc` ¹ |
+| Bachtal | `@Bachtal` | `@Bachtal` | `@Bachtal/encrypted` ¹ |
 
 À Donau-Ries, les 3 domaines (Mitte, Nordwest, Süd) deviennent un seul domaine. À Wertingen, les 2 domaines (City, Events) deviennent un seul domaine.
+
+¹ Nouveau à partir de parker-next3 et dans la prochaine version de Parker. Il n'est pas encore dans parker12. Ainsi, chaque domaine a un SSID chiffré. Dillingen utilise `/enc` et pas `/encrypted`. La raison : un SSID a 32 octets au maximum. `freifunk-dillingen-donau.de/encrypted` a 37 octets.
 
 ## Nouveau mesh : `ffmuc-mesh`
 
@@ -363,10 +369,12 @@ Todas las comunidades con Parker:
 | Múnich | `muenchen.freifunk.net/<dominio>` | `muenchen.freifunk.net` | `muenchen.freifunk.net/encrypted` |
 | Donau-Ries | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries/encrypted` |
 | Wertingen | `wertingen.freifunk.net` | `wertingen.freifunk.net` | `wertingen.freifunk.net/encrypted` |
-| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | ninguno |
-| Bachtal | `@Bachtal` | `@Bachtal` | ninguno |
+| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de/enc` ¹ |
+| Bachtal | `@Bachtal` | `@Bachtal` | `@Bachtal/encrypted` ¹ |
 
 En Donau-Ries, los 3 dominios (Mitte, Nordwest, Süd) pasan a ser un solo dominio. En Wertingen, los 2 dominios (City, Events) pasan a ser un solo dominio.
+
+¹ Nuevo a partir de parker-next3 y en la próxima versión de Parker. Todavía no está en parker12. Así, cada dominio tiene un SSID cifrado. Dillingen usa `/enc` y no `/encrypted`. El motivo: un SSID tiene 32 bytes como máximo. `freifunk-dillingen-donau.de/encrypted` tiene 37 bytes.
 
 ## Nuevo mesh: `ffmuc-mesh`
 
@@ -469,10 +477,12 @@ De las líneas de wgkex, +10.048 vienen de [wgkex#323](https://github.com/freifu
 | Мюнхен | `muenchen.freifunk.net/<домен>` | `muenchen.freifunk.net` | `muenchen.freifunk.net/encrypted` |
 | Donau-Ries | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries/encrypted` |
 | Wertingen | `wertingen.freifunk.net` | `wertingen.freifunk.net` | `wertingen.freifunk.net/encrypted` |
-| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | немає |
-| Bachtal | `@Bachtal` | `@Bachtal` | немає |
+| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de/enc` ¹ |
+| Bachtal | `@Bachtal` | `@Bachtal` | `@Bachtal/encrypted` ¹ |
 
 У Donau-Ries 3 домени (Mitte, Nordwest, Süd) стають одним доменом. У Wertingen 2 домени (City, Events) стають одним доменом.
+
+¹ Нове з parker-next3 і в наступному релізі Parker. У parker12 цього ще немає. Тепер кожен домен має зашифрований SSID. Dillingen використовує `/enc`, а не `/encrypted`. Причина: SSID має не більше 32 байтів. `freifunk-dillingen-donau.de/encrypted` має 37 байтів.
 
 ## Новий mesh: `ffmuc-mesh`
 
