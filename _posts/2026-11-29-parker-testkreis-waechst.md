@@ -1,6 +1,6 @@
 ---
 layout: posts
-title: "Parker: Der Testkreis wächst. Neue SSID, neues Mesh, ein VPN-Port"
+title: "Parker: Der Testkreis wächst. Alte SSID, neues Mesh, ein VPN-Port"
 date: 2026-11-29 10:00:00 +0100
 categories: freifunkmuc firmware
 translations: [en, fr, es, ua]
@@ -8,7 +8,7 @@ translations: [en, fr, es, ua]
 
 <section data-lang="de" class="language-content active" markdown="1">
 
-**Kurz gesagt:** Parker hat jetzt eine releasefähige Version: **v2026.11.2-parker12**. Darum machen wir den Testkreis größer. Einige Knoten mit der alten Firmware bekommen Parker jetzt automatisch. Das passiert in Gruppen. Mit Parker ändern sich die **Münchner SSID**, die **Mesh-ID** und der **VPN-Port**. Lies diesen Beitrag, bevor du Knoten von Hand aktualisierst.
+**Kurz gesagt:** Parker hat jetzt eine releasefähige Version: **v2026.11.2-parker12**. Darum machen wir den Testkreis größer. Einige Knoten mit der alten Firmware bekommen Parker jetzt automatisch. Das passiert in Gruppen. Mit Parker bekommt München seine alte SSID **`muenchen.freifunk.net`** zurück. Die **Mesh-ID** und der **VPN-Port** ändern sich. Lies diesen Beitrag, bevor du Knoten von Hand aktualisierst.
 
 Frühere Beiträge: [Parker: experimentelle Tests]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker wird stabiler]({% post_url 2026-11-21-parker-stabiler %}) und [Parker nach dem Wochenende]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
@@ -28,15 +28,15 @@ Frühere Beiträge: [Parker: experimentelle Tests]({% post_url 2026-11-18-parker
 
 ## SSIDs: Zurück zu den Wurzeln
 
-Bisher hatte jede Münchner Domäne eine eigene SSID, zum Beispiel `muenchen.freifunk.net/muc_sued`. Mit Parker gibt es in München **eine SSID: `muenchen.freifunk.net`**. Dazu kommt die verschlüsselte SSID **`muenchen.freifunk.net/encrypted`**.
+Bis 2019 hatte München eine SSID: **`muenchen.freifunk.net`**. Im Juni 2019 haben wir das Netz in Segmente aufgeteilt. Jedes Segment hatte eigene IP-Adressen und bekam darum eine eigene SSID, zum Beispiel `muenchen.freifunk.net/muc_sued` ([Teil 1]({% post_url 2019-05-20-infrastruktur-reboot-teil1 %}), [Teil 2.0]({% post_url 2019-06-03-infrastruktur-reboot-teil2 %}), [Warum gibt es verschiedene SSIDs?]({% post_url 2019-07-02-verschiedene-ssids %})). Mit Parker hat München wieder nur eine Domäne. Darum geht München zurück zu seiner alten SSID **`muenchen.freifunk.net`**.
 
-**Zurück zu den Wurzeln:** Früher hatte München nur eine SSID: `muenchen.freifunk.net`. Am 20. Mai 2019 haben wir die Aufteilung in Segmente angekündigt ([Infrastruktur Reboot Teil 1]({% post_url 2019-05-20-infrastruktur-reboot-teil1 %})). Am 7. Juni 2019 sind alle Knoten in die Segmente gewechselt. Seitdem hatte jedes Segment eine eigene SSID ([Teil 2.0]({% post_url 2019-06-03-infrastruktur-reboot-teil2 %})). Der Grund: Jedes Segment hatte eigene IP-Adressen und einen eigenen DHCP-Server. Mit einer gemeinsamen SSID behielt ein Gerät nach dem Wechsel in ein anderes Segment seine alte IP-Adresse. Dann ging einige Minuten lang nichts ([Warum gibt es verschiedene SSIDs?]({% post_url 2019-07-02-verschiedene-ssids %})). Mit Parker hat München nur noch eine Domäne. Darum braucht München keine SSIDs pro Segment mehr.
+Neu ist nur die verschlüsselte SSID **`muenchen.freifunk.net/encrypted`**.
 
 Die anderen Communitys behalten ihre eigene SSID. Die Tabelle unten zeigt alle SSIDs.
 
 - Die 14 Münchner Domänen werden **eine Domäne**. Die alten Domänen-Codes funktionieren weiter. Du musst die Domäne nicht ändern.
 - Die verschlüsselte SSID nutzt **OWE**. Sie ist immer an und hat kein Passwort. Nur Router mit Unterstützung für MFP (Management Frame Protection) senden sie. Kleine Router senden nur die offene SSID.
-- In München ändert sich der Name der SSID. Geräte, die nur die alte SSID kennen, musst du **einmal neu verbinden**.
+- Geräte, die nur eine Segment-SSID wie `muenchen.freifunk.net/muc_sued` kennen, musst du **einmal neu verbinden**.
 
 Alle Communitys mit Parker:
 
@@ -112,9 +112,9 @@ Von den Zeilen in wgkex kommen +10.048 aus [wgkex#323](https://github.com/freifu
 
 <section data-lang="en" class="language-content" markdown="1">
 
-## Parker: the test circle grows. New SSID, new mesh, one VPN port
+## Parker: the test circle grows. Old SSID, new mesh, one VPN port
 
-**In short:** Parker now has a release-ready version: **v2026.11.2-parker12**. For this reason, we make the test circle larger. Some nodes with the old firmware now get Parker automatically. This happens in batches. With Parker, the **Munich SSID**, the **mesh ID** and the **VPN port** change. Read this post before you update nodes by hand.
+**In short:** Parker now has a release-ready version: **v2026.11.2-parker12**. For this reason, we make the test circle larger. Some nodes with the old firmware now get Parker automatically. This happens in batches. With Parker, Munich gets back its old SSID **`muenchen.freifunk.net`**. The **mesh ID** and the **VPN port** change. Read this post before you update nodes by hand.
 
 Earlier posts: [Parker: experimental tests]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker is getting more stable]({% post_url 2026-11-21-parker-stabiler %}) and [Parker after the weekend]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
@@ -134,15 +134,15 @@ Earlier posts: [Parker: experimental tests]({% post_url 2026-11-18-parker-experi
 
 ## SSIDs: back to the roots
 
-Until now, each Munich domain had its own SSID, for example `muenchen.freifunk.net/muc_sued`. With Parker, Munich has **one SSID: `muenchen.freifunk.net`**. There is also the encrypted SSID **`muenchen.freifunk.net/encrypted`**.
+Until 2019, Munich had one SSID: **`muenchen.freifunk.net`**. In June 2019, we split the network into segments. Each segment had its own IP addresses and for this reason got its own SSID, for example `muenchen.freifunk.net/muc_sued` ([Teil 1]({% post_url 2019-05-20-infrastruktur-reboot-teil1 %}), [Teil 2.0]({% post_url 2019-06-03-infrastruktur-reboot-teil2 %}), [Warum gibt es verschiedene SSIDs?]({% post_url 2019-07-02-verschiedene-ssids %})). With Parker, Munich has only one domain again. For this reason, Munich goes back to its old SSID **`muenchen.freifunk.net`**.
 
-**Back to the roots:** In the past, Munich had only one SSID: `muenchen.freifunk.net`. On 20 May 2019, we announced the split into segments ([Infrastruktur Reboot Teil 1]({% post_url 2019-05-20-infrastruktur-reboot-teil1 %})). On 7 June 2019, all nodes moved into the segments. Since then, each segment had its own SSID ([Teil 2.0]({% post_url 2019-06-03-infrastruktur-reboot-teil2 %})). The reason: each segment had its own IP addresses and its own DHCP server. With a shared SSID, a device kept its old IP address after it moved to a different segment. Then it did not work for some minutes ([Warum gibt es verschiedene SSIDs?]({% post_url 2019-07-02-verschiedene-ssids %})). With Parker, Munich has only one domain. For this reason, Munich does not need an SSID for each segment any more.
+The only new SSID is the encrypted SSID **`muenchen.freifunk.net/encrypted`**.
 
 The other communities keep their own SSID. The table below shows all SSIDs.
 
 - The 14 Munich domains become **one domain**. The old domain codes continue to work. You do not have to change the domain.
 - The encrypted SSID uses **OWE**. It is always on and has no password. Only routers that support MFP (Management Frame Protection) send it. Small routers send only the open SSID.
-- In Munich, the name of the SSID changes. Devices that know only the old SSID must **connect again once**.
+- Devices that know only a segment SSID such as `muenchen.freifunk.net/muc_sued` must **connect again once**.
 
 All communities with Parker:
 
@@ -218,9 +218,9 @@ Of the lines in wgkex, +10,048 come from [wgkex#323](https://github.com/freifunk
 
 <section data-lang="fr" class="language-content" markdown="1">
 
-## Parker : le cercle de test s'agrandit. Nouveau SSID, nouveau mesh, un seul port VPN
+## Parker : le cercle de test s'agrandit. Ancien SSID, nouveau mesh, un seul port VPN
 
-**En bref :** Parker a maintenant une version prête pour la publication : **v2026.11.2-parker12**. C'est pourquoi nous agrandissons le cercle de test. Certains nœuds avec l'ancien firmware reçoivent maintenant Parker automatiquement. Cela se fait par groupes. Avec Parker, le **SSID de Munich**, l'**ID mesh** et le **port VPN** changent. Lisez cet article avant de mettre à jour des nœuds à la main.
+**En bref :** Parker a maintenant une version prête pour la publication : **v2026.11.2-parker12**. C'est pourquoi nous agrandissons le cercle de test. Certains nœuds avec l'ancien firmware reçoivent maintenant Parker automatiquement. Cela se fait par groupes. Avec Parker, Munich retrouve son ancien SSID **`muenchen.freifunk.net`**. L'**ID mesh** et le **port VPN** changent. Lisez cet article avant de mettre à jour des nœuds à la main.
 
 Articles précédents : [Parker : tests expérimentaux]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker devient plus stable]({% post_url 2026-11-21-parker-stabiler %}) et [Parker après le week-end]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
@@ -240,15 +240,15 @@ Articles précédents : [Parker : tests expérimentaux]({% post_url 2026-11-18-p
 
 ## SSID : retour aux sources
 
-Avant, chaque domaine de Munich avait son propre SSID, par exemple `muenchen.freifunk.net/muc_sued`. Avec Parker, Munich a **un seul SSID : `muenchen.freifunk.net`**. Il y a aussi le SSID chiffré **`muenchen.freifunk.net/encrypted`**.
+Jusqu'en 2019, Munich avait un seul SSID : **`muenchen.freifunk.net`**. En juin 2019, nous avons divisé le réseau en segments. Chaque segment avait ses propres adresses IP et a donc reçu son propre SSID, par exemple `muenchen.freifunk.net/muc_sued` ([Teil 1]({% post_url 2019-05-20-infrastruktur-reboot-teil1 %}), [Teil 2.0]({% post_url 2019-06-03-infrastruktur-reboot-teil2 %}), [Warum gibt es verschiedene SSIDs?]({% post_url 2019-07-02-verschiedene-ssids %})). Avec Parker, Munich n'a de nouveau qu'un seul domaine. C'est pourquoi Munich revient à son ancien SSID **`muenchen.freifunk.net`**.
 
-**Retour aux sources :** Avant, Munich avait un seul SSID : `muenchen.freifunk.net`. Le 20 mai 2019, nous avons annoncé la division en segments ([Infrastruktur Reboot Teil 1]({% post_url 2019-05-20-infrastruktur-reboot-teil1 %})). Le 7 juin 2019, tous les nœuds sont passés dans les segments. Depuis, chaque segment avait son propre SSID ([Teil 2.0]({% post_url 2019-06-03-infrastruktur-reboot-teil2 %})). La raison : chaque segment avait ses propres adresses IP et son propre serveur DHCP. Avec un SSID commun, un appareil gardait son ancienne adresse IP après le passage dans un autre segment. Il ne fonctionnait alors pas pendant quelques minutes ([Warum gibt es verschiedene SSIDs?]({% post_url 2019-07-02-verschiedene-ssids %})). Avec Parker, Munich n'a plus qu'un seul domaine. C'est pourquoi Munich n'a plus besoin d'un SSID par segment.
+Le seul SSID nouveau est le SSID chiffré **`muenchen.freifunk.net/encrypted`**.
 
 Les autres communautés gardent leur propre SSID. Le tableau ci-dessous montre tous les SSID.
 
 - Les 14 domaines de Munich deviennent **un seul domaine**. Les anciens codes de domaine fonctionnent toujours. Vous n'avez pas à changer le domaine.
 - Le SSID chiffré utilise **OWE**. Il est toujours activé et n'a pas de mot de passe. Seuls les routeurs compatibles MFP (Management Frame Protection) l'émettent. Les petits routeurs émettent seulement le SSID ouvert.
-- À Munich, le nom du SSID change. Les appareils qui connaissent seulement l'ancien SSID doivent **se connecter à nouveau une fois**.
+- Les appareils qui connaissent seulement un SSID de segment comme `muenchen.freifunk.net/muc_sued` doivent **se connecter à nouveau une fois**.
 
 Toutes les communautés avec Parker :
 
@@ -324,9 +324,9 @@ Des lignes de wgkex, +10 048 viennent de [wgkex#323](https://github.com/freifunk
 
 <section data-lang="es" class="language-content" markdown="1">
 
-## Parker: el círculo de pruebas crece. Nuevo SSID, nuevo mesh, un solo puerto VPN
+## Parker: el círculo de pruebas crece. SSID de antes, nuevo mesh, un solo puerto VPN
 
-**En resumen:** Parker tiene ahora una versión lista para publicar: **v2026.11.2-parker12**. Por eso ampliamos el círculo de pruebas. Algunos nodos con el firmware antiguo reciben ahora Parker de forma automática. Esto ocurre por grupos. Con Parker cambian el **SSID de Múnich**, el **ID de mesh** y el **puerto VPN**. Lee este artículo antes de actualizar nodos a mano.
+**En resumen:** Parker tiene ahora una versión lista para publicar: **v2026.11.2-parker12**. Por eso ampliamos el círculo de pruebas. Algunos nodos con el firmware antiguo reciben ahora Parker de forma automática. Esto ocurre por grupos. Con Parker, Múnich recupera su SSID de antes: **`muenchen.freifunk.net`**. El **ID de mesh** y el **puerto VPN** cambian. Lee este artículo antes de actualizar nodos a mano.
 
 Artículos anteriores: [Parker: pruebas experimentales]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker es más estable]({% post_url 2026-11-21-parker-stabiler %}) y [Parker después del fin de semana]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
@@ -346,15 +346,15 @@ Artículos anteriores: [Parker: pruebas experimentales]({% post_url 2026-11-18-p
 
 ## SSID: vuelta a los orígenes
 
-Hasta ahora, cada dominio de Múnich tenía su propio SSID, por ejemplo `muenchen.freifunk.net/muc_sued`. Con Parker, Múnich tiene **un solo SSID: `muenchen.freifunk.net`**. Además está el SSID cifrado **`muenchen.freifunk.net/encrypted`**.
+Hasta 2019, Múnich tenía un solo SSID: **`muenchen.freifunk.net`**. En junio de 2019 dividimos la red en segmentos. Cada segmento tenía sus propias direcciones IP y por eso recibió su propio SSID, por ejemplo `muenchen.freifunk.net/muc_sued` ([Teil 1]({% post_url 2019-05-20-infrastruktur-reboot-teil1 %}), [Teil 2.0]({% post_url 2019-06-03-infrastruktur-reboot-teil2 %}), [Warum gibt es verschiedene SSIDs?]({% post_url 2019-07-02-verschiedene-ssids %})). Con Parker, Múnich vuelve a tener un solo dominio. Por eso Múnich vuelve a su SSID de antes: **`muenchen.freifunk.net`**.
 
-**Vuelta a los orígenes:** Antes, Múnich tenía un solo SSID: `muenchen.freifunk.net`. El 20 de mayo de 2019 anunciamos la división en segmentos ([Infrastruktur Reboot Teil 1]({% post_url 2019-05-20-infrastruktur-reboot-teil1 %})). El 7 de junio de 2019 todos los nodos pasaron a los segmentos. Desde entonces, cada segmento tenía su propio SSID ([Teil 2.0]({% post_url 2019-06-03-infrastruktur-reboot-teil2 %})). El motivo: cada segmento tenía sus propias direcciones IP y su propio servidor DHCP. Con un SSID común, un dispositivo mantenía su dirección IP antigua después de pasar a otro segmento. Entonces no funcionaba durante algunos minutos ([Warum gibt es verschiedene SSIDs?]({% post_url 2019-07-02-verschiedene-ssids %})). Con Parker, Múnich tiene un solo dominio. Por eso Múnich ya no necesita un SSID para cada segmento.
+El único SSID nuevo es el SSID cifrado **`muenchen.freifunk.net/encrypted`**.
 
 Las otras comunidades conservan su propio SSID. La tabla de abajo muestra todos los SSID.
 
 - Los 14 dominios de Múnich pasan a ser **un solo dominio**. Los códigos de dominio antiguos siguen funcionando. No tienes que cambiar el dominio.
 - El SSID cifrado usa **OWE**. Siempre está activado y no tiene contraseña. Solo los routers compatibles con MFP (Management Frame Protection) lo emiten. Los routers pequeños emiten solo el SSID abierto.
-- En Múnich, el nombre del SSID cambia. Los dispositivos que solo conocen el SSID antiguo deben **conectarse de nuevo una vez**.
+- Los dispositivos que solo conocen un SSID de segmento como `muenchen.freifunk.net/muc_sued` deben **conectarse de nuevo una vez**.
 
 Todas las comunidades con Parker:
 
@@ -430,9 +430,9 @@ De las líneas de wgkex, +10.048 vienen de [wgkex#323](https://github.com/freifu
 
 <section data-lang="ua" class="language-content" markdown="1">
 
-## Parker: коло тестування зростає. Новий SSID, новий mesh, один порт VPN
+## Parker: коло тестування зростає. Старий SSID, новий mesh, один порт VPN
 
-**Коротко:** Parker тепер має версію, готову до релізу: **v2026.11.2-parker12**. Тому ми розширюємо коло тестування. Деякі вузли зі старою прошивкою тепер отримують Parker автоматично. Це відбувається групами. З Parker змінюються **мюнхенський SSID**, **ID mesh** і **порт VPN**. Прочитайте цей допис, перш ніж оновлювати вузли вручну.
+**Коротко:** Parker тепер має версію, готову до релізу: **v2026.11.2-parker12**. Тому ми розширюємо коло тестування. Деякі вузли зі старою прошивкою тепер отримують Parker автоматично. Це відбувається групами. З Parker Мюнхен повертає свій старий SSID **`muenchen.freifunk.net`**. **ID mesh** і **порт VPN** змінюються. Прочитайте цей допис, перш ніж оновлювати вузли вручну.
 
 Попередні дописи: [Parker: експериментальні тести]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker стає стабільнішим]({% post_url 2026-11-21-parker-stabiler %}) і [Parker після вихідних]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
@@ -452,15 +452,15 @@ De las líneas de wgkex, +10.048 vienen de [wgkex#323](https://github.com/freifu
 
 ## SSID: назад до витоків
 
-Раніше кожен мюнхенський домен мав свій SSID, наприклад `muenchen.freifunk.net/muc_sued`. З Parker Мюнхен має **один SSID: `muenchen.freifunk.net`**. Також є зашифрований SSID **`muenchen.freifunk.net/encrypted`**.
+До 2019 року Мюнхен мав один SSID: **`muenchen.freifunk.net`**. У червні 2019 року ми поділили мережу на сегменти. Кожен сегмент мав свої IP-адреси і тому отримав свій SSID, наприклад `muenchen.freifunk.net/muc_sued` ([Teil 1]({% post_url 2019-05-20-infrastruktur-reboot-teil1 %}), [Teil 2.0]({% post_url 2019-06-03-infrastruktur-reboot-teil2 %}), [Warum gibt es verschiedene SSIDs?]({% post_url 2019-07-02-verschiedene-ssids %})). З Parker Мюнхен знову має лише один домен. Тому Мюнхен повертається до свого старого SSID **`muenchen.freifunk.net`**.
 
-**Назад до витоків:** Раніше Мюнхен мав лише один SSID: `muenchen.freifunk.net`. 20 травня 2019 року ми оголосили поділ на сегменти ([Infrastruktur Reboot Teil 1]({% post_url 2019-05-20-infrastruktur-reboot-teil1 %})). 7 червня 2019 року всі вузли перейшли в сегменти. Відтоді кожен сегмент мав свій SSID ([Teil 2.0]({% post_url 2019-06-03-infrastruktur-reboot-teil2 %})). Причина: кожен сегмент мав свої IP-адреси і свій DHCP-сервер. Зі спільним SSID пристрій після переходу в інший сегмент залишав стару IP-адресу. Тоді кілька хвилин нічого не працювало ([Warum gibt es verschiedene SSIDs?]({% post_url 2019-07-02-verschiedene-ssids %})). З Parker Мюнхен має лише один домен. Тому Мюнхену більше не потрібні окремі SSID для кожного сегмента.
+Новий лише зашифрований SSID **`muenchen.freifunk.net/encrypted`**.
 
 Інші спільноти зберігають свій власний SSID. Таблиця нижче показує всі SSID.
 
 - 14 мюнхенських доменів стають **одним доменом**. Старі коди доменів працюють далі. Змінювати домен не потрібно.
 - Зашифрований SSID використовує **OWE**. Він завжди увімкнений і не має пароля. Його передають лише роутери з підтримкою MFP (Management Frame Protection). Малі роутери передають лише відкритий SSID.
-- У Мюнхені назва SSID змінюється. Пристрої, які знають лише старий SSID, треба **один раз підключити знову**.
+- Пристрої, які знають лише SSID сегмента, наприклад `muenchen.freifunk.net/muc_sued`, треба **один раз підключити знову**.
 
 Усі спільноти з Parker:
 
