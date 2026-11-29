@@ -20,11 +20,11 @@ Frühere Beiträge: [Parker: experimentelle Tests]({% post_url 2026-11-18-parker
 - **Der Knoten behält seine Einstellungen:** Name, Standort, Kontakt, Domäne, Mesh-VPN an oder aus, Bandbreitenlimit und Mesh über Kabel. Er behält auch seinen WireGuard-Schlüssel.
 - **Du musst nichts tun.** Lass den Autoupdater an.
 
-## Normale Update-Kanäle
+## Normale Autoupdater-Branches
 
-- Parker nutzt jetzt die normalen Kanäle **stable**, **testing** und **experimental**. Der Autoupdater hat keinen eigenen Kanal `parker` mehr.
-- Knoten auf dem alten Kanal `parker` wechseln beim Update automatisch auf **experimental**.
-- Alle anderen Knoten behalten ihren Kanal.
+- Parker nutzt jetzt die normalen Branches `stable`, `testing` und `experimental`. Der Autoupdater hat keinen eigenen Branch `parker` mehr.
+- Knoten auf dem alten Branch `parker` wechseln beim Update automatisch auf den Branch `experimental`.
+- Alle anderen Knoten behalten ihren Branch.
 
 ## SSIDs: München hat nur noch eine SSID
 
@@ -124,11 +124,11 @@ Earlier posts: [Parker: experimental tests]({% post_url 2026-11-18-parker-experi
 - **The node keeps its settings:** name, location, contact, domain, mesh VPN on or off, bandwidth limit and mesh over cable. It also keeps its WireGuard key.
 - **You do not have to do anything.** Keep the autoupdater on.
 
-## Normal update channels
+## Normal autoupdater branches
 
-- Parker now uses the normal channels **stable**, **testing** and **experimental**. The autoupdater has no separate `parker` channel anymore.
-- Nodes on the old `parker` channel move to **experimental** automatically during the update.
-- All other nodes keep their channel.
+- Parker now uses the normal branches `stable`, `testing` and `experimental`. The autoupdater has no separate `parker` branch anymore.
+- Nodes on the old `parker` branch move to the `experimental` branch automatically during the update.
+- All other nodes keep their branch.
 
 ## SSIDs: Munich has only one SSID
 
@@ -228,11 +228,11 @@ Articles précédents : [Parker : tests expérimentaux]({% post_url 2026-11-18-p
 - **Le nœud garde ses réglages :** nom, position, contact, domaine, VPN mesh activé ou non, limite de bande passante et mesh par câble. Il garde aussi sa clé WireGuard.
 - **Vous n'avez rien à faire.** Laissez l'autoupdater activé.
 
-## Canaux de mise à jour normaux
+## Branches normales de l'autoupdater
 
-- Parker utilise maintenant les canaux normaux **stable**, **testing** et **experimental**. L'autoupdater n'a plus de canal `parker` séparé.
-- Les nœuds sur l'ancien canal `parker` passent automatiquement à **experimental** lors de la mise à jour.
-- Tous les autres nœuds gardent leur canal.
+- Parker utilise maintenant les branches normales `stable`, `testing` et `experimental`. L'autoupdater n'a plus de branche `parker` séparée.
+- Les nœuds sur l'ancienne branche `parker` passent automatiquement à la branche `experimental` lors de la mise à jour.
+- Tous les autres nœuds gardent leur branche.
 
 ## SSID : Munich n'a plus qu'un seul SSID
 
@@ -332,11 +332,11 @@ Artículos anteriores: [Parker: pruebas experimentales]({% post_url 2026-11-18-p
 - **El nodo conserva su configuración:** nombre, ubicación, contacto, dominio, VPN de mesh activada o no, límite de ancho de banda y mesh por cable. También conserva su clave WireGuard.
 - **No tienes que hacer nada.** Deja el autoupdater activado.
 
-## Canales de actualización normales
+## Ramas normales del autoupdater
 
-- Parker usa ahora los canales normales **stable**, **testing** y **experimental**. El autoupdater ya no tiene un canal `parker` propio.
-- Los nodos en el antiguo canal `parker` pasan automáticamente a **experimental** durante la actualización.
-- Todos los demás nodos conservan su canal.
+- Parker usa ahora las ramas normales `stable`, `testing` y `experimental`. El autoupdater ya no tiene una rama `parker` propia.
+- Los nodos en la antigua rama `parker` pasan automáticamente a la rama `experimental` durante la actualización.
+- Todos los demás nodos conservan su rama.
 
 ## SSID: Múnich tiene un solo SSID
 
@@ -436,11 +436,11 @@ De las líneas de wgkex, +10.048 vienen de [wgkex#323](https://github.com/freifu
 - **Вузол зберігає свої налаштування:** ім'я, місце, контакт, домен, mesh VPN увімкнений чи ні, обмеження швидкості і mesh через кабель. Він також зберігає свій ключ WireGuard.
 - **Вам нічого не треба робити.** Залиште autoupdater увімкненим.
 
-## Звичайні канали оновлень
+## Звичайні гілки autoupdater
 
-- Parker тепер використовує звичайні канали **stable**, **testing** і **experimental**. В autoupdater більше немає окремого каналу `parker`.
-- Вузли на старому каналі `parker` під час оновлення автоматично переходять на **experimental**.
-- Усі інші вузли залишаються на своєму каналі.
+- Parker тепер використовує звичайні гілки `stable`, `testing` і `experimental`. В autoupdater більше немає окремої гілки `parker`.
+- Вузли на старій гілці `parker` під час оновлення автоматично переходять на гілку `experimental`.
+- Усі інші вузли залишаються на своїй гілці.
 
 ## SSID: Мюнхен має лише один SSID
 
