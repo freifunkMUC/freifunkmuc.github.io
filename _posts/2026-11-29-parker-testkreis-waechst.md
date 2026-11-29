@@ -68,6 +68,34 @@ So findest du das Image: Öffne den Firmware-Selector auf [firmware.ffmuc.net](h
 - **Fritz!Box-Gastzugang:** Der Filter „alles außer Surfen und Mailen“ sperrt diesen Port. Entferne diese Option im Zugangsprofil „Gast“ (Internet → Filter → Zugangsprofile).
 - Mehr dazu steht in der [FAQ im Wiki](https://ffmuc.net/wiki/knb:faq).
 
+## So haben wir getestet
+
+Jede Änderung lief durch diese Tests, bevor sie in ein Release kam:
+
+- **Lab:** Virtuelle Parker-Knoten (QEMU) mit Client-VMs. Skripte führen die Tests jedes Mal gleich aus, zum Beispiel Update, Gateway-Wechsel und Offline-Fall.
+- **Multi-Site-Lab:** Zwei Standorte (München und Wien) mit eigenen Gateways und eigenen Brokern. Das Lab lief auf kurzlebigen Testmaschinen in Azure. Die Produktion war nie betroffen.
+- **Erst Lab, dann Release:** Wir bauen die Lab-Firmware aus lokalen Commits. Erst wenn alle Lab-Tests bestanden sind, pushen wir die Änderung und setzen die neue Version in site-ffm.
+- **CI:** Für jeden PR baut GitHub die Firmware für alle 33 Targets. Ein Release entsteht nur, wenn alle Builds erfolgreich sind. Die CI prüft auch den Lua- und Shell-Code (luacheck, ShellCheck). 6 Parker-Pakete haben eigene Testskripte.
+- **Monitoring:** Bei jeder Rollout-Gruppe haben wir die Knoten auf der [Karte](https://map-parker.ffmuc.net/) und in [Grafana](https://stats.ffmuc.net/) geprüft.
+
+## Parker in Zahlen
+
+Zeitraum: 17. bis 29. November 2026. Wir zählen nur gemergte PRs mit Parker-Bezug. Die Zeilen kommen aus der Statistik der PRs auf GitHub.
+
+- **12 Releases** in 11 Tagen: parker1 am 18. November bis parker12 am 28. November.
+- Dazu **2 Testversionen** auf Gluon v2026.1.x: parker-next1 und parker-next2.
+
+| Repository | PRs | Commits | Zeilen neu | Zeilen gelöscht |
+|---|--:|--:|--:|--:|
+| [site-ffm](https://github.com/freifunkMUC/site-ffm) | 13 | 144 | +1.329 | −4.842 |
+| [community-packages](https://github.com/freifunkMUC/community-packages) | 25 | 91 | +9.523 | −845 |
+| [ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) | 33 | 66 | +6.562 | −1.149 |
+| [wgkex](https://github.com/freifunkMUC/wgkex) | 8 | 114 | +11.527 | −285 |
+| [polld](https://github.com/freifunkMUC/polld) | 3 | 3 | +56 | −33 |
+| **Summe** | **82** | **418** | **+28.997** | **−7.154** |
+
+Von den Zeilen in wgkex kommen +10.048 aus [wgkex#323](https://github.com/freifunkMUC/wgkex/pull/323). Dieser PR bringt die ältere Parker-Arbeit in den Hauptzweig. Die Arbeit an Parker begann schon im Oktober 2024 ([site-ffm#501](https://github.com/freifunkMUC/site-ffm/pull/501)). Diese ältere Arbeit zählen wir hier nicht.
+
 ## Fragen und Fehler
 
 - **Chat:** [Projekt Parker - L3-routed APs](https://chat.ffmuc.net/freifunk/channels/projekt---l3-routed-aps)
@@ -76,7 +104,7 @@ So findest du das Image: Öffne den Firmware-Selector auf [firmware.ffmuc.net](h
 
 ## Danke
 
-**Danke an alle Tester und Knotenbetreiber.** Ohne euch wäre Parker nicht so weit!
+**Danke an alle Tester und Knotenbetreiber.** Am 18. November kam parker1 als experimentelle Firmware. 10 Tage später, am 28. November, war parker12 bereit für ein Release. Dazwischen lagen 12 Releases. Ihr habt jedes Release installiert, geprüft und Fehler gemeldet. Nur so ging es so schnell. Danke!
 
 </section>
 
@@ -144,6 +172,34 @@ How to find the image: Open the firmware selector on [firmware.ffmuc.net](https:
 - **Fritz!Box guest access:** The filter "alles außer Surfen und Mailen" (everything except surfing and email) blocks this port. Remove this option in the access profile "Gast" (Internet → Filter → Zugangsprofile).
 - For more information, see the [FAQ in the wiki](https://ffmuc.net/wiki/knb:faq) (German).
 
+## How we tested
+
+Each change went through these tests before it came into a release:
+
+- **Lab:** Virtual Parker nodes (QEMU) with client VMs. Scripts run the tests the same way each time, for example update, gateway change and offline case.
+- **Multi-site lab:** Two sites (Munich and Vienna) with their own gateways and their own brokers. The lab ran on short-lived test machines in Azure. Production was never touched.
+- **Lab first, then release:** We build the lab firmware from local commits. Only when all lab tests pass, we push the change and set the new version in site-ffm.
+- **CI:** For each PR, GitHub builds the firmware for all 33 targets. A release is made only when all builds pass. The CI also checks the Lua and shell code (luacheck, ShellCheck). 6 Parker packages have their own test scripts.
+- **Monitoring:** For each rollout batch, we checked the nodes on the [map](https://map-parker.ffmuc.net/) and in [Grafana](https://stats.ffmuc.net/).
+
+## Parker in numbers
+
+Time window: 17 to 29 November 2026. We count only merged PRs that are related to Parker. The lines come from the PR statistics on GitHub.
+
+- **12 releases** in 11 days: parker1 on 18 November to parker12 on 28 November.
+- Plus **2 test versions** on Gluon v2026.1.x: parker-next1 and parker-next2.
+
+| Repository | PRs | Commits | Lines added | Lines removed |
+|---|--:|--:|--:|--:|
+| [site-ffm](https://github.com/freifunkMUC/site-ffm) | 13 | 144 | +1,329 | −4,842 |
+| [community-packages](https://github.com/freifunkMUC/community-packages) | 25 | 91 | +9,523 | −845 |
+| [ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) | 33 | 66 | +6,562 | −1,149 |
+| [wgkex](https://github.com/freifunkMUC/wgkex) | 8 | 114 | +11,527 | −285 |
+| [polld](https://github.com/freifunkMUC/polld) | 3 | 3 | +56 | −33 |
+| **Total** | **82** | **418** | **+28,997** | **−7,154** |
+
+Of the lines in wgkex, +10,048 come from [wgkex#323](https://github.com/freifunkMUC/wgkex/pull/323). This PR brings the older Parker work into the main branch. The work on Parker started in October 2024 ([site-ffm#501](https://github.com/freifunkMUC/site-ffm/pull/501)). We do not count this older work here.
+
 ## Questions and bugs
 
 - **Chat:** [Projekt Parker - L3-routed APs](https://chat.ffmuc.net/freifunk/channels/projekt---l3-routed-aps)
@@ -152,7 +208,7 @@ How to find the image: Open the firmware selector on [firmware.ffmuc.net](https:
 
 ## Thank you
 
-**Thank you to all testers and node owners.** Without you, Parker would not be this far!
+**Thank you to all testers and node owners.** On 18 November, parker1 came as experimental firmware. 10 days later, on 28 November, parker12 was ready for a release. In between, there were 12 releases. You installed each release, checked it and reported bugs. Only because of this could we go so fast. Thank you!
 
 </section>
 
@@ -220,6 +276,34 @@ Pour trouver l'image : ouvrez le sélecteur de firmware sur [firmware.ffmuc.net]
 - **Accès invité de la Fritz!Box :** le filtre « alles außer Surfen und Mailen » (tout sauf navigation et e-mail) bloque ce port. Supprimez cette option dans le profil d'accès « Gast » (Internet → Filter → Zugangsprofile).
 - Plus d'informations dans la [FAQ du wiki](https://ffmuc.net/wiki/knb:faq) (en allemand).
 
+## Comment nous avons testé
+
+Chaque changement a passé ces tests avant d'entrer dans une version :
+
+- **Lab :** Des nœuds Parker virtuels (QEMU) avec des VM clientes. Des scripts font les tests chaque fois de la même façon, par exemple mise à jour, changement de passerelle et cas hors ligne.
+- **Lab multi-site :** Deux sites (Munich et Vienne) avec leurs propres passerelles et leurs propres brokers. Le lab a tourné sur des machines de test temporaires dans Azure. La production n'a jamais été touchée.
+- **D'abord le lab, puis la version :** Nous construisons le firmware du lab à partir de commits locaux. Seulement quand tous les tests du lab passent, nous poussons le changement et mettons la nouvelle version dans site-ffm.
+- **CI :** Pour chaque PR, GitHub construit le firmware pour les 33 cibles. Une version n'est publiée que si tous les builds réussissent. La CI vérifie aussi le code Lua et shell (luacheck, ShellCheck). 6 paquets Parker ont leurs propres scripts de test.
+- **Monitoring :** Pour chaque groupe du déploiement, nous avons vérifié les nœuds sur la [carte](https://map-parker.ffmuc.net/) et dans [Grafana](https://stats.ffmuc.net/).
+
+## Parker en chiffres
+
+Période : du 17 au 29 novembre 2026. Nous comptons seulement les PR fusionnées liées à Parker. Les lignes viennent des statistiques des PR sur GitHub.
+
+- **12 versions** en 11 jours : de parker1 le 18 novembre à parker12 le 28 novembre.
+- En plus, **2 versions de test** sur Gluon v2026.1.x : parker-next1 et parker-next2.
+
+| Dépôt | PR | Commits | Lignes ajoutées | Lignes supprimées |
+|---|--:|--:|--:|--:|
+| [site-ffm](https://github.com/freifunkMUC/site-ffm) | 13 | 144 | +1 329 | −4 842 |
+| [community-packages](https://github.com/freifunkMUC/community-packages) | 25 | 91 | +9 523 | −845 |
+| [ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) | 33 | 66 | +6 562 | −1 149 |
+| [wgkex](https://github.com/freifunkMUC/wgkex) | 8 | 114 | +11 527 | −285 |
+| [polld](https://github.com/freifunkMUC/polld) | 3 | 3 | +56 | −33 |
+| **Total** | **82** | **418** | **+28 997** | **−7 154** |
+
+Des lignes de wgkex, +10 048 viennent de [wgkex#323](https://github.com/freifunkMUC/wgkex/pull/323). Cette PR apporte l'ancien travail sur Parker dans la branche principale. Le travail sur Parker a commencé en octobre 2024 ([site-ffm#501](https://github.com/freifunkMUC/site-ffm/pull/501)). Nous ne comptons pas cet ancien travail ici.
+
 ## Questions et bugs
 
 - **Chat :** [Projekt Parker - L3-routed APs](https://chat.ffmuc.net/freifunk/channels/projekt---l3-routed-aps)
@@ -228,7 +312,7 @@ Pour trouver l'image : ouvrez le sélecteur de firmware sur [firmware.ffmuc.net]
 
 ## Merci
 
-**Merci à tous les testeurs et propriétaires de nœuds.** Sans vous, Parker ne serait pas aussi avancé !
+**Merci à tous les testeurs et propriétaires de nœuds.** Le 18 novembre, parker1 est sorti comme firmware expérimental. 10 jours plus tard, le 28 novembre, parker12 était prêt pour une version stable. Entre les deux, il y a eu 12 versions. Vous avez installé chaque version, vous l'avez vérifiée et vous avez signalé les bugs. C'est pour cela que nous avons pu aller si vite. Merci !
 
 </section>
 
@@ -296,6 +380,34 @@ Cómo encontrar la imagen: abre el selector de firmware en [firmware.ffmuc.net](
 - **Acceso de invitados de la Fritz!Box:** el filtro «alles außer Surfen und Mailen» (todo excepto navegar y correo) bloquea este puerto. Elimina esta opción en el perfil de acceso «Gast» (Internet → Filter → Zugangsprofile).
 - Más información en las [FAQ del wiki](https://ffmuc.net/wiki/knb:faq) (en alemán).
 
+## Cómo hemos probado
+
+Cada cambio pasó por estas pruebas antes de entrar en una versión:
+
+- **Laboratorio:** Nodos Parker virtuales (QEMU) con VM de clientes. Unos scripts hacen las pruebas siempre de la misma forma, por ejemplo actualización, cambio de gateway y caso sin conexión.
+- **Laboratorio multisitio:** Dos sitios (Múnich y Viena) con sus propios gateways y sus propios brokers. El laboratorio funcionó en máquinas de prueba temporales en Azure. La producción nunca se tocó.
+- **Primero el laboratorio, después la versión:** Construimos el firmware del laboratorio con commits locales. Solo cuando pasan todas las pruebas del laboratorio, subimos el cambio y fijamos la nueva versión en site-ffm.
+- **CI:** Para cada PR, GitHub construye el firmware para los 33 targets. Solo sale una versión si todos los builds funcionan. La CI también revisa el código Lua y shell (luacheck, ShellCheck). 6 paquetes de Parker tienen sus propios scripts de prueba.
+- **Monitorización:** En cada grupo del despliegue, revisamos los nodos en el [mapa](https://map-parker.ffmuc.net/) y en [Grafana](https://stats.ffmuc.net/).
+
+## Parker en números
+
+Periodo: del 17 al 29 de noviembre de 2026. Contamos solo los PR fusionados relacionados con Parker. Las líneas vienen de las estadísticas de los PR en GitHub.
+
+- **12 versiones** en 11 días: de parker1 el 18 de noviembre a parker12 el 28 de noviembre.
+- Además, **2 versiones de prueba** sobre Gluon v2026.1.x: parker-next1 y parker-next2.
+
+| Repositorio | PR | Commits | Líneas nuevas | Líneas borradas |
+|---|--:|--:|--:|--:|
+| [site-ffm](https://github.com/freifunkMUC/site-ffm) | 13 | 144 | +1.329 | −4.842 |
+| [community-packages](https://github.com/freifunkMUC/community-packages) | 25 | 91 | +9.523 | −845 |
+| [ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) | 33 | 66 | +6.562 | −1.149 |
+| [wgkex](https://github.com/freifunkMUC/wgkex) | 8 | 114 | +11.527 | −285 |
+| [polld](https://github.com/freifunkMUC/polld) | 3 | 3 | +56 | −33 |
+| **Total** | **82** | **418** | **+28.997** | **−7.154** |
+
+De las líneas de wgkex, +10.048 vienen de [wgkex#323](https://github.com/freifunkMUC/wgkex/pull/323). Este PR lleva el trabajo anterior de Parker a la rama principal. El trabajo en Parker empezó en octubre de 2024 ([site-ffm#501](https://github.com/freifunkMUC/site-ffm/pull/501)). Aquí no contamos ese trabajo anterior.
+
 ## Preguntas y errores
 
 - **Chat:** [Projekt Parker - L3-routed APs](https://chat.ffmuc.net/freifunk/channels/projekt---l3-routed-aps)
@@ -304,7 +416,7 @@ Cómo encontrar la imagen: abre el selector de firmware en [firmware.ffmuc.net](
 
 ## Gracias
 
-**Gracias a todos los testers y propietarios de nodos.** ¡Sin vosotros, Parker no habría llegado tan lejos!
+**Gracias a todos los testers y propietarios de nodos.** El 18 de noviembre salió parker1 como firmware experimental. 10 días después, el 28 de noviembre, parker12 estaba listo para una versión estable. Entre medias hubo 12 versiones. Instalasteis cada versión, la revisasteis e informasteis de los errores. Solo así pudimos ir tan rápido. ¡Gracias!
 
 </section>
 
@@ -372,6 +484,34 @@ Cómo encontrar la imagen: abre el selector de firmware en [firmware.ffmuc.net](
 - **Гостьовий доступ Fritz!Box:** фільтр «alles außer Surfen und Mailen» (усе, крім перегляду сайтів і пошти) блокує цей порт. Видаліть цю опцію в профілі доступу «Gast» (Internet → Filter → Zugangsprofile).
 - Більше інформації — у [FAQ у вікі](https://ffmuc.net/wiki/knb:faq) (німецькою).
 
+## Як ми тестували
+
+Кожна зміна пройшла ці тести, перш ніж потрапити в реліз:
+
+- **Лабораторія:** Віртуальні вузли Parker (QEMU) з клієнтськими VM. Скрипти щоразу виконують тести однаково, наприклад оновлення, зміну шлюзу і випадок без інтернету.
+- **Лабораторія з кількома локаціями:** Дві локації (Мюнхен і Відень) з власними шлюзами і власними брокерами. Лабораторія працювала на тимчасових тестових машинах в Azure. Робоча мережа ніколи не постраждала.
+- **Спочатку лабораторія, потім реліз:** Ми збираємо прошивку для лабораторії з локальних комітів. Лише коли всі тести в лабораторії пройдено, ми публікуємо зміну і встановлюємо нову версію в site-ffm.
+- **CI:** Для кожного PR GitHub збирає прошивку для всіх 33 цілей (targets). Реліз виходить лише тоді, коли всі збірки успішні. CI також перевіряє код Lua і shell (luacheck, ShellCheck). 6 пакетів Parker мають власні тестові скрипти.
+- **Моніторинг:** Для кожної групи розгортання ми перевіряли вузли на [карті](https://map-parker.ffmuc.net/) і в [Grafana](https://stats.ffmuc.net/).
+
+## Parker у цифрах
+
+Період: з 17 по 29 листопада 2026 року. Ми рахуємо лише злиті PR, пов'язані з Parker. Рядки взято зі статистики PR на GitHub.
+
+- **12 релізів** за 11 днів: від parker1 18 листопада до parker12 28 листопада.
+- Також **2 тестові версії** на Gluon v2026.1.x: parker-next1 і parker-next2.
+
+| Репозиторій | PR | Коміти | Додано рядків | Видалено рядків |
+|---|--:|--:|--:|--:|
+| [site-ffm](https://github.com/freifunkMUC/site-ffm) | 13 | 144 | +1 329 | −4 842 |
+| [community-packages](https://github.com/freifunkMUC/community-packages) | 25 | 91 | +9 523 | −845 |
+| [ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) | 33 | 66 | +6 562 | −1 149 |
+| [wgkex](https://github.com/freifunkMUC/wgkex) | 8 | 114 | +11 527 | −285 |
+| [polld](https://github.com/freifunkMUC/polld) | 3 | 3 | +56 | −33 |
+| **Разом** | **82** | **418** | **+28 997** | **−7 154** |
+
+З рядків у wgkex +10 048 походять з [wgkex#323](https://github.com/freifunkMUC/wgkex/pull/323). Цей PR переносить старішу роботу над Parker в основну гілку. Робота над Parker почалася ще в жовтні 2024 року ([site-ffm#501](https://github.com/freifunkMUC/site-ffm/pull/501)). Цю старішу роботу ми тут не рахуємо.
+
 ## Питання і помилки
 
 - **Чат:** [Projekt Parker - L3-routed APs](https://chat.ffmuc.net/freifunk/channels/projekt---l3-routed-aps)
@@ -380,6 +520,6 @@ Cómo encontrar la imagen: abre el selector de firmware en [firmware.ffmuc.net](
 
 ## Дякуємо
 
-**Дякуємо всім тестувальникам і власникам вузлів.** Без вас Parker не зайшов би так далеко!
+**Дякуємо всім тестувальникам і власникам вузлів.** 18 листопада вийшов parker1 як експериментальна прошивка. Через 10 днів, 28 листопада, parker12 був готовий до релізу. Між ними було 12 релізів. Ви встановлювали кожен реліз, перевіряли його і повідомляли про помилки. Лише завдяки цьому ми змогли рухатися так швидко. Дякуємо!
 
 </section>
