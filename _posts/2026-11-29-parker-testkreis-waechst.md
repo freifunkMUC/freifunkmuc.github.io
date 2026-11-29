@@ -1,6 +1,6 @@
 ---
 layout: posts
-title: "Parker kommt auf alle Knoten: neue SSID, neues Mesh, ein VPN-Port"
+title: "Parker: Der Testkreis wächst. Neue SSID, neues Mesh, ein VPN-Port"
 date: 2026-11-29 10:00:00 +0100
 categories: freifunkmuc firmware
 translations: [en, fr, es, ua]
@@ -8,14 +8,14 @@ translations: [en, fr, es, ua]
 
 <section data-lang="de" class="language-content active" markdown="1">
 
-**Kurz gesagt:** Parker wird die Firmware für alle Knoten. Knoten mit der alten Firmware aktualisieren sich jetzt automatisch auf Parker. Das passiert in Gruppen. Die aktuelle Version ist **v2026.11.2-parker12**. Mit Parker ändern sich **SSID**, **Mesh-ID** und **VPN-Port**. Lies diesen Beitrag, bevor du Knoten von Hand aktualisierst.
+**Kurz gesagt:** Parker hat jetzt eine releasefähige Version: **v2026.11.2-parker12**. Darum machen wir den Testkreis größer. Einige Knoten mit der alten Firmware bekommen Parker jetzt automatisch. Das passiert in Gruppen. Mit Parker ändern sich **SSID**, **Mesh-ID** und **VPN-Port**. Lies diesen Beitrag, bevor du Knoten von Hand aktualisierst.
 
 Frühere Beiträge: [Parker: experimentelle Tests]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker wird stabiler]({% post_url 2026-11-21-parker-stabiler %}) und [Parker nach dem Wochenende]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
-## Das Update kommt automatisch
+## Der Testkreis wächst
 
 - **firmware.ffmuc.net prüft die Firmware-Version** des Knotens. Danach entscheidet der Server, welches Image der Knoten bekommt.
-- **Knoten mit der alten Firmware bekommen Parker in Gruppen.** Eine Freigabeliste (Canary) legt fest, welche Knoten dran sind. Wir machen die Liste Schritt für Schritt größer.
+- **Einige Knoten mit der alten Firmware bekommen Parker, in Gruppen.** Eine Freigabeliste (Canary) legt fest, welche Knoten Parker bekommen. Alle anderen Knoten behalten die alte Firmware. Wir machen die Liste Schritt für Schritt größer.
 - **Wann?** Der Knoten sucht jede Nacht zwischen 04:00 und 05:00 Uhr nach Updates. Ist der Knoten nachts oft aus, installiert er das Update später in einem stündlichen Ersatz-Lauf (Fallback).
 - **Der Knoten behält seine Einstellungen:** Name, Standort, Kontakt, Domäne, Mesh-VPN an oder aus, Bandbreitenlimit und Mesh über Kabel. Er behält auch seinen WireGuard-Schlüssel.
 - **Du musst nichts tun.** Lass den Autoupdater an.
@@ -80,16 +80,16 @@ So findest du das Image: Öffne den Firmware-Selector auf [firmware.ffmuc.net](h
 
 <section data-lang="en" class="language-content" markdown="1">
 
-## Parker comes to all nodes: new SSID, new mesh, one VPN port
+## Parker: the test circle grows. New SSID, new mesh, one VPN port
 
-**In short:** Parker becomes the firmware for all nodes. Nodes with the old firmware now update to Parker automatically. This happens in batches. The current release is **v2026.11.2-parker12**. With Parker, the **SSID**, the **mesh ID** and the **VPN port** change. Read this post before you update nodes by hand.
+**In short:** Parker now has a release-ready version: **v2026.11.2-parker12**. For this reason, we make the test circle larger. Some nodes with the old firmware now get Parker automatically. This happens in batches. With Parker, the **SSID**, the **mesh ID** and the **VPN port** change. Read this post before you update nodes by hand.
 
 Earlier posts: [Parker: experimental tests]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker is getting more stable]({% post_url 2026-11-21-parker-stabiler %}) and [Parker after the weekend]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
-## The update comes automatically
+## The test circle grows
 
 - **firmware.ffmuc.net checks the firmware version** of the node. Then the server decides which image the node gets.
-- **Nodes with the old firmware get Parker in batches.** An allowlist (canary) sets which nodes are next. We make the list larger step by step.
+- **Some nodes with the old firmware get Parker, in batches.** An allowlist (canary) sets which nodes get Parker. All other nodes keep the old firmware. We make the list larger step by step.
 - **When?** The node looks for updates every night between 04:00 and 05:00. If the node is often off at night, it installs the update later in an hourly fallback run.
 - **The node keeps its settings:** name, location, contact, domain, mesh VPN on or off, bandwidth limit and mesh over cable. It also keeps its WireGuard key.
 - **You do not have to do anything.** Keep the autoupdater on.
@@ -154,16 +154,16 @@ How to find the image: Open the firmware selector on [firmware.ffmuc.net](https:
 
 <section data-lang="fr" class="language-content" markdown="1">
 
-## Parker arrive sur tous les nœuds : nouveau SSID, nouveau mesh, un seul port VPN
+## Parker : le cercle de test s'agrandit. Nouveau SSID, nouveau mesh, un seul port VPN
 
-**En bref :** Parker devient le firmware de tous les nœuds. Les nœuds avec l'ancien firmware passent maintenant automatiquement à Parker. Cela se fait par groupes. La version actuelle est **v2026.11.2-parker12**. Avec Parker, le **SSID**, l'**ID mesh** et le **port VPN** changent. Lisez cet article avant de mettre à jour des nœuds à la main.
+**En bref :** Parker a maintenant une version prête pour la publication : **v2026.11.2-parker12**. C'est pourquoi nous agrandissons le cercle de test. Certains nœuds avec l'ancien firmware reçoivent maintenant Parker automatiquement. Cela se fait par groupes. Avec Parker, le **SSID**, l'**ID mesh** et le **port VPN** changent. Lisez cet article avant de mettre à jour des nœuds à la main.
 
 Articles précédents : [Parker : tests expérimentaux]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker devient plus stable]({% post_url 2026-11-21-parker-stabiler %}) et [Parker après le week-end]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
-## La mise à jour est automatique
+## Le cercle de test s'agrandit
 
 - **firmware.ffmuc.net vérifie la version du firmware** du nœud. Ensuite, le serveur choisit l'image que le nœud reçoit.
-- **Les nœuds avec l'ancien firmware reçoivent Parker par groupes.** Une liste d'autorisation (canary) définit les nœuds suivants. Nous agrandissons la liste pas à pas.
+- **Certains nœuds avec l'ancien firmware reçoivent Parker, par groupes.** Une liste d'autorisation (canary) définit les nœuds qui reçoivent Parker. Tous les autres nœuds gardent l'ancien firmware. Nous agrandissons la liste pas à pas.
 - **Quand ?** Le nœud cherche des mises à jour chaque nuit entre 04h00 et 05h00. Si le nœud est souvent éteint la nuit, il installe la mise à jour plus tard, lors d'un passage de secours (fallback) toutes les heures.
 - **Le nœud garde ses réglages :** nom, position, contact, domaine, VPN mesh activé ou non, limite de bande passante et mesh par câble. Il garde aussi sa clé WireGuard.
 - **Vous n'avez rien à faire.** Laissez l'autoupdater activé.
@@ -228,16 +228,16 @@ Pour trouver l'image : ouvrez le sélecteur de firmware sur [firmware.ffmuc.net]
 
 <section data-lang="es" class="language-content" markdown="1">
 
-## Parker llega a todos los nodos: nuevo SSID, nuevo mesh, un solo puerto VPN
+## Parker: el círculo de pruebas crece. Nuevo SSID, nuevo mesh, un solo puerto VPN
 
-**En resumen:** Parker será el firmware de todos los nodos. Los nodos con el firmware antiguo ahora se actualizan a Parker de forma automática. Esto ocurre por grupos. La versión actual es **v2026.11.2-parker12**. Con Parker cambian el **SSID**, el **ID de mesh** y el **puerto VPN**. Lee este artículo antes de actualizar nodos a mano.
+**En resumen:** Parker tiene ahora una versión lista para publicar: **v2026.11.2-parker12**. Por eso ampliamos el círculo de pruebas. Algunos nodos con el firmware antiguo reciben ahora Parker de forma automática. Esto ocurre por grupos. Con Parker cambian el **SSID**, el **ID de mesh** y el **puerto VPN**. Lee este artículo antes de actualizar nodos a mano.
 
 Artículos anteriores: [Parker: pruebas experimentales]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker es más estable]({% post_url 2026-11-21-parker-stabiler %}) y [Parker después del fin de semana]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
-## La actualización es automática
+## El círculo de pruebas crece
 
 - **firmware.ffmuc.net comprueba la versión del firmware** del nodo. Después, el servidor decide qué imagen recibe el nodo.
-- **Los nodos con el firmware antiguo reciben Parker por grupos.** Una lista de permitidos (canary) define qué nodos son los siguientes. Hacemos la lista más grande paso a paso.
+- **Algunos nodos con el firmware antiguo reciben Parker, por grupos.** Una lista de permitidos (canary) define qué nodos reciben Parker. Todos los demás nodos conservan el firmware antiguo. Hacemos la lista más grande paso a paso.
 - **¿Cuándo?** El nodo busca actualizaciones cada noche entre las 04:00 y las 05:00. Si el nodo está apagado a menudo por la noche, instala la actualización más tarde en una ejecución de respaldo (fallback) cada hora.
 - **El nodo conserva su configuración:** nombre, ubicación, contacto, dominio, VPN de mesh activada o no, límite de ancho de banda y mesh por cable. También conserva su clave WireGuard.
 - **No tienes que hacer nada.** Deja el autoupdater activado.
@@ -302,16 +302,16 @@ Cómo encontrar la imagen: abre el selector de firmware en [firmware.ffmuc.net](
 
 <section data-lang="ua" class="language-content" markdown="1">
 
-## Parker приходить на всі вузли: новий SSID, новий mesh, один порт VPN
+## Parker: коло тестування зростає. Новий SSID, новий mesh, один порт VPN
 
-**Коротко:** Parker стає прошивкою для всіх вузлів. Вузли зі старою прошивкою тепер оновлюються до Parker автоматично. Це відбувається групами. Поточна версія — **v2026.11.2-parker12**. З Parker змінюються **SSID**, **ID mesh** і **порт VPN**. Прочитайте цей допис, перш ніж оновлювати вузли вручну.
+**Коротко:** Parker тепер має версію, готову до релізу: **v2026.11.2-parker12**. Тому ми розширюємо коло тестування. Деякі вузли зі старою прошивкою тепер отримують Parker автоматично. Це відбувається групами. З Parker змінюються **SSID**, **ID mesh** і **порт VPN**. Прочитайте цей допис, перш ніж оновлювати вузли вручну.
 
 Попередні дописи: [Parker: експериментальні тести]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker стає стабільнішим]({% post_url 2026-11-21-parker-stabiler %}) і [Parker після вихідних]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
-## Оновлення приходить автоматично
+## Коло тестування зростає
 
 - **firmware.ffmuc.net перевіряє версію прошивки** вузла. Потім сервер вирішує, який образ отримає вузол.
-- **Вузли зі старою прошивкою отримують Parker групами.** Список дозволених вузлів (canary) визначає, які вузли наступні. Ми збільшуємо список крок за кроком.
+- **Деякі вузли зі старою прошивкою отримують Parker, групами.** Список дозволених вузлів (canary) визначає, які вузли отримують Parker. Усі інші вузли залишаються на старій прошивці. Ми збільшуємо список крок за кроком.
 - **Коли?** Вузол шукає оновлення щоночі між 04:00 і 05:00. Якщо вузол часто вимкнений уночі, він встановить оновлення пізніше під час щогодинного резервного запуску (fallback).
 - **Вузол зберігає свої налаштування:** ім'я, місце, контакт, домен, mesh VPN увімкнений чи ні, обмеження швидкості і mesh через кабель. Він також зберігає свій ключ WireGuard.
 - **Вам нічого не треба робити.** Залиште autoupdater увімкненим.
