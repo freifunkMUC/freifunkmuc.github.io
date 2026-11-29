@@ -12,9 +12,14 @@ translations: [en, fr, es, ua]
 
 2026 war für Freifunk München ein Jahr des Aufbruchs. Wir haben ein neues Netzdesign gebaut, unsere Dienste stark erweitert und uns klar für digitale Grundrechte eingesetzt. Alles ehrenamtlich und durch Spenden finanziert.
 
-**❤️ Unterstütze freies Netz und freie Dienste!** Server, Bandbreite und Hardware kosten Geld. Jede Spende hält Freifunk München frei, werbefrei und unabhängig.<br>
-[Jetzt spenden: spende.ffmuc.net](https://spende.ffmuc.net){: .btn .btn--success .btn--large}
-{: .notice--success}
+<div class="support-banner">
+  <h3 class="support-banner__title">❤️ Unterstütze freies Netz und freie Dienste!</h3>
+  <p class="support-banner__text">Server, Bandbreite und Hardware kosten Geld. Jede Spende hält Freifunk München frei, werbefrei und unabhängig.</p>
+  <div class="support-banner__actions">
+    <a class="btn btn--primary" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Jetzt spenden</a>
+    <a class="btn btn--outline" href="https://mitglieder.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-users" aria-hidden="true"></i> Mitglied werden</a>
+  </div>
+</div>
 
 **Die Highlights in Kürze:**
 
@@ -119,7 +124,7 @@ Unsere öffentlichen DNS-Resolver stehen in der EU, loggen keine personenbezogen
 
 Danke an alle Knotenbetreiber:innen, Tester:innen, Spender:innen, Mitglieder, Sponsoren und Partner-Communities. Auf ein gutes 2027!
 
-[Jetzt spenden](https://spende.ffmuc.net){: .btn .btn--success .btn--large}
+<p><a class="btn btn--primary btn--large" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Jetzt spenden</a></p>
 
 </section>
 
@@ -129,9 +134,14 @@ Danke an alle Knotenbetreiber:innen, Tester:innen, Spender:innen, Mitglieder, Sp
 
 2026 was a year of new beginnings for Freifunk Munich. We built a new network design, greatly extended our services and stood up for digital rights. All of it is run by volunteers and funded by donations.
 
-**❤️ Support a free network and free services!** Servers, bandwidth and hardware cost money. Every donation keeps Freifunk Munich free, ad-free and independent.<br>
-[Donate now: spende.ffmuc.net](https://spende.ffmuc.net){: .btn .btn--success .btn--large}
-{: .notice--success}
+<div class="support-banner">
+  <h3 class="support-banner__title">❤️ Support a free network and free services!</h3>
+  <p class="support-banner__text">Servers, bandwidth and hardware cost money. Every donation keeps Freifunk Munich free, ad-free and independent.</p>
+  <div class="support-banner__actions">
+    <a class="btn btn--primary" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Donate now</a>
+    <a class="btn btn--outline" href="https://mitglieder.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-users" aria-hidden="true"></i> Become a member</a>
+  </div>
+</div>
 
 **Highlights:**
 
@@ -236,7 +246,7 @@ Our public DNS resolvers are in the EU, do not log personal data and do not bloc
 
 Thank you to all node operators, testers, donors, members, sponsors and partner communities. Here is to a good 2027!
 
-[Donate now](https://spende.ffmuc.net){: .btn .btn--success .btn--large}
+<p><a class="btn btn--primary btn--large" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Donate now</a></p>
 
 </section>
 
@@ -246,9 +256,14 @@ Thank you to all node operators, testers, donors, members, sponsors and partner 
 
 2026 a été une année de renouveau pour Freifunk Munich. Nous avons construit une nouvelle architecture réseau, beaucoup étendu nos services et défendu les droits numériques. Tout cela est géré par des bénévoles et financé par des dons.
 
-**❤️ Soutenez un réseau libre et des services libres !** Chaque don garde Freifunk Munich gratuit, sans publicité et indépendant.<br>
-[Faire un don : spende.ffmuc.net](https://spende.ffmuc.net){: .btn .btn--success .btn--large}
-{: .notice--success}
+<div class="support-banner">
+  <h3 class="support-banner__title">❤️ Soutenez un réseau libre et des services libres !</h3>
+  <p class="support-banner__text">Chaque don garde Freifunk Munich gratuit, sans publicité et indépendant.</p>
+  <div class="support-banner__actions">
+    <a class="btn btn--primary" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Faire un don</a>
+    <a class="btn btn--outline" href="https://mitglieder.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-users" aria-hidden="true"></i> Devenir membre</a>
+  </div>
+</div>
 
 - **Parker :** une nouvelle architecture réseau basée sur IPv6, plus stable et plus évolutive. Première firmware expérimentale en novembre, [en route vers la version stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En laboratoire : environ 4000 clients sur un seul nœud.
 - **Firmware :** la cause des blocages lors de la mise à jour de janvier (un bug dans batman-adv) a été trouvée grâce à la communauté. Le correctif est maintenant dans le noyau Linux officiel.
@@ -273,9 +288,14 @@ Merci à toutes et à tous !
 
 2026 fue un año de nuevos comienzos para Freifunk Múnich. Construimos un nuevo diseño de red, ampliamos mucho nuestros servicios y defendimos los derechos digitales. Todo lo hacen voluntarios y se financia con donaciones.
 
-**❤️ ¡Apoya una red libre y servicios libres!** Cada donación mantiene Freifunk Múnich gratuito, sin publicidad e independiente.<br>
-[Donar ahora: spende.ffmuc.net](https://spende.ffmuc.net){: .btn .btn--success .btn--large}
-{: .notice--success}
+<div class="support-banner">
+  <h3 class="support-banner__title">❤️ ¡Apoya una red libre y servicios libres!</h3>
+  <p class="support-banner__text">Cada donación mantiene Freifunk Múnich gratuito, sin publicidad e independiente.</p>
+  <div class="support-banner__actions">
+    <a class="btn btn--primary" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Donar ahora</a>
+    <a class="btn btn--outline" href="https://mitglieder.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-users" aria-hidden="true"></i> Hacerse socio</a>
+  </div>
+</div>
 
 - **Parker:** un nuevo diseño de red basado en IPv6, más estable y escalable. Primera firmware experimental en noviembre, [en camino a la versión estable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En el laboratorio: unos 4000 clientes en un solo nodo.
 - **Firmware:** gracias a la comunidad encontramos la causa de los bloqueos en la actualización de enero (un error en batman-adv). La corrección ya está en el kernel oficial de Linux.
@@ -300,9 +320,14 @@ Apóyanos: [spende.ffmuc.net](https://spende.ffmuc.net) · [mitglieder.ffmuc.net
 
 2026 рік став для Freifunk Мюнхен роком нових починань. Ми створили новий дизайн мережі, значно розширили наші сервіси та захищали цифрові права. Усе це роблять волонтери, а фінансування надходить від пожертв.
 
-**❤️ Підтримайте вільну мережу та вільні сервіси!** Кожна пожертва допомагає Freifunk Мюнхен залишатися безкоштовним, без реклами та незалежним.<br>
-[Пожертвувати: spende.ffmuc.net](https://spende.ffmuc.net){: .btn .btn--success .btn--large}
-{: .notice--success}
+<div class="support-banner">
+  <h3 class="support-banner__title">❤️ Підтримайте вільну мережу та вільні сервіси!</h3>
+  <p class="support-banner__text">Кожна пожертва допомагає Freifunk Мюнхен залишатися безкоштовним, без реклами та незалежним.</p>
+  <div class="support-banner__actions">
+    <a class="btn btn--primary" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Пожертвувати</a>
+    <a class="btn btn--outline" href="https://mitglieder.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-users" aria-hidden="true"></i> Стати членом</a>
+  </div>
+</div>
 
 - **Parker:** новий дизайн мережі на основі IPv6 — стабільніший і масштабованіший. Перша експериментальна прошивка в листопаді, [на шляху до стабільної версії]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). У лабораторії: близько 4000 клієнтів на одному вузлі.
 - **Прошивка:** завдяки спільноті ми знайшли причину зависань під час оновлення в січні (помилка в batman-adv). Виправлення вже є в офіційному ядрі Linux.
