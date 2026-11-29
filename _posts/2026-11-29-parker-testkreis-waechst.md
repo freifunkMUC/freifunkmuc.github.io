@@ -8,7 +8,7 @@ translations: [en, fr, es, ua]
 
 <section data-lang="de" class="language-content active" markdown="1">
 
-**Kurz gesagt:** Parker hat jetzt eine releasefähige Version: **v2026.11.2-parker12**. Darum machen wir den Testkreis größer. Einige Knoten mit der alten Firmware bekommen Parker jetzt automatisch. Das passiert in Gruppen. Mit Parker ändern sich **SSID**, **Mesh-ID** und **VPN-Port**. Lies diesen Beitrag, bevor du Knoten von Hand aktualisierst.
+**Kurz gesagt:** Parker hat jetzt eine releasefähige Version: **v2026.11.2-parker12**. Darum machen wir den Testkreis größer. Einige Knoten mit der alten Firmware bekommen Parker jetzt automatisch. Das passiert in Gruppen. Mit Parker ändern sich die **Münchner SSID**, die **Mesh-ID** und der **VPN-Port**. Lies diesen Beitrag, bevor du Knoten von Hand aktualisierst.
 
 Frühere Beiträge: [Parker: experimentelle Tests]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker wird stabiler]({% post_url 2026-11-21-parker-stabiler %}) und [Parker nach dem Wochenende]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
@@ -26,23 +26,25 @@ Frühere Beiträge: [Parker: experimentelle Tests]({% post_url 2026-11-18-parker
 - Knoten auf dem alten Kanal `parker` wechseln beim Update automatisch auf **experimental**.
 - Alle anderen Knoten behalten ihren Kanal.
 
-## Eine SSID statt vieler
+## SSIDs: München hat nur noch eine SSID
 
-Bisher hatte jede Münchner Domäne eine eigene SSID, zum Beispiel `muenchen.freifunk.net/muc_sued`. Mit Parker gibt es **eine SSID: `muenchen.freifunk.net`**. Dazu kommt die verschlüsselte SSID **`muenchen.freifunk.net/encrypted`**.
+Bisher hatte jede Münchner Domäne eine eigene SSID, zum Beispiel `muenchen.freifunk.net/muc_sued`. Mit Parker gibt es in München **eine SSID: `muenchen.freifunk.net`**. Dazu kommt die verschlüsselte SSID **`muenchen.freifunk.net/encrypted`**.
+
+Die anderen Communitys behalten ihre eigene SSID. Die Tabelle unten zeigt alle SSIDs.
 
 - Die 14 Münchner Domänen werden **eine Domäne**. Die alten Domänen-Codes funktionieren weiter. Du musst die Domäne nicht ändern.
 - Die verschlüsselte SSID nutzt **OWE**. Sie ist immer an und hat kein Passwort. Nur Router mit Unterstützung für MFP (Management Frame Protection) senden sie. Kleine Router senden nur die offene SSID.
-- Der Name der SSID ändert sich. Geräte, die nur die alte SSID kennen, musst du **einmal neu verbinden**.
+- In München ändert sich der Name der SSID. Geräte, die nur die alte SSID kennen, musst du **einmal neu verbinden**.
 
-Die anderen Communitys:
+Alle Communitys mit Parker:
 
 | Community | SSID bisher | SSID mit Parker | Verschlüsselte SSID |
 |---|---|---|---|
 | München | `muenchen.freifunk.net/<Domäne>` | `muenchen.freifunk.net` | `muenchen.freifunk.net/encrypted` |
-| Donau-Ries | `Freifunk-Donau-Ries` | gleich | `Freifunk-Donau-Ries/encrypted` |
-| Wertingen | `wertingen.freifunk.net` | gleich | `wertingen.freifunk.net/encrypted` |
-| Dillingen | `freifunk-dillingen-donau.de` | gleich | keine |
-| Bachtal | `@Bachtal` | gleich | keine |
+| Donau-Ries | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries/encrypted` |
+| Wertingen | `wertingen.freifunk.net` | `wertingen.freifunk.net` | `wertingen.freifunk.net/encrypted` |
+| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | keine |
+| Bachtal | `@Bachtal` | `@Bachtal` | keine |
 
 In Donau-Ries werden die 3 Domänen (Mitte, Nordwest, Süd) eine Domäne. In Wertingen werden die 2 Domänen (City, Events) eine Domäne.
 
@@ -82,7 +84,7 @@ So findest du das Image: Öffne den Firmware-Selector auf [firmware.ffmuc.net](h
 
 ## Parker: the test circle grows. New SSID, new mesh, one VPN port
 
-**In short:** Parker now has a release-ready version: **v2026.11.2-parker12**. For this reason, we make the test circle larger. Some nodes with the old firmware now get Parker automatically. This happens in batches. With Parker, the **SSID**, the **mesh ID** and the **VPN port** change. Read this post before you update nodes by hand.
+**In short:** Parker now has a release-ready version: **v2026.11.2-parker12**. For this reason, we make the test circle larger. Some nodes with the old firmware now get Parker automatically. This happens in batches. With Parker, the **Munich SSID**, the **mesh ID** and the **VPN port** change. Read this post before you update nodes by hand.
 
 Earlier posts: [Parker: experimental tests]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker is getting more stable]({% post_url 2026-11-21-parker-stabiler %}) and [Parker after the weekend]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
@@ -100,23 +102,25 @@ Earlier posts: [Parker: experimental tests]({% post_url 2026-11-18-parker-experi
 - Nodes on the old `parker` channel move to **experimental** automatically during the update.
 - All other nodes keep their channel.
 
-## One SSID instead of many
+## SSIDs: Munich has only one SSID
 
-Until now, each Munich domain had its own SSID, for example `muenchen.freifunk.net/muc_sued`. With Parker, there is **one SSID: `muenchen.freifunk.net`**. There is also the encrypted SSID **`muenchen.freifunk.net/encrypted`**.
+Until now, each Munich domain had its own SSID, for example `muenchen.freifunk.net/muc_sued`. With Parker, Munich has **one SSID: `muenchen.freifunk.net`**. There is also the encrypted SSID **`muenchen.freifunk.net/encrypted`**.
+
+The other communities keep their own SSID. The table below shows all SSIDs.
 
 - The 14 Munich domains become **one domain**. The old domain codes continue to work. You do not have to change the domain.
 - The encrypted SSID uses **OWE**. It is always on and has no password. Only routers that support MFP (Management Frame Protection) send it. Small routers send only the open SSID.
-- The name of the SSID changes. Devices that know only the old SSID must **connect again once**.
+- In Munich, the name of the SSID changes. Devices that know only the old SSID must **connect again once**.
 
-The other communities:
+All communities with Parker:
 
 | Community | SSID before | SSID with Parker | Encrypted SSID |
 |---|---|---|---|
 | Munich | `muenchen.freifunk.net/<domain>` | `muenchen.freifunk.net` | `muenchen.freifunk.net/encrypted` |
-| Donau-Ries | `Freifunk-Donau-Ries` | same | `Freifunk-Donau-Ries/encrypted` |
-| Wertingen | `wertingen.freifunk.net` | same | `wertingen.freifunk.net/encrypted` |
-| Dillingen | `freifunk-dillingen-donau.de` | same | none |
-| Bachtal | `@Bachtal` | same | none |
+| Donau-Ries | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries/encrypted` |
+| Wertingen | `wertingen.freifunk.net` | `wertingen.freifunk.net` | `wertingen.freifunk.net/encrypted` |
+| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | none |
+| Bachtal | `@Bachtal` | `@Bachtal` | none |
 
 In Donau-Ries, the 3 domains (Mitte, Nordwest, Süd) become one domain. In Wertingen, the 2 domains (City, Events) become one domain.
 
@@ -156,7 +160,7 @@ How to find the image: Open the firmware selector on [firmware.ffmuc.net](https:
 
 ## Parker : le cercle de test s'agrandit. Nouveau SSID, nouveau mesh, un seul port VPN
 
-**En bref :** Parker a maintenant une version prête pour la publication : **v2026.11.2-parker12**. C'est pourquoi nous agrandissons le cercle de test. Certains nœuds avec l'ancien firmware reçoivent maintenant Parker automatiquement. Cela se fait par groupes. Avec Parker, le **SSID**, l'**ID mesh** et le **port VPN** changent. Lisez cet article avant de mettre à jour des nœuds à la main.
+**En bref :** Parker a maintenant une version prête pour la publication : **v2026.11.2-parker12**. C'est pourquoi nous agrandissons le cercle de test. Certains nœuds avec l'ancien firmware reçoivent maintenant Parker automatiquement. Cela se fait par groupes. Avec Parker, le **SSID de Munich**, l'**ID mesh** et le **port VPN** changent. Lisez cet article avant de mettre à jour des nœuds à la main.
 
 Articles précédents : [Parker : tests expérimentaux]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker devient plus stable]({% post_url 2026-11-21-parker-stabiler %}) et [Parker après le week-end]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
@@ -174,23 +178,25 @@ Articles précédents : [Parker : tests expérimentaux]({% post_url 2026-11-18-p
 - Les nœuds sur l'ancien canal `parker` passent automatiquement à **experimental** lors de la mise à jour.
 - Tous les autres nœuds gardent leur canal.
 
-## Un seul SSID au lieu de plusieurs
+## SSID : Munich n'a plus qu'un seul SSID
 
-Avant, chaque domaine de Munich avait son propre SSID, par exemple `muenchen.freifunk.net/muc_sued`. Avec Parker, il y a **un seul SSID : `muenchen.freifunk.net`**. Il y a aussi le SSID chiffré **`muenchen.freifunk.net/encrypted`**.
+Avant, chaque domaine de Munich avait son propre SSID, par exemple `muenchen.freifunk.net/muc_sued`. Avec Parker, Munich a **un seul SSID : `muenchen.freifunk.net`**. Il y a aussi le SSID chiffré **`muenchen.freifunk.net/encrypted`**.
+
+Les autres communautés gardent leur propre SSID. Le tableau ci-dessous montre tous les SSID.
 
 - Les 14 domaines de Munich deviennent **un seul domaine**. Les anciens codes de domaine fonctionnent toujours. Vous n'avez pas à changer le domaine.
 - Le SSID chiffré utilise **OWE**. Il est toujours activé et n'a pas de mot de passe. Seuls les routeurs compatibles MFP (Management Frame Protection) l'émettent. Les petits routeurs émettent seulement le SSID ouvert.
-- Le nom du SSID change. Les appareils qui connaissent seulement l'ancien SSID doivent **se connecter à nouveau une fois**.
+- À Munich, le nom du SSID change. Les appareils qui connaissent seulement l'ancien SSID doivent **se connecter à nouveau une fois**.
 
-Les autres communautés :
+Toutes les communautés avec Parker :
 
 | Communauté | SSID avant | SSID avec Parker | SSID chiffré |
 |---|---|---|---|
 | Munich | `muenchen.freifunk.net/<domaine>` | `muenchen.freifunk.net` | `muenchen.freifunk.net/encrypted` |
-| Donau-Ries | `Freifunk-Donau-Ries` | identique | `Freifunk-Donau-Ries/encrypted` |
-| Wertingen | `wertingen.freifunk.net` | identique | `wertingen.freifunk.net/encrypted` |
-| Dillingen | `freifunk-dillingen-donau.de` | identique | aucun |
-| Bachtal | `@Bachtal` | identique | aucun |
+| Donau-Ries | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries/encrypted` |
+| Wertingen | `wertingen.freifunk.net` | `wertingen.freifunk.net` | `wertingen.freifunk.net/encrypted` |
+| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | aucun |
+| Bachtal | `@Bachtal` | `@Bachtal` | aucun |
 
 À Donau-Ries, les 3 domaines (Mitte, Nordwest, Süd) deviennent un seul domaine. À Wertingen, les 2 domaines (City, Events) deviennent un seul domaine.
 
@@ -230,7 +236,7 @@ Pour trouver l'image : ouvrez le sélecteur de firmware sur [firmware.ffmuc.net]
 
 ## Parker: el círculo de pruebas crece. Nuevo SSID, nuevo mesh, un solo puerto VPN
 
-**En resumen:** Parker tiene ahora una versión lista para publicar: **v2026.11.2-parker12**. Por eso ampliamos el círculo de pruebas. Algunos nodos con el firmware antiguo reciben ahora Parker de forma automática. Esto ocurre por grupos. Con Parker cambian el **SSID**, el **ID de mesh** y el **puerto VPN**. Lee este artículo antes de actualizar nodos a mano.
+**En resumen:** Parker tiene ahora una versión lista para publicar: **v2026.11.2-parker12**. Por eso ampliamos el círculo de pruebas. Algunos nodos con el firmware antiguo reciben ahora Parker de forma automática. Esto ocurre por grupos. Con Parker cambian el **SSID de Múnich**, el **ID de mesh** y el **puerto VPN**. Lee este artículo antes de actualizar nodos a mano.
 
 Artículos anteriores: [Parker: pruebas experimentales]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker es más estable]({% post_url 2026-11-21-parker-stabiler %}) y [Parker después del fin de semana]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
@@ -248,23 +254,25 @@ Artículos anteriores: [Parker: pruebas experimentales]({% post_url 2026-11-18-p
 - Los nodos en el antiguo canal `parker` pasan automáticamente a **experimental** durante la actualización.
 - Todos los demás nodos conservan su canal.
 
-## Un solo SSID en lugar de muchos
+## SSID: Múnich tiene un solo SSID
 
-Hasta ahora, cada dominio de Múnich tenía su propio SSID, por ejemplo `muenchen.freifunk.net/muc_sued`. Con Parker hay **un solo SSID: `muenchen.freifunk.net`**. Además está el SSID cifrado **`muenchen.freifunk.net/encrypted`**.
+Hasta ahora, cada dominio de Múnich tenía su propio SSID, por ejemplo `muenchen.freifunk.net/muc_sued`. Con Parker, Múnich tiene **un solo SSID: `muenchen.freifunk.net`**. Además está el SSID cifrado **`muenchen.freifunk.net/encrypted`**.
+
+Las otras comunidades conservan su propio SSID. La tabla de abajo muestra todos los SSID.
 
 - Los 14 dominios de Múnich pasan a ser **un solo dominio**. Los códigos de dominio antiguos siguen funcionando. No tienes que cambiar el dominio.
 - El SSID cifrado usa **OWE**. Siempre está activado y no tiene contraseña. Solo los routers compatibles con MFP (Management Frame Protection) lo emiten. Los routers pequeños emiten solo el SSID abierto.
-- El nombre del SSID cambia. Los dispositivos que solo conocen el SSID antiguo deben **conectarse de nuevo una vez**.
+- En Múnich, el nombre del SSID cambia. Los dispositivos que solo conocen el SSID antiguo deben **conectarse de nuevo una vez**.
 
-Las otras comunidades:
+Todas las comunidades con Parker:
 
 | Comunidad | SSID antes | SSID con Parker | SSID cifrado |
 |---|---|---|---|
 | Múnich | `muenchen.freifunk.net/<dominio>` | `muenchen.freifunk.net` | `muenchen.freifunk.net/encrypted` |
-| Donau-Ries | `Freifunk-Donau-Ries` | igual | `Freifunk-Donau-Ries/encrypted` |
-| Wertingen | `wertingen.freifunk.net` | igual | `wertingen.freifunk.net/encrypted` |
-| Dillingen | `freifunk-dillingen-donau.de` | igual | ninguno |
-| Bachtal | `@Bachtal` | igual | ninguno |
+| Donau-Ries | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries/encrypted` |
+| Wertingen | `wertingen.freifunk.net` | `wertingen.freifunk.net` | `wertingen.freifunk.net/encrypted` |
+| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | ninguno |
+| Bachtal | `@Bachtal` | `@Bachtal` | ninguno |
 
 En Donau-Ries, los 3 dominios (Mitte, Nordwest, Süd) pasan a ser un solo dominio. En Wertingen, los 2 dominios (City, Events) pasan a ser un solo dominio.
 
@@ -304,7 +312,7 @@ Cómo encontrar la imagen: abre el selector de firmware en [firmware.ffmuc.net](
 
 ## Parker: коло тестування зростає. Новий SSID, новий mesh, один порт VPN
 
-**Коротко:** Parker тепер має версію, готову до релізу: **v2026.11.2-parker12**. Тому ми розширюємо коло тестування. Деякі вузли зі старою прошивкою тепер отримують Parker автоматично. Це відбувається групами. З Parker змінюються **SSID**, **ID mesh** і **порт VPN**. Прочитайте цей допис, перш ніж оновлювати вузли вручну.
+**Коротко:** Parker тепер має версію, готову до релізу: **v2026.11.2-parker12**. Тому ми розширюємо коло тестування. Деякі вузли зі старою прошивкою тепер отримують Parker автоматично. Це відбувається групами. З Parker змінюються **мюнхенський SSID**, **ID mesh** і **порт VPN**. Прочитайте цей допис, перш ніж оновлювати вузли вручну.
 
 Попередні дописи: [Parker: експериментальні тести]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker стає стабільнішим]({% post_url 2026-11-21-parker-stabiler %}) і [Parker після вихідних]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}).
 
@@ -322,23 +330,25 @@ Cómo encontrar la imagen: abre el selector de firmware en [firmware.ffmuc.net](
 - Вузли на старому каналі `parker` під час оновлення автоматично переходять на **experimental**.
 - Усі інші вузли залишаються на своєму каналі.
 
-## Один SSID замість багатьох
+## SSID: Мюнхен має лише один SSID
 
-Раніше кожен мюнхенський домен мав свій SSID, наприклад `muenchen.freifunk.net/muc_sued`. З Parker є **один SSID: `muenchen.freifunk.net`**. Також є зашифрований SSID **`muenchen.freifunk.net/encrypted`**.
+Раніше кожен мюнхенський домен мав свій SSID, наприклад `muenchen.freifunk.net/muc_sued`. З Parker Мюнхен має **один SSID: `muenchen.freifunk.net`**. Також є зашифрований SSID **`muenchen.freifunk.net/encrypted`**.
+
+Інші спільноти зберігають свій власний SSID. Таблиця нижче показує всі SSID.
 
 - 14 мюнхенських доменів стають **одним доменом**. Старі коди доменів працюють далі. Змінювати домен не потрібно.
 - Зашифрований SSID використовує **OWE**. Він завжди увімкнений і не має пароля. Його передають лише роутери з підтримкою MFP (Management Frame Protection). Малі роутери передають лише відкритий SSID.
-- Назва SSID змінюється. Пристрої, які знають лише старий SSID, треба **один раз підключити знову**.
+- У Мюнхені назва SSID змінюється. Пристрої, які знають лише старий SSID, треба **один раз підключити знову**.
 
-Інші спільноти:
+Усі спільноти з Parker:
 
 | Спільнота | SSID раніше | SSID з Parker | Зашифрований SSID |
 |---|---|---|---|
 | Мюнхен | `muenchen.freifunk.net/<домен>` | `muenchen.freifunk.net` | `muenchen.freifunk.net/encrypted` |
-| Donau-Ries | `Freifunk-Donau-Ries` | без змін | `Freifunk-Donau-Ries/encrypted` |
-| Wertingen | `wertingen.freifunk.net` | без змін | `wertingen.freifunk.net/encrypted` |
-| Dillingen | `freifunk-dillingen-donau.de` | без змін | немає |
-| Bachtal | `@Bachtal` | без змін | немає |
+| Donau-Ries | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries` | `Freifunk-Donau-Ries/encrypted` |
+| Wertingen | `wertingen.freifunk.net` | `wertingen.freifunk.net` | `wertingen.freifunk.net/encrypted` |
+| Dillingen | `freifunk-dillingen-donau.de` | `freifunk-dillingen-donau.de` | немає |
+| Bachtal | `@Bachtal` | `@Bachtal` | немає |
 
 У Donau-Ries 3 домени (Mitte, Nordwest, Süd) стають одним доменом. У Wertingen 2 домени (City, Events) стають одним доменом.
 
