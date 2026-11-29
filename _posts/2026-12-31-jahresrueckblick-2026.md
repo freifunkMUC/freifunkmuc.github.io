@@ -23,11 +23,21 @@ translations: [en, fr, es, ua]
 
 **Die Highlights in Kürze:**
 
+- **Firmware:** Update-Hänger vom Januar gefunden und behoben, der Fix ist im offiziellen Linux-Kernel
 - **Parker:** ein neues, IPv6-basiertes Netzdesign für ein stabileres und größeres Netz
 - **Meet:** Live-Untertitel, Zuschauermodus, reservierte Räume ohne Konto und eine neue Desktop-App
 - **DNS:** automatisch verschlüsselt, bei European Alternatives gelistet und nativ in CachyOS
 - **Neue Werkzeuge:** föderierte Freifunk-Karte, DNS-Einrichtungshilfe und IP Lookup
 - **Politik:** Stellungnahmen gegen IP-Adressspeicherung und Chatkontrolle
+
+---
+
+## Firmware: Probleme gefunden und behoben
+
+- **Januar:** Beim Stable-Rollout blieben rund 10 % der Knoten beim Update hängen. Mit [Logs aus der Community]({% post_url 2026-01-06-auffaelligkeiten-stable-firmware-rollout %}) fanden wir die Ursache: einen Fehler in batman-adv.
+- Der Fix ist jetzt **im offiziellen Linux-Kernel**. Die Firmware v2025.12.3 enthält ihn. Wir haben dazu eine [Anleitung für ein sicheres manuelles Update]({% post_url 2026-07-02-firmware-update-haenger-vermeiden %}) veröffentlicht.
+
+Danke an alle, die Logs geschickt, getestet und Fehler gemeldet haben!
 
 ---
 
@@ -41,13 +51,6 @@ Heute bilden alle Knoten ein großes gemeinsames Netz. Jeder Knoten hört den Hi
 - Wenige Tage später: [die großen Fehler sind behoben]({% post_url 2026-11-21-parker-stabiler %}), erste große Installationen laufen
 - [Kurs auf Stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}): zwei Standorte (München und Wien) mit automatischem Umschalten, IPv4 über IPv6, verschlüsseltes WLAN (OWE), bis zu 1021 Clients pro Knoten und ein **Event-Modus** für große Veranstaltungen
 - Im Labor: **etwa 4000 Clients auf einem Knoten**, kein Client ging verloren
-
-### Firmware
-
-- **Januar:** Beim Stable-Rollout blieben rund 10 % der Knoten beim Update hängen. Mit [Logs aus der Community]({% post_url 2026-01-06-auffaelligkeiten-stable-firmware-rollout %}) fanden wir die Ursache: einen Fehler in batman-adv.
-- Der Fix ist jetzt **im offiziellen Linux-Kernel**. Die Firmware v2025.12.3 enthält ihn. Wir haben dazu eine [Anleitung für ein sicheres manuelles Update]({% post_url 2026-07-02-firmware-update-haenger-vermeiden %}) veröffentlicht.
-
-Danke an alle, die Logs geschickt, getestet und Fehler gemeldet haben!
 
 ---
 
@@ -145,11 +148,21 @@ Danke an alle Knotenbetreiber:innen, Tester:innen, Spender:innen, Mitglieder, Sp
 
 **Highlights:**
 
+- **Firmware:** the update hangs from January found and fixed, the fix is in the official Linux kernel
 - **Parker:** a new IPv6-based network design for a more stable and larger network
 - **Meet:** live captions, visitor mode, reserved rooms without an account and a new desktop app
 - **DNS:** automatically encrypted, listed on European Alternatives and built into CachyOS
 - **New tools:** federated Freifunk map, DNS setup guide and IP lookup
 - **Policy:** statements against IP address retention and chat control
+
+---
+
+## Firmware: problems found and fixed
+
+- **January:** During the stable rollout, about 10 % of nodes hung during the update. With [logs from the community]({% post_url 2026-01-06-auffaelligkeiten-stable-firmware-rollout %}) we found the cause: a bug in batman-adv.
+- The fix is now **in the official Linux kernel**. Firmware v2025.12.3 contains it. We published a [guide for a safe manual update]({% post_url 2026-07-02-firmware-update-haenger-vermeiden %}).
+
+Thank you to everyone who sent logs, tested and reported bugs!
 
 ---
 
@@ -163,13 +176,6 @@ Today, all nodes form one large shared network. Each node hears the background t
 - A few days later: [the large bugs are fixed]({% post_url 2026-11-21-parker-stabiler %}), first large sites run Parker
 - [On the way to stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}): two sites (Munich and Vienna) with automatic failover, IPv4 over IPv6, encrypted Wi-Fi (OWE), up to 1021 clients per node and an **event mode** for large events
 - In the lab: **about 4000 clients on one node**, no client lost
-
-### Firmware
-
-- **January:** During the stable rollout, about 10 % of nodes hung during the update. With [logs from the community]({% post_url 2026-01-06-auffaelligkeiten-stable-firmware-rollout %}) we found the cause: a bug in batman-adv.
-- The fix is now **in the official Linux kernel**. Firmware v2025.12.3 contains it. We published a [guide for a safe manual update]({% post_url 2026-07-02-firmware-update-haenger-vermeiden %}).
-
-Thank you to everyone who sent logs, tested and reported bugs!
 
 ---
 
@@ -265,8 +271,8 @@ Thank you to all node operators, testers, donors, members, sponsors and partner 
   </div>
 </div>
 
-- **Parker :** une nouvelle architecture réseau basée sur IPv6, plus stable et plus évolutive. Première firmware expérimentale en novembre, [en route vers la version stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En laboratoire : environ 4000 clients sur un seul nœud.
 - **Firmware :** la cause des blocages lors de la mise à jour de janvier (un bug dans batman-adv) a été trouvée grâce à la communauté. Le correctif est maintenant dans le noyau Linux officiel.
+- **Parker :** une nouvelle architecture réseau basée sur IPv6, plus stable et plus évolutive. Première firmware expérimentale en novembre, [en route vers la version stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En laboratoire : environ 4000 clients sur un seul nœud.
 - **Meet :** [sous-titres en direct et mode spectateur]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [salles réservées sans compte]({% post_url 2026-10-17-meet-zuschauer-raeume %}), nouvelle [application de bureau]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}) et salles réservées sur la page d'accueil.
 - **DNS :** support de RFC 9462/9463, [référencé sur European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), [dns-setup.ffmuc.net](https://dns-setup.ffmuc.net), intégré à CachyOS et [chiffrement automatique]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}) grâce à un certificat avec adresses IP.
 - **Nouveaux outils :** [carte Freifunk fédérée](https://federated-map.ffmuc.net/) et [ip.ffmuc.net](https://ip.ffmuc.net).
@@ -297,8 +303,8 @@ Merci à toutes et à tous !
   </div>
 </div>
 
-- **Parker:** un nuevo diseño de red basado en IPv6, más estable y escalable. Primera firmware experimental en noviembre, [en camino a la versión estable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En el laboratorio: unos 4000 clientes en un solo nodo.
 - **Firmware:** gracias a la comunidad encontramos la causa de los bloqueos en la actualización de enero (un error en batman-adv). La corrección ya está en el kernel oficial de Linux.
+- **Parker:** un nuevo diseño de red basado en IPv6, más estable y escalable. Primera firmware experimental en noviembre, [en camino a la versión estable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En el laboratorio: unos 4000 clientes en un solo nodo.
 - **Meet:** [subtítulos en vivo y modo espectador]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [salas reservadas sin cuenta]({% post_url 2026-10-17-meet-zuschauer-raeume %}), nueva [aplicación de escritorio]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}) y salas reservadas en la página de inicio.
 - **DNS:** soporte de RFC 9462/9463, [listado en European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), [dns-setup.ffmuc.net](https://dns-setup.ffmuc.net), integrado en CachyOS y [cifrado automático]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}) con un certificado con direcciones IP.
 - **Nuevas herramientas:** [mapa Freifunk federado](https://federated-map.ffmuc.net/) e [ip.ffmuc.net](https://ip.ffmuc.net).
@@ -329,8 +335,8 @@ Apóyanos: [spende.ffmuc.net](https://spende.ffmuc.net) · [mitglieder.ffmuc.net
   </div>
 </div>
 
-- **Parker:** новий дизайн мережі на основі IPv6 — стабільніший і масштабованіший. Перша експериментальна прошивка в листопаді, [на шляху до стабільної версії]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). У лабораторії: близько 4000 клієнтів на одному вузлі.
 - **Прошивка:** завдяки спільноті ми знайшли причину зависань під час оновлення в січні (помилка в batman-adv). Виправлення вже є в офіційному ядрі Linux.
+- **Parker:** новий дизайн мережі на основі IPv6 — стабільніший і масштабованіший. Перша експериментальна прошивка в листопаді, [на шляху до стабільної версії]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). У лабораторії: близько 4000 клієнтів на одному вузлі.
 - **Meet:** [живі субтитри та режим глядача]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [зарезервовані кімнати без облікового запису]({% post_url 2026-10-17-meet-zuschauer-raeume %}), новий [настільний застосунок]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}) і зарезервовані кімнати на стартовій сторінці.
 - **DNS:** підтримка RFC 9462/9463, [у списку European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), [dns-setup.ffmuc.net](https://dns-setup.ffmuc.net), вбудовано в CachyOS і [автоматичне шифрування]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}) завдяки сертифікату з IP-адресами.
 - **Нові інструменти:** [федеративна карта Freifunk](https://federated-map.ffmuc.net/) та [ip.ffmuc.net](https://ip.ffmuc.net).
