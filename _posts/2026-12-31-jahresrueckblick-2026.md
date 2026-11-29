@@ -51,6 +51,7 @@ Heute bilden alle Knoten ein großes gemeinsames Netz. Jeder Knoten hört den Hi
 - Wenige Tage später: [die großen Fehler sind behoben]({% post_url 2026-11-21-parker-stabiler %}), erste große Installationen laufen
 - [Kurs auf Stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}): zwei Standorte (München und Wien) mit automatischem Umschalten, IPv4 über IPv6, verschlüsseltes WLAN (OWE), bis zu 1021 Clients pro Knoten und ein **Event-Modus** für große Veranstaltungen
 - Im Labor: **etwa 4000 Clients auf einem Knoten**, kein Client ging verloren
+- Ende November: [der Testkreis wächst]({% post_url 2026-11-29-parker-testkreis-waechst %}). Erste Knoten bekommen Parker automatisch, München bekommt seine alte SSID `muenchen.freifunk.net` zurück
 
 ---
 
@@ -176,6 +177,7 @@ Today, all nodes form one large shared network. Each node hears the background t
 - A few days later: [the large bugs are fixed]({% post_url 2026-11-21-parker-stabiler %}), first large sites run Parker
 - [On the way to stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}): two sites (Munich and Vienna) with automatic failover, IPv4 over IPv6, encrypted Wi-Fi (OWE), up to 1021 clients per node and an **event mode** for large events
 - In the lab: **about 4000 clients on one node**, no client lost
+- End of November: [the test group grows]({% post_url 2026-11-29-parker-testkreis-waechst %}). First nodes get Parker automatically, and Munich gets its old SSID `muenchen.freifunk.net` back
 
 ---
 
@@ -272,7 +274,7 @@ Thank you to all node operators, testers, donors, members, sponsors and partner 
 </div>
 
 - **Firmware :** la cause des blocages lors de la mise à jour de janvier (un bug dans batman-adv) a été trouvée grâce à la communauté. Le correctif est maintenant dans le noyau Linux officiel.
-- **Parker :** une nouvelle architecture réseau basée sur IPv6, plus stable et plus évolutive. Première firmware expérimentale en novembre, [en route vers la version stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En laboratoire : environ 4000 clients sur un seul nœud.
+- **Parker :** une nouvelle architecture réseau basée sur IPv6, plus stable et plus évolutive. Première firmware expérimentale en novembre, [en route vers la version stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En laboratoire : environ 4000 clients sur un seul nœud. Fin novembre, [le groupe de test s'agrandit]({% post_url 2026-11-29-parker-testkreis-waechst %}) et Munich retrouve son ancien SSID `muenchen.freifunk.net`.
 - **Meet :** [sous-titres en direct et mode spectateur]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [salles réservées sans compte]({% post_url 2026-10-17-meet-zuschauer-raeume %}), nouvelle [application de bureau]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}) et salles réservées sur la page d'accueil.
 - **DNS :** support de RFC 9462/9463, [référencé sur European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), [dns-setup.ffmuc.net](https://dns-setup.ffmuc.net), intégré à CachyOS et [chiffrement automatique]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}) grâce à un certificat avec adresses IP.
 - **Nouveaux outils :** [carte Freifunk fédérée](https://federated-map.ffmuc.net/) et [ip.ffmuc.net](https://ip.ffmuc.net).
@@ -304,7 +306,7 @@ Merci à toutes et à tous !
 </div>
 
 - **Firmware:** gracias a la comunidad encontramos la causa de los bloqueos en la actualización de enero (un error en batman-adv). La corrección ya está en el kernel oficial de Linux.
-- **Parker:** un nuevo diseño de red basado en IPv6, más estable y escalable. Primera firmware experimental en noviembre, [en camino a la versión estable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En el laboratorio: unos 4000 clientes en un solo nodo.
+- **Parker:** un nuevo diseño de red basado en IPv6, más estable y escalable. Primera firmware experimental en noviembre, [en camino a la versión estable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En el laboratorio: unos 4000 clientes en un solo nodo. A finales de noviembre, [el grupo de prueba crece]({% post_url 2026-11-29-parker-testkreis-waechst %}) y Múnich recupera su antiguo SSID `muenchen.freifunk.net`.
 - **Meet:** [subtítulos en vivo y modo espectador]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [salas reservadas sin cuenta]({% post_url 2026-10-17-meet-zuschauer-raeume %}), nueva [aplicación de escritorio]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}) y salas reservadas en la página de inicio.
 - **DNS:** soporte de RFC 9462/9463, [listado en European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), [dns-setup.ffmuc.net](https://dns-setup.ffmuc.net), integrado en CachyOS y [cifrado automático]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}) con un certificado con direcciones IP.
 - **Nuevas herramientas:** [mapa Freifunk federado](https://federated-map.ffmuc.net/) e [ip.ffmuc.net](https://ip.ffmuc.net).
@@ -336,7 +338,7 @@ Apóyanos: [spende.ffmuc.net](https://spende.ffmuc.net) · [mitglieder.ffmuc.net
 </div>
 
 - **Прошивка:** завдяки спільноті ми знайшли причину зависань під час оновлення в січні (помилка в batman-adv). Виправлення вже є в офіційному ядрі Linux.
-- **Parker:** новий дизайн мережі на основі IPv6 — стабільніший і масштабованіший. Перша експериментальна прошивка в листопаді, [на шляху до стабільної версії]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). У лабораторії: близько 4000 клієнтів на одному вузлі.
+- **Parker:** новий дизайн мережі на основі IPv6 — стабільніший і масштабованіший. Перша експериментальна прошивка в листопаді, [на шляху до стабільної версії]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). У лабораторії: близько 4000 клієнтів на одному вузлі. Наприкінці листопада [тестова група зростає]({% post_url 2026-11-29-parker-testkreis-waechst %}), а Мюнхен повертає свій старий SSID `muenchen.freifunk.net`.
 - **Meet:** [живі субтитри та режим глядача]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [зарезервовані кімнати без облікового запису]({% post_url 2026-10-17-meet-zuschauer-raeume %}), новий [настільний застосунок]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}) і зарезервовані кімнати на стартовій сторінці.
 - **DNS:** підтримка RFC 9462/9463, [у списку European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), [dns-setup.ffmuc.net](https://dns-setup.ffmuc.net), вбудовано в CachyOS і [автоматичне шифрування]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}) завдяки сертифікату з IP-адресами.
 - **Нові інструменти:** [федеративна карта Freifunk](https://federated-map.ffmuc.net/) та [ip.ffmuc.net](https://ip.ffmuc.net).
