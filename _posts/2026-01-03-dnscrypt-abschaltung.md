@@ -10,6 +10,8 @@ translations: [en, fr, es, ua]
 
 ## Abschaltung von DNSCrypt
 
+> **Update Dezember 2026:** DNSCrypt bleibt in Betrieb. Die Timeouts hatten eine Ursache, die wir beheben konnten. Die aktuellen Adressen und Stamps stehen im [Wiki](https://ffmuc.net/wiki/doku.php?id=knb:dohdot).
+
 Wir haben uns dazu entschlossen, **nach Ende Februar 2026** die DNSCrypt Endpoints von unseren [öffentlichen DNS Resolvern](https://ffmuc.net/wiki/doku.php?id=knb:dohdot) abzuschalten.
 
 Wir bekommen immer wieder Meldungen bezüglich Timeouts und anderer Fehler, die wir aber leider nicht vernünftig troubleshooten können, insbesondere da im ehrenamtlichen Team der Admins kein DNSCrypt-Nutzer/keine DNSCrypt-Nutzerin ist.
@@ -40,6 +42,8 @@ Bei Fragen oder Anmerkungen könnt ihr euch jederzeit bei uns im Chat melden: <h
 <section data-lang="en" class="language-content" markdown="1">
 
 ## Disabling DNSCrypt
+
+> **Update December 2026:** DNSCrypt stays. We found and fixed the cause of the timeouts. Current addresses and stamps are in the [wiki](https://ffmuc.net/wiki/doku.php?id=knb:dohdot).
 
 We have decided to disable the DNSCrypt endpoints of our [public DNS resolvers](https://ffmuc.net/wiki/doku.php?id=knb:dohdot) after the **end of February 2026**.
 
@@ -72,6 +76,8 @@ If you have questions or comments, please reach out to us in our chat: <https://
 
 ## Désactivation de DNSCrypt
 
+> **Mise à jour décembre 2026 :** DNSCrypt reste en service. Nous avons trouvé et corrigé la cause des timeouts. Les adresses et stamps actuels se trouvent dans le [wiki](https://ffmuc.net/wiki/doku.php?id=knb:dohdot).
+
 Nous avons décidé de désactiver les points de terminaison DNSCrypt de nos [résolveurs DNS publics](https://ffmuc.net/wiki/doku.php?id=knb:dohdot) après la **fin février 2026**.
 
 Nous recevons régulièrement des signalements concernant des délais d'attente et d'autres erreurs que nous ne pouvons malheureusement pas résoudre correctement, en particulier parce qu'aucun membre de l'équipe administrative bénévole n'utilise DNSCrypt.
@@ -103,6 +109,8 @@ Pour toute question ou remarque, n'hésitez pas à nous contacter dans notre cha
 
 ## Desactivación de DNSCrypt
 
+> **Actualización diciembre de 2026:** DNSCrypt sigue en servicio. Encontramos y corregimos la causa de los timeouts. Las direcciones y stamps actuales están en la [wiki](https://ffmuc.net/wiki/doku.php?id=knb:dohdot).
+
 Hemos decidido desactivar los puntos finales DNSCrypt de nuestros [resolutores DNS públicos](https://ffmuc.net/wiki/doku.php?id=knb:dohdot) después del **final de febrero de 2026**.
 
 Recibimos repetidamente informes sobre tiempos de espera y otros errores que desafortunadamente no podemos solucionar adecuadamente, especialmente porque ningún miembro del equipo administrativo voluntario utiliza DNSCrypt.
@@ -133,6 +141,8 @@ Si tienes preguntas o comentarios, puedes contactarnos en nuestro chat en cualqu
 <section data-lang="ua" class="language-content" markdown="1">
 
 ## Вимкнення DNSCrypt
+
+> **Оновлення, грудень 2026:** DNSCrypt залишається. Ми знайшли й усунули причину таймаутів. Актуальні адреси та stamps є у [вікі](https://ffmuc.net/wiki/doku.php?id=knb:dohdot).
 
 Ми вирішили вимкнути кінцеві точки DNSCrypt наших [публічних DNS-розпрацьовувачів](https://ffmuc.net/wiki/doku.php?id=knb:dohdot) після **кінця лютого 2026 року**.
 
