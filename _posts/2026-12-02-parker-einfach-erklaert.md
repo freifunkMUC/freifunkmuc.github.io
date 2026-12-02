@@ -56,12 +56,14 @@ Eine App geht trotzdem nicht? Sag uns den Namen der App und dein Gerät (siehe u
 | Netz | Ein großes gemeinsames Netz für alle Knoten einer Domäne | Jeder Knoten hat ein eigenes Netz und routet |
 | IPv4 für Clients | Vom Gateway, über das ganze Netz | Vom eigenen Knoten, unterwegs als IPv6 |
 | IPv6 für Clients | Ein Präfix für die ganze Domäne | Ein eigenes Präfix pro Knoten und Standort |
-| WLAN-Name (München) | `muenchen.freifunk.net/<Domäne>` | `muenchen.freifunk.net` und `muenchen.freifunk.net/encrypted` |
-| Mesh-ID | Eine pro Domäne | `ffmuc-mesh` |
+| WLAN-Name (München) | `muenchen.freifunk.net/<Domäne>` | `muenchen.freifunk.net` |
+| Mesh-ID | Eine pro Domäne | Nur noch eine für alle |
 | VPN-Port | UDP 40002 bis 40192 | UDP 40000 |
 
 - **Parker-Knoten meshen nicht mit Knoten mit der alten Firmware.** Aktualisiere alle Knoten in deinem Mesh.
 - **Dein Heimnetz bleibt getrennt.** Freifunk-Clients erreichen dein privates Netz nicht.
+- Im Moment testen wir zusätzlich die SSID `muenchen.freifunk.net/encrypted` (OWE).
+- Die WLAN-Namen der anderen Communitys stehen im [letzten Beitrag]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
 ## Warum ist Parker stabiler?
 
@@ -75,15 +77,6 @@ Eine App geht trotzdem nicht? Sag uns den Namen der App und dein Gerät (siehe u
 - Antworten alle Gateways eines Standorts nicht, nutzt der Knoten den **anderen Standort**.
 - Der Knoten wechselt erst zurück, wenn der Standort wieder stabil ist (3 Antworten und mindestens 10 Sekunden).
 - **Bewusster Kompromiss:** Bei einem Wechsel des Standorts laufen IPv6-Verbindungen weiter. IPv4-Verbindungen starten neu.
-
-## Was ist das WLAN `muenchen.freifunk.net/encrypted`?
-
-- Das ist das **gleiche Freifunk-Netz** mit verschlüsseltem Funk. Die Technik heißt **OWE** (Wi-Fi Enhanced Open).
-- **Du brauchst kein Passwort.** Der Funk zwischen deinem Gerät und dem Knoten ist trotzdem verschlüsselt.
-- Das WLAN ist **immer an**. Nur Router mit WPA3-Unterstützung senden es. Kleine Router senden nur das offene WLAN.
-- Dein Gerät muss OWE unterstützen. Ältere Geräte zeigen dieses WLAN nicht an oder verbinden sich nicht. Nutze dann das offene WLAN.
-- OWE verschlüsselt nur den Funk. Nutze für deine Daten weiter HTTPS.
-- Die WLAN-Namen der anderen Communitys stehen im [letzten Beitrag]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
 ## Ist mein Gerät sicher?
 
@@ -159,12 +152,14 @@ An app still does not work? Tell us the name of the app and your device (see bel
 | Network | One large shared network for all nodes of a domain | Each node has its own network and routes |
 | IPv4 for clients | From the gateway, over the full network | From your own node, sent as IPv6 |
 | IPv6 for clients | One prefix for the full domain | One prefix for each node and site |
-| Wi-Fi name (Munich) | `muenchen.freifunk.net/<domain>` | `muenchen.freifunk.net` and `muenchen.freifunk.net/encrypted` |
-| Mesh ID | One for each domain | `ffmuc-mesh` |
+| Wi-Fi name (Munich) | `muenchen.freifunk.net/<domain>` | `muenchen.freifunk.net` |
+| Mesh ID | One for each domain | Only one for all |
 | VPN port | UDP 40002 to 40192 | UDP 40000 |
 
 - **Parker nodes do not mesh with nodes with the old firmware.** Update all nodes in your mesh.
 - **Your home network stays separate.** Freifunk clients cannot reach your private network.
+- At the moment we also test the SSID `muenchen.freifunk.net/encrypted` (OWE).
+- The Wi-Fi names of the other communities are in the [last post]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
 ## Why is Parker more stable?
 
@@ -178,15 +173,6 @@ An app still does not work? Tell us the name of the app and your device (see bel
 - When all gateways of a site do not answer, the node uses the **other site**.
 - The node goes back only when the site is stable again (3 answers and at least 10 seconds).
 - **Known compromise:** when the site changes, IPv6 connections continue. IPv4 connections start again.
-
-## What is the Wi-Fi `muenchen.freifunk.net/encrypted`?
-
-- It is the **same Freifunk network** with encrypted radio. The technology is **OWE** (Wi-Fi Enhanced Open).
-- **You need no password.** The radio between your device and the node is still encrypted.
-- This Wi-Fi is **always on**. Only routers with WPA3 support send it. Small routers send only the open Wi-Fi.
-- Your device must support OWE. Older devices do not show this Wi-Fi or do not connect. Then use the open Wi-Fi.
-- OWE encrypts only the radio. Continue to use HTTPS for your data.
-- The Wi-Fi names of the other communities are in the [last post]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
 ## Is my device safe?
 
@@ -262,12 +248,14 @@ Une application ne fonctionne toujours pas ? Donnez-nous le nom de l'application
 | Réseau | Un grand réseau partagé pour tous les nœuds d'un domaine | Chaque nœud a son propre réseau et route |
 | IPv4 pour les clients | De la passerelle, à travers tout le réseau | De votre propre nœud, transporté en IPv6 |
 | IPv6 pour les clients | Un préfixe pour tout le domaine | Un préfixe pour chaque nœud et chaque site |
-| Nom du Wi-Fi (Munich) | `muenchen.freifunk.net/<domaine>` | `muenchen.freifunk.net` et `muenchen.freifunk.net/encrypted` |
-| ID du mesh | Un par domaine | `ffmuc-mesh` |
+| Nom du Wi-Fi (Munich) | `muenchen.freifunk.net/<domaine>` | `muenchen.freifunk.net` |
+| ID du mesh | Un par domaine | Un seul pour tous |
 | Port VPN | UDP 40002 à 40192 | UDP 40000 |
 
 - **Les nœuds Parker ne font pas de mesh avec les nœuds à l'ancien firmware.** Mettez à jour tous les nœuds de votre mesh.
 - **Votre réseau domestique reste séparé.** Les clients Freifunk ne peuvent pas atteindre votre réseau privé.
+- En ce moment, nous testons aussi le SSID `muenchen.freifunk.net/encrypted` (OWE).
+- Les noms Wi-Fi des autres communautés sont dans le [dernier article]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
 ## Pourquoi Parker est-il plus stable ?
 
@@ -281,15 +269,6 @@ Une application ne fonctionne toujours pas ? Donnez-nous le nom de l'application
 - Quand aucune passerelle d'un site ne répond, le nœud utilise **l'autre site**.
 - Le nœud revient seulement quand le site est de nouveau stable (3 réponses et au moins 10 secondes).
 - **Compromis voulu :** lors d'un changement de site, les connexions IPv6 continuent. Les connexions IPv4 redémarrent.
-
-## Qu'est-ce que le Wi-Fi `muenchen.freifunk.net/encrypted` ?
-
-- C'est le **même réseau Freifunk** avec une radio chiffrée. La technologie s'appelle **OWE** (Wi-Fi Enhanced Open).
-- **Vous n'avez pas besoin de mot de passe.** La radio entre votre appareil et le nœud est quand même chiffrée.
-- Ce Wi-Fi est **toujours actif**. Seuls les routeurs avec prise en charge de WPA3 l'émettent. Les petits routeurs émettent seulement le Wi-Fi ouvert.
-- Votre appareil doit prendre en charge OWE. Les appareils plus anciens n'affichent pas ce Wi-Fi ou ne se connectent pas. Utilisez alors le Wi-Fi ouvert.
-- OWE chiffre seulement la radio. Continuez à utiliser HTTPS pour vos données.
-- Les noms Wi-Fi des autres communautés sont dans le [dernier article]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
 ## Mon appareil est-il protégé ?
 
@@ -365,12 +344,14 @@ Nuestras direcciones IPv6 empiezan por **`2001:678:ed0:`** (Múnich) o **`2001:6
 | Red | Una gran red compartida para todos los nodos de un dominio | Cada nodo tiene su propia red y enruta |
 | IPv4 para clientes | Del gateway, a través de toda la red | De tu propio nodo, transportado como IPv6 |
 | IPv6 para clientes | Un prefijo para todo el dominio | Un prefijo para cada nodo y sitio |
-| Nombre del Wi-Fi (Múnich) | `muenchen.freifunk.net/<dominio>` | `muenchen.freifunk.net` y `muenchen.freifunk.net/encrypted` |
-| ID de mesh | Uno por dominio | `ffmuc-mesh` |
+| Nombre del Wi-Fi (Múnich) | `muenchen.freifunk.net/<dominio>` | `muenchen.freifunk.net` |
+| ID de mesh | Uno por dominio | Solo uno para todos |
 | Puerto VPN | UDP 40002 a 40192 | UDP 40000 |
 
 - **Los nodos Parker no hacen mesh con nodos con el firmware antiguo.** Actualiza todos los nodos de tu mesh.
 - **Tu red de casa queda separada.** Los clientes de Freifunk no llegan a tu red privada.
+- En este momento probamos también el SSID `muenchen.freifunk.net/encrypted` (OWE).
+- Los nombres de Wi-Fi de las otras comunidades están en el [último artículo]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
 ## ¿Por qué Parker es más estable?
 
@@ -384,15 +365,6 @@ Nuestras direcciones IPv6 empiezan por **`2001:678:ed0:`** (Múnich) o **`2001:6
 - Si no responde ningún gateway de un sitio, el nodo usa el **otro sitio**.
 - El nodo solo vuelve cuando el sitio está estable de nuevo (3 respuestas y al menos 10 segundos).
 - **Compromiso consciente:** al cambiar de sitio, las conexiones IPv6 siguen. Las conexiones IPv4 empiezan de nuevo.
-
-## ¿Qué es el Wi-Fi `muenchen.freifunk.net/encrypted`?
-
-- Es la **misma red Freifunk** con radio cifrada. La tecnología se llama **OWE** (Wi-Fi Enhanced Open).
-- **No necesitas contraseña.** La radio entre tu dispositivo y el nodo está cifrada igualmente.
-- Este Wi-Fi está **siempre activo**. Solo lo emiten los routers con soporte de WPA3. Los routers pequeños solo emiten el Wi-Fi abierto.
-- Tu dispositivo debe soportar OWE. Los dispositivos más antiguos no muestran este Wi-Fi o no se conectan. Usa entonces el Wi-Fi abierto.
-- OWE solo cifra la radio. Sigue usando HTTPS para tus datos.
-- Los nombres de Wi-Fi de las otras comunidades están en el [último artículo]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
 ## ¿Está seguro mi dispositivo?
 
@@ -468,12 +440,14 @@ Nuestras direcciones IPv6 empiezan por **`2001:678:ed0:`** (Múnich) o **`2001:6
 | Мережа | Одна велика спільна мережа для всіх вузлів домену | Кожен вузол має власну мережу і маршрутизує |
 | IPv4 для клієнтів | Від шлюзу, через усю мережу | Від власного вузла, передається як IPv6 |
 | IPv6 для клієнтів | Один префікс для всього домену | Окремий префікс для кожного вузла і майданчика |
-| Назва Wi-Fi (Мюнхен) | `muenchen.freifunk.net/<домен>` | `muenchen.freifunk.net` і `muenchen.freifunk.net/encrypted` |
-| Mesh-ID | Один на домен | `ffmuc-mesh` |
+| Назва Wi-Fi (Мюнхен) | `muenchen.freifunk.net/<домен>` | `muenchen.freifunk.net` |
+| Mesh-ID | Один на домен | Лише один для всіх |
 | VPN-порт | UDP 40002–40192 | UDP 40000 |
 
 - **Вузли Parker не утворюють mesh з вузлами зі старою прошивкою.** Оновіть усі вузли у вашому mesh.
 - **Ваша домашня мережа залишається окремою.** Клієнти Freifunk не мають доступу до вашої приватної мережі.
+- Зараз ми додатково тестуємо SSID `muenchen.freifunk.net/encrypted` (OWE).
+- Назви Wi-Fi інших спільнот є в [попередній статті]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
 ## Чому Parker стабільніший?
 
@@ -487,15 +461,6 @@ Nuestras direcciones IPv6 empiezan por **`2001:678:ed0:`** (Múnich) o **`2001:6
 - Якщо не відповідає жоден шлюз майданчика, вузол використовує **інший майданчик**.
 - Вузол повертається лише тоді, коли майданчик знову стабільний (3 відповіді і щонайменше 10 секунд).
 - **Свідомий компроміс:** при зміні майданчика IPv6-з'єднання працюють далі. IPv4-з'єднання починаються знову.
-
-## Що таке Wi-Fi `muenchen.freifunk.net/encrypted`?
-
-- Це **та сама мережа Freifunk** із зашифрованим радіоканалом. Технологія називається **OWE** (Wi-Fi Enhanced Open).
-- **Пароль не потрібен.** Радіоканал між вашим пристроєм і вузлом усе одно зашифрований.
-- Ця мережа Wi-Fi **завжди увімкнена**. Її транслюють лише роутери з підтримкою WPA3. Маленькі роутери транслюють лише відкриту мережу.
-- Ваш пристрій має підтримувати OWE. Старші пристрої не показують цю мережу або не підключаються. Тоді використовуйте відкриту мережу.
-- OWE шифрує лише радіоканал. Для ваших даних і далі використовуйте HTTPS.
-- Назви Wi-Fi інших спільнот є в [попередній статті]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
 ## Чи захищений мій пристрій?
 
