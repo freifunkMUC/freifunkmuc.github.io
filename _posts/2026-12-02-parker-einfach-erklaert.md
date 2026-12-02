@@ -34,9 +34,9 @@ Unsere IPv6-Adressen beginnen mit **`2001:678:ed0:`** (München) oder **`2001:67
 
 ## Warum hat mein Gerät eine Adresse wie 10.80.96.x?
 
-- Ältere Geräte bekommen vom Knoten auch eine **private IPv4-Adresse** per DHCP. Die Adresse kommt aus dem Bereich `10.80.96.0/22`.
+- Ältere Geräte bekommen vom Knoten auch eine **private IPv4-Adresse** per DHCP. Die Adresse liegt zwischen **10.80.96.2 und 10.80.99.254** (`10.80.96.0/22`). Das sind Adressen für bis zu 1021 Geräte. Der Knoten selbst hat 10.80.96.1.
 - **Jeder Parker-Knoten nutzt diesen Bereich.** Das ist kein Problem: Die IPv4-Adresse verlässt den Knoten nie. Der Knoten übersetzt sie vorher in IPv6.
-- Im Event-Modus für große Veranstaltungen ist der Bereich größer (`/20`).
+- Im Event-Modus für große Veranstaltungen ist der Bereich größer: **10.80.96.2 bis 10.80.111.254** (`10.80.96.0/20`), für bis zu 4093 Geräte. Dafür braucht der Router mindestens 128 MB RAM.
 
 ## Funktioniert IPv4 noch? Alte Apps, Spiele, VPN?
 
@@ -130,9 +130,9 @@ Our IPv6 addresses start with **`2001:678:ed0:`** (Munich) or **`2001:678:e68:`*
 
 ## Why does my device have an address like 10.80.96.x?
 
-- Older devices also get a **private IPv4 address** from the node by DHCP. The address comes from the range `10.80.96.0/22`.
+- Older devices also get a **private IPv4 address** from the node by DHCP. The address is between **10.80.96.2 and 10.80.99.254** (`10.80.96.0/22`). This gives addresses for up to 1021 devices. The node itself has 10.80.96.1.
 - **Each Parker node uses this range.** This is not a problem: the IPv4 address never leaves the node. The node first translates it to IPv6.
-- In event mode for large events, the range is larger (`/20`).
+- In event mode for large events, the range is larger: **10.80.96.2 to 10.80.111.254** (`10.80.96.0/20`), for up to 4093 devices. For this, the router needs at least 128 MB RAM.
 
 ## Does IPv4 still work? Old apps, games, VPN?
 
@@ -226,9 +226,9 @@ Nos adresses IPv6 commencent par **`2001:678:ed0:`** (Munich) ou **`2001:678:e68
 
 ## Pourquoi mon appareil a une adresse comme 10.80.96.x ?
 
-- Les appareils plus anciens reçoivent aussi du nœud une **adresse IPv4 privée** par DHCP. L'adresse vient de la plage `10.80.96.0/22`.
+- Les appareils plus anciens reçoivent aussi du nœud une **adresse IPv4 privée** par DHCP. L'adresse est entre **10.80.96.2 et 10.80.99.254** (`10.80.96.0/22`). Cela donne des adresses pour 1021 appareils au maximum. Le nœud lui-même a l'adresse 10.80.96.1.
 - **Chaque nœud Parker utilise cette plage.** Ce n'est pas un problème : l'adresse IPv4 ne quitte jamais le nœud. Le nœud la traduit d'abord en IPv6.
-- En mode événement pour les grands événements, la plage est plus grande (`/20`).
+- En mode événement pour les grands événements, la plage est plus grande : **10.80.96.2 à 10.80.111.254** (`10.80.96.0/20`), pour 4093 appareils au maximum. Pour cela, le routeur doit avoir au moins 128 Mo de RAM.
 
 ## L'IPv4 fonctionne-t-il encore ? Anciennes applications, jeux, VPN ?
 
@@ -322,9 +322,9 @@ Nuestras direcciones IPv6 empiezan por **`2001:678:ed0:`** (Múnich) o **`2001:6
 
 ## ¿Por qué mi dispositivo tiene una dirección como 10.80.96.x?
 
-- Los dispositivos más antiguos reciben también del nodo una **dirección IPv4 privada** por DHCP. La dirección viene del rango `10.80.96.0/22`.
+- Los dispositivos más antiguos reciben también del nodo una **dirección IPv4 privada** por DHCP. La dirección está entre **10.80.96.2 y 10.80.99.254** (`10.80.96.0/22`). Esto da direcciones para hasta 1021 dispositivos. El propio nodo tiene la dirección 10.80.96.1.
 - **Cada nodo Parker usa este rango.** No es un problema: la dirección IPv4 nunca sale del nodo. El nodo la traduce antes a IPv6.
-- En el modo evento para eventos grandes, el rango es más grande (`/20`).
+- En el modo evento para eventos grandes, el rango es más grande: **10.80.96.2 a 10.80.111.254** (`10.80.96.0/20`), para hasta 4093 dispositivos. Para esto, el router necesita al menos 128 MB de RAM.
 
 ## ¿Funciona todavía IPv4? ¿Apps antiguas, juegos, VPN?
 
@@ -418,9 +418,9 @@ Nuestras direcciones IPv6 empiezan por **`2001:678:ed0:`** (Múnich) o **`2001:6
 
 ## Чому мій пристрій має адресу на кшталт 10.80.96.x?
 
-- Старші пристрої також отримують від вузла **приватну IPv4-адресу** через DHCP. Адреса з діапазону `10.80.96.0/22`.
+- Старші пристрої також отримують від вузла **приватну IPv4-адресу** через DHCP. Адреса лежить між **10.80.96.2 і 10.80.99.254** (`10.80.96.0/22`). Це адреси для до 1021 пристрою. Сам вузол має адресу 10.80.96.1.
 - **Кожен вузол Parker використовує цей діапазон.** Це не проблема: IPv4-адреса ніколи не залишає вузол. Вузол спочатку перекладає її в IPv6.
-- У режимі заходу для великих подій діапазон більший (`/20`).
+- У режимі заходу для великих подій діапазон більший: **10.80.96.2 – 10.80.111.254** (`10.80.96.0/20`), для до 4093 пристроїв. Для цього роутер повинен мати щонайменше 128 МБ RAM.
 
 ## Чи працює ще IPv4? Старі застосунки, ігри, VPN?
 
