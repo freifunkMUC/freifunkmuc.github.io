@@ -8,7 +8,7 @@ translations: [en, fr, es, ua]
 
 <section data-lang="de" class="language-content active" markdown="1">
 
-**Kurz gesagt:** Viele Knoten nutzen jetzt die neue Firmware **Parker** (aktuell **v2026.11.3-parker15**). Seitdem fragt ihr uns oft: „Warum hat mein Handy nur IPv6?“ oder „Geht IPv4 noch?“. Dieser Beitrag gibt die Antworten. Du brauchst dafür kein Fachwissen.
+**Kurz gesagt:** Viele Knoten nutzen jetzt die neue Firmware **Parker** (aktuell **v2026.11.3-parker15**). Parker baut das Netz anders auf als die klassische Firmware: Jeder Knoten routet selbst, IPv6 kommt zuerst, und IPv4 läuft über IPv6. Das merkt ihr auf euren Geräten. Darum fragt ihr uns oft: „Warum hat mein Handy nur IPv6?“ oder „Geht IPv4 noch?“. Hier zeigen wir, was sich geändert hat, warum wir es so gebaut haben und was ihr bei Problemen prüfen könnt.
 
 Frühere Beiträge: [Parker: experimentelle Tests]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker wird stabiler]({% post_url 2026-11-21-parker-stabiler %}), [Parker nach dem Wochenende]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}) und [Der Testkreis wächst]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
@@ -111,7 +111,7 @@ Eine App geht trotzdem nicht? Sag uns den Namen der App und dein Gerät (siehe u
 
 <section data-lang="en" class="language-content" markdown="1">
 
-**In short:** Many nodes now use the new firmware **Parker** (currently **v2026.11.3-parker15**). Since then, you often ask us: "Why does my phone only have IPv6?" or "Does IPv4 still work?". This post gives the answers. You do not need technical knowledge.
+**In short:** Many nodes now use the new firmware **Parker** (currently **v2026.11.3-parker15**). Parker builds the network differently from the classic firmware: each node routes by itself, IPv6 comes first, and IPv4 travels over IPv6. You see this on your devices. So you often ask us: "Why does my phone only have IPv6?" or "Does IPv4 still work?". This post shows what changed, why we built it this way and what you can check when something does not work.
 
 Earlier posts: [Parker: experimental tests]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker gets more stable]({% post_url 2026-11-21-parker-stabiler %}), [Parker after the weekend]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}) and [The test group grows]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
@@ -214,7 +214,7 @@ An app still does not work? Tell us the name of the app and your device (see bel
 
 <section data-lang="fr" class="language-content" markdown="1">
 
-**En bref :** Beaucoup de nœuds utilisent maintenant le nouveau firmware **Parker** (version actuelle **v2026.11.3-parker15**). Depuis, vous nous demandez souvent : « Pourquoi mon téléphone n'a que de l'IPv6 ? » ou « Est-ce que l'IPv4 fonctionne encore ? ». Cet article donne les réponses. Vous n'avez pas besoin de connaissances techniques.
+**En bref :** Beaucoup de nœuds utilisent maintenant le nouveau firmware **Parker** (version actuelle **v2026.11.3-parker15**). Parker construit le réseau autrement que le firmware classique : chaque nœud fait lui-même le routage, l'IPv6 passe en premier et l'IPv4 passe par l'IPv6. Vous le voyez sur vos appareils. C'est pourquoi vous nous demandez souvent : « Pourquoi mon téléphone n'a que de l'IPv6 ? » ou « Est-ce que l'IPv4 fonctionne encore ? ». Cet article montre ce qui a changé, pourquoi nous l'avons construit ainsi et ce que vous pouvez vérifier en cas de problème.
 
 Articles précédents : [Parker : tests expérimentaux]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker devient plus stable]({% post_url 2026-11-21-parker-stabiler %}), [Parker après le week-end]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}) et [Le groupe de test s'agrandit]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
@@ -317,7 +317,7 @@ Une application ne fonctionne toujours pas ? Donnez-nous le nom de l'application
 
 <section data-lang="es" class="language-content" markdown="1">
 
-**En resumen:** Muchos nodos usan ahora el nuevo firmware **Parker** (versión actual **v2026.11.3-parker15**). Desde entonces nos preguntáis a menudo: «¿Por qué mi móvil solo tiene IPv6?» o «¿Funciona todavía IPv4?». Este artículo da las respuestas. No necesitas conocimientos técnicos.
+**En resumen:** Muchos nodos usan ahora el nuevo firmware **Parker** (versión actual **v2026.11.3-parker15**). Parker construye la red de otra forma que el firmware clásico: cada nodo hace su propio enrutamiento, IPv6 va primero e IPv4 viaja sobre IPv6. Lo notáis en vuestros dispositivos. Por eso nos preguntáis a menudo: «¿Por qué mi móvil solo tiene IPv6?» o «¿Funciona todavía IPv4?». Este artículo muestra qué ha cambiado, por qué lo hemos construido así y qué podéis comprobar si algo falla.
 
 Artículos anteriores: [Parker: pruebas experimentales]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker es más estable]({% post_url 2026-11-21-parker-stabiler %}), [Parker después del fin de semana]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}) y [El grupo de pruebas crece]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
@@ -420,7 +420,7 @@ Nuestras direcciones IPv6 empiezan por **`2001:678:ed0:`** (Múnich) o **`2001:6
 
 <section data-lang="ua" class="language-content" markdown="1">
 
-**Коротко:** Багато вузлів тепер використовують нову прошивку **Parker** (поточна версія **v2026.11.3-parker15**). Відтоді ви часто питаєте нас: «Чому мій телефон має лише IPv6?» або «Чи працює ще IPv4?». Ця стаття дає відповіді. Технічні знання не потрібні.
+**Коротко:** Багато вузлів тепер використовують нову прошивку **Parker** (поточна версія **v2026.11.3-parker15**). Parker будує мережу інакше, ніж класична прошивка: кожен вузол сам виконує маршрутизацію, IPv6 іде першим, а IPv4 передається через IPv6. Ви бачите це на своїх пристроях. Тому ви часто питаєте нас: «Чому мій телефон має лише IPv6?» або «Чи працює ще IPv4?». Ця стаття показує, що змінилося, чому ми так це побудували і що ви можете перевірити, якщо щось не працює.
 
 Попередні статті: [Parker: експериментальні тести]({% post_url 2026-11-18-parker-experimentelle-tests %}), [Parker стає стабільнішим]({% post_url 2026-11-21-parker-stabiler %}), [Parker після вихідних]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}) і [Тестове коло зростає]({% post_url 2026-11-29-parker-testkreis-waechst %}).
 
