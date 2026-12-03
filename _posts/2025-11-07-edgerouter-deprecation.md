@@ -21,4 +21,4 @@ Der Grund dafür ist, dass das OEM-Layout des EdgeRouter X zwei Kernel-Slots zu 
 ### Manuelle Updates weiterhin möglich
 
 Für erfahrene Nutzer stellen wir weiterhin die entsprechenden Firmware-Dateien bereit, sodass ein manuelles Rollout möglich ist.
-Siehe hierzu: <https://openwrt.org/toh/ubiquiti/edgerouter_x_er-x_ka#migrating_to_2410x>
+Siehe hierzu: <https://openwrt.org/toh/ubiquiti/edgerouter_x_er-x_ka#migrating_from_pre_v24_to_post_v24>
