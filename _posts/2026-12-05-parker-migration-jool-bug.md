@@ -8,7 +8,7 @@ translations: [en, fr, es, ua]
 
 <section data-lang="de" class="language-content active" markdown="1">
 
-**Kurz gesagt:** Seit dem [letzten Beitrag]({% post_url 2026-12-02-parker-einfach-erklaert %}) sind viele weitere Knoten auf **Parker** umgezogen. Jetzt laufen **1000 Knoten** mit Parker, davon **944 online**. Das sind **50,0 %** aller Gluon-Knoten in München. Auf dem Weg haben wir einen **Fehler in Jool** gefunden und behoben. Jool übersetzt auf unseren Gateways IPv4 und IPv6 (NAT64). Dazu kommen weitere Korrekturen, eine Anleitung für **CLAT auf Windows und Linux** und Antworten für andere Communities.
+**Kurz gesagt:** Seit dem [letzten Beitrag]({% post_url 2026-12-02-parker-einfach-erklaert %}) sind viele weitere Knoten auf **Parker** umgezogen. Jetzt laufen **1000 Knoten** mit Parker, davon **944 online**. Das sind **50,0 %** aller Gluon-Knoten in München. Auf dem Weg haben wir einen **Fehler in Jool** gefunden und behoben. Jool übersetzt auf unseren Gateways IPv4 und IPv6 (NAT64). Dazu kommen weitere Korrekturen, eine **optionale Anleitung für CLAT auf Windows und Linux** und Antworten für andere Communities.
 
 Alle Aufgaben zu Parker verfolgen wir im Tracking-Issue [site-ffm#1011](https://github.com/freifunkMUC/site-ffm/issues/1011).
 
@@ -75,9 +75,9 @@ Gemergt, kommt mit dem nächsten Firmware-Release:
 - **PowerPC-Router (PPC32):** eine neue Version der Korrektur für den eBPF-JIT ([site-ffm#1062](https://github.com/freifunkMUC/site-ffm/pull/1062)).
 - **Gluon v2026.1.x:** Parker gibt es jetzt auch für den neuen Gluon-Zweig ([site-ffm#1065](https://github.com/freifunkMUC/site-ffm/pull/1065), [#1064](https://github.com/freifunkMUC/site-ffm/pull/1064)). Das ist noch ein Testzweig.
 
-## CLAT auf Windows und Linux einschalten
+## CLAT auf Windows und Linux bei Bedarf einschalten
 
-Ein Nutzer aus dem Chat hat gefragt: „Wie schalte ich CLAT auf dem Laptop ein?“ Er nutzt CLAT seit 2 Monaten auf Windows und Linux. Auch Spiele laufen gut. Mit CLAT braucht das Gerät keine IPv4-Adresse vom Knoten. Apps, die IPv4 brauchen, funktionieren trotzdem. Parker-Knoten senden dafür das NAT64-Präfix (PREF64, [RFC 8781](https://www.rfc-editor.org/rfc/rfc8781)) und die DHCP-Option 108.
+Die folgenden Schritte sind optional: Du musst CLAT nicht manuell einschalten, um Freifunk mit Windows oder Linux zu nutzen. Die Anleitung ist für alle, die CLAT bewusst selbst aktivieren möchten. **Der Vorteil von CLAT auf dem Gerät:** Es muss nicht vom Knoten mit einer IPv4-Adresse versorgt werden. Apps, die IPv4 brauchen, funktionieren dank CLAT und NAT64 trotzdem. Ein Nutzer aus dem Chat hat gefragt: „Wie schalte ich CLAT auf dem Laptop ein?“ Er nutzt CLAT seit 2 Monaten auf Windows und Linux. Auch Spiele laufen gut. Parker-Knoten senden dafür das NAT64-Präfix (PREF64, [RFC 8781](https://www.rfc-editor.org/rfc/rfc8781)) und die DHCP-Option 108.
 
 ### Windows 11
 
@@ -195,7 +195,7 @@ Stand: 5. Dezember 2026
 
 ## Parker: 1000 nodes, a bug in Jool, CLAT on your laptop, and Parker for other communities
 
-**In short:** Since the [last post]({% post_url 2026-12-02-parker-einfach-erklaert %}), many more nodes moved to **Parker**. Now **1000 nodes** run Parker. **944** of them are online. This is **50.0 %** of all Gluon nodes in Munich. On the way, we found and fixed a **bug in Jool**. Jool translates between IPv4 and IPv6 on our gateways (NAT64). We also fixed other problems. We show how to turn on **CLAT on Windows and Linux**. And we answer questions from other communities.
+**In short:** Since the [last post]({% post_url 2026-12-02-parker-einfach-erklaert %}), many more nodes moved to **Parker**. Now **1000 nodes** run Parker. **944** of them are online. This is **50.0 %** of all Gluon nodes in Munich. On the way, we found and fixed a **bug in Jool**. Jool translates between IPv4 and IPv6 on our gateways (NAT64). We also fixed other problems. We show how to turn on **CLAT on Windows and Linux (optional)**. And we answer questions from other communities.
 
 We track all Parker tasks in the tracking issue [site-ffm#1011](https://github.com/freifunkMUC/site-ffm/issues/1011).
 
@@ -262,9 +262,9 @@ Merged, comes with the next firmware release:
 - **PowerPC routers (PPC32):** a new version of the eBPF JIT fix ([site-ffm#1062](https://github.com/freifunkMUC/site-ffm/pull/1062)).
 - **Gluon v2026.1.x:** Parker is now also on the new Gluon branch ([site-ffm#1065](https://github.com/freifunkMUC/site-ffm/pull/1065), [#1064](https://github.com/freifunkMUC/site-ffm/pull/1064)). This is still a test branch.
 
-## Turn on CLAT on Windows and Linux
+## Turn on CLAT on Windows and Linux if you need it
 
-A user in the chat asked: "How do I turn on CLAT on my laptop?" He uses CLAT on Windows and Linux for 2 months. Games also work well. With CLAT, the device does not need an IPv4 address from the node. Apps that need IPv4 still work. For this, Parker nodes send the NAT64 prefix (PREF64, [RFC 8781](https://www.rfc-editor.org/rfc/rfc8781)) and DHCP option 108.
+The steps below are optional: you do not need to turn on CLAT manually to use Freifunk on Windows or Linux. This guide is for people who want to enable CLAT themselves. **The advantage of CLAT on the device:** It does not need an IPv4 address from the node. Apps that need IPv4 still work thanks to CLAT and NAT64. A user in the chat asked: "How do I turn on CLAT on my laptop?" He uses CLAT on Windows and Linux for 2 months. Games also work well. Parker nodes send the NAT64 prefix (PREF64, [RFC 8781](https://www.rfc-editor.org/rfc/rfc8781)) and DHCP option 108.
 
 ### Windows 11
 
@@ -382,7 +382,7 @@ As of 5 December 2026
 
 ## Parker : 1000 nœuds, un bug dans Jool, CLAT sur votre ordinateur portable et Parker pour d'autres communautés
 
-**En bref :** Depuis le [dernier article]({% post_url 2026-12-02-parker-einfach-erklaert %}), beaucoup d'autres nœuds sont passés à **Parker**. Maintenant, **1000 nœuds** fonctionnent avec Parker. **944** d'entre eux sont en ligne. Cela fait **50,0 %** de tous les nœuds Gluon à Munich. En chemin, nous avons trouvé et corrigé un **bug dans Jool**. Jool traduit entre IPv4 et IPv6 sur nos passerelles (NAT64). Nous avons aussi corrigé d'autres problèmes. Nous montrons comment activer **CLAT sous Windows et Linux**. Et nous répondons aux questions d'autres communautés.
+**En bref :** Depuis le [dernier article]({% post_url 2026-12-02-parker-einfach-erklaert %}), beaucoup d'autres nœuds sont passés à **Parker**. Maintenant, **1000 nœuds** fonctionnent avec Parker. **944** d'entre eux sont en ligne. Cela fait **50,0 %** de tous les nœuds Gluon à Munich. En chemin, nous avons trouvé et corrigé un **bug dans Jool**. Jool traduit entre IPv4 et IPv6 sur nos passerelles (NAT64). Nous avons aussi corrigé d'autres problèmes. Nous proposons un guide **facultatif pour activer CLAT sous Windows et Linux**. Et nous répondons aux questions d'autres communautés.
 
 Nous suivons toutes les tâches Parker dans le ticket de suivi [site-ffm#1011](https://github.com/freifunkMUC/site-ffm/issues/1011).
 
@@ -449,9 +449,9 @@ Fusionné, arrive avec la prochaine version du firmware :
 - **Routeurs PowerPC (PPC32) :** une nouvelle version de la correction du JIT eBPF ([site-ffm#1062](https://github.com/freifunkMUC/site-ffm/pull/1062)).
 - **Gluon v2026.1.x :** Parker est maintenant aussi sur la nouvelle branche Gluon ([site-ffm#1065](https://github.com/freifunkMUC/site-ffm/pull/1065), [#1064](https://github.com/freifunkMUC/site-ffm/pull/1064)). C'est encore une branche de test.
 
-## Activer CLAT sous Windows et Linux
+## Activer CLAT sous Windows et Linux si nécessaire
 
-Un utilisateur a demandé dans le chat : « Comment activer CLAT sur mon ordinateur portable ? » Il utilise CLAT sous Windows et Linux depuis 2 mois. Les jeux fonctionnent aussi bien. Avec CLAT, l'appareil n'a pas besoin d'une adresse IPv4 du nœud. Les applications qui ont besoin d'IPv4 fonctionnent quand même. Pour cela, les nœuds Parker envoient le préfixe NAT64 (PREF64, [RFC 8781](https://www.rfc-editor.org/rfc/rfc8781)) et l'option DHCP 108.
+Les étapes ci-dessous sont facultatives : vous n'avez pas besoin d'activer CLAT manuellement pour utiliser Freifunk sous Windows ou Linux. Ce guide s'adresse aux personnes qui souhaitent activer CLAT elles-mêmes. **L'avantage de CLAT sur l'appareil :** il n'a pas besoin de recevoir une adresse IPv4 du nœud. Les applications qui ont besoin d'IPv4 fonctionnent quand même grâce à CLAT et NAT64. Un utilisateur a demandé dans le chat : « Comment activer CLAT sur mon ordinateur portable ? » Il utilise CLAT sous Windows et Linux depuis 2 mois. Les jeux fonctionnent aussi bien. Les nœuds Parker envoient le préfixe NAT64 (PREF64, [RFC 8781](https://www.rfc-editor.org/rfc/rfc8781)) et l'option DHCP 108.
 
 ### Windows 11
 
@@ -569,7 +569,7 @@ La description complète se trouve dans wgkex : [`Docs/openapi.yaml`](https://gi
 
 ## Parker: 1000 nodos, un error en Jool, CLAT en tu portátil y Parker para otras comunidades
 
-**En resumen:** Desde la [última entrada]({% post_url 2026-12-02-parker-einfach-erklaert %}), muchos más nodos se pasaron a **Parker**. Ahora, **1000 nodos** funcionan con Parker. **944** de ellos están en línea. Esto es el **50,0 %** de todos los nodos Gluon de Múnich. Por el camino, encontramos y corregimos un **error en Jool**. Jool traduce entre IPv4 e IPv6 en nuestras pasarelas (NAT64). También corregimos otros problemas. Mostramos cómo activar **CLAT en Windows y Linux**. Y respondemos preguntas de otras comunidades.
+**En resumen:** Desde la [última entrada]({% post_url 2026-12-02-parker-einfach-erklaert %}), muchos más nodos se pasaron a **Parker**. Ahora, **1000 nodos** funcionan con Parker. **944** de ellos están en línea. Esto es el **50,0 %** de todos los nodos Gluon de Múnich. Por el camino, encontramos y corregimos un **error en Jool**. Jool traduce entre IPv4 e IPv6 en nuestras pasarelas (NAT64). También corregimos otros problemas. Incluimos una **guía opcional para activar CLAT en Windows y Linux**. Y respondemos preguntas de otras comunidades.
 
 Seguimos todas las tareas de Parker en la incidencia de seguimiento [site-ffm#1011](https://github.com/freifunkMUC/site-ffm/issues/1011).
 
@@ -636,9 +636,9 @@ Fusionado, llega con la próxima versión del firmware:
 - **Routers PowerPC (PPC32):** una nueva versión de la corrección del JIT de eBPF ([site-ffm#1062](https://github.com/freifunkMUC/site-ffm/pull/1062)).
 - **Gluon v2026.1.x:** Parker está ahora también en la nueva rama de Gluon ([site-ffm#1065](https://github.com/freifunkMUC/site-ffm/pull/1065), [#1064](https://github.com/freifunkMUC/site-ffm/pull/1064)). Todavía es una rama de prueba.
 
-## Activar CLAT en Windows y Linux
+## Activar CLAT en Windows y Linux si lo necesitas
 
-Un usuario preguntó en el chat: «¿Cómo activo CLAT en mi portátil?». Él usa CLAT en Windows y Linux desde hace 2 meses. Los juegos también funcionan bien. Con CLAT, el dispositivo no necesita una dirección IPv4 del nodo. Las aplicaciones que necesitan IPv4 siguen funcionando. Para esto, los nodos Parker envían el prefijo NAT64 (PREF64, [RFC 8781](https://www.rfc-editor.org/rfc/rfc8781)) y la opción DHCP 108.
+Los pasos siguientes son opcionales: no necesitas activar CLAT manualmente para usar Freifunk en Windows o Linux. Esta guía es para quienes quieran activar CLAT por su cuenta. **La ventaja de CLAT en el dispositivo:** no necesita recibir una dirección IPv4 del nodo. Las aplicaciones que necesitan IPv4 siguen funcionando gracias a CLAT y NAT64. Un usuario preguntó en el chat: «¿Cómo activo CLAT en mi portátil?». Él usa CLAT en Windows y Linux desde hace 2 meses. Los juegos también funcionan bien. Los nodos Parker envían el prefijo NAT64 (PREF64, [RFC 8781](https://www.rfc-editor.org/rfc/rfc8781)) y la opción DHCP 108.
 
 ### Windows 11
 
@@ -756,7 +756,7 @@ Fecha: 5 de diciembre de 2026
 
 ## Parker: 1000 вузлів, помилка в Jool, CLAT на вашому ноутбуці та Parker для інших спільнот
 
-**Коротко:** Після [останнього допису]({% post_url 2026-12-02-parker-einfach-erklaert %}) багато інших вузлів перейшли на **Parker**. Зараз **1000 вузлів** працюють на Parker. **944** з них онлайн. Це **50,0 %** усіх вузлів Gluon у Мюнхені. Дорогою ми знайшли й виправили **помилку в Jool**. Jool перекладає між IPv4 та IPv6 на наших шлюзах (NAT64). Ми також виправили інші проблеми. Ми показуємо, як увімкнути **CLAT у Windows та Linux**. І ми відповідаємо на запитання інших спільнот.
+**Коротко:** Після [останнього допису]({% post_url 2026-12-02-parker-einfach-erklaert %}) багато інших вузлів перейшли на **Parker**. Зараз **1000 вузлів** працюють на Parker. **944** з них онлайн. Це **50,0 %** усіх вузлів Gluon у Мюнхені. Дорогою ми знайшли й виправили **помилку в Jool**. Jool перекладає між IPv4 та IPv6 на наших шлюзах (NAT64). Ми також виправили інші проблеми. Ми додаємо **необов'язкову інструкцію з увімкнення CLAT у Windows та Linux**. І ми відповідаємо на запитання інших спільнот.
 
 Ми відстежуємо всі завдання Parker у задачі для відстеження [site-ffm#1011](https://github.com/freifunkMUC/site-ffm/issues/1011).
 
@@ -823,9 +823,9 @@ Fecha: 5 de diciembre de 2026
 - **Маршрутизатори PowerPC (PPC32):** нова версія виправлення eBPF JIT ([site-ffm#1062](https://github.com/freifunkMUC/site-ffm/pull/1062)).
 - **Gluon v2026.1.x:** Parker тепер також є в новій гілці Gluon ([site-ffm#1065](https://github.com/freifunkMUC/site-ffm/pull/1065), [#1064](https://github.com/freifunkMUC/site-ffm/pull/1064)). Це ще тестова гілка.
 
-## Увімкнення CLAT у Windows та Linux
+## Увімкнення CLAT у Windows та Linux за потреби
 
-Користувач у чаті запитав: «Як увімкнути CLAT на моєму ноутбуці?» Він використовує CLAT у Windows та Linux уже 2 місяці. Ігри теж працюють добре. З CLAT пристрою не потрібна адреса IPv4 від вузла. Застосунки, яким потрібен IPv4, усе одно працюють. Для цього вузли Parker надсилають префікс NAT64 (PREF64, [RFC 8781](https://www.rfc-editor.org/rfc/rfc8781)) і опцію DHCP 108.
+Наведені нижче кроки необов'язкові: щоб користуватися Freifunk у Windows або Linux, не потрібно вмикати CLAT вручну. Ця інструкція для тих, хто хоче самостійно ввімкнути CLAT. **Перевага CLAT на пристрої:** йому не потрібно отримувати адресу IPv4 від вузла. Застосунки, яким потрібен IPv4, усе одно працюють завдяки CLAT і NAT64. Користувач у чаті запитав: «Як увімкнути CLAT на моєму ноутбуці?» Він використовує CLAT у Windows та Linux уже 2 місяці. Ігри теж працюють добре. Вузли Parker надсилають префікс NAT64 (PREF64, [RFC 8781](https://www.rfc-editor.org/rfc/rfc8781)) і опцію DHCP 108.
 
 ### Windows 11
 
