@@ -23,6 +23,7 @@ permalink: /dns-privacy/
 
 * DNS: [https://ffmuc.net/wiki/doku.php?id=knb:dns](https://ffmuc.net/wiki/doku.php?id=knb:dns)
 * DoH / DoT / DoQ: [https://ffmuc.net/wiki/knb:dohdot](https://ffmuc.net/wiki/knb:dohdot)
+* Setup guide: [https://dns-setup.ffmuc.net](https://dns-setup.ffmuc.net)
 * **RFC 8932 – Recommendations for DNS Privacy Service Operators:**
   [https://datatracker.ietf.org/doc/html/rfc8932](https://datatracker.ietf.org/doc/html/rfc8932)
 
@@ -43,6 +44,8 @@ The resolver infrastructure supports:
 * **DNS over HTTPS (DoH)**
 * **DNS over TLS (DoT)**
 * **DNS over QUIC (DoQ)**
+* **DNSCrypt** (port 8443)
+* **DNS64** (optional, encrypted only, `dns64.ffmuc.net`): synthesizes `64:ff9b::/96` AAAA records for IPv4-only names. Only useful in networks with a NAT64 gateway; all other endpoints return unmodified answers.
 
 Public endpoints and IP addresses are published on the Freifunk München wiki pages linked above.
 
@@ -61,6 +64,7 @@ The Freifunk München DNS resolvers follow a **data-minimization approach**:
 
 * The service does **not retain identifiable per-user DNS query logs**.
 * No long-term storage of full query names linked to client IP addresses takes place.
+* The HTTPS front end (DNS over HTTPS) keeps technical access logs for legal and operational reasons. Client IP addresses in these logs are shortened (IPv4 to /24, IPv6 to /64).
 * For operational reasons (e.g. rate limiting, abuse protection), the resolvers maintain **temporary per-IP query counters**.
 * Only **aggregated statistics** (e.g. total query volume, error rates) are stored for service monitoring and capacity planning.
 
@@ -70,6 +74,7 @@ The Freifunk München DNS resolvers follow a **data-minimization approach**:
 
 * **Aggregate statistics:** retained as needed for operation and planning.
 * **Rate-limit counters:** retained only as long as required for technical enforcement.
+* **Access logs of the HTTPS front end:** deleted after 14 days at the latest.
 * **Per-user historical DNS query logs:** not retained.
 
 ---
@@ -129,6 +134,7 @@ We support encrypted DNS, minimize logging, do not sell or share DNS data, and o
 
 * DNS: [https://ffmuc.net/wiki/doku.php?id=knb:dns](https://ffmuc.net/wiki/doku.php?id=knb:dns)
 * DoH / DoT / DoQ: [https://ffmuc.net/wiki/knb:dohdot](https://ffmuc.net/wiki/knb:dohdot)
+* Einrichtung: [https://dns-setup.ffmuc.net](https://dns-setup.ffmuc.net)
 * **RFC 8932 – Empfehlungen für DNS-Privacy-Dienstanbieter:**
   [https://datatracker.ietf.org/doc/html/rfc8932](https://datatracker.ietf.org/doc/html/rfc8932)
 
@@ -149,6 +155,8 @@ Die Resolver-Infrastruktur unterstützt:
 * **DNS over HTTPS (DoH)**
 * **DNS over TLS (DoT)**
 * **DNS over QUIC (DoQ)**
+* **DNSCrypt** (Port 8443)
+* **DNS64** (optional, nur verschlüsselt, `dns64.ffmuc.net`): synthetisiert `64:ff9b::/96`-AAAA-Einträge für Namen nur mit IPv4. Nur sinnvoll in Netzen mit NAT64-Gateway; alle anderen Endpunkte liefern unveränderte Antworten.
 
 Öffentliche Endpunkte und IP-Adressen sind auf den oben verlinkten Freifunk München Wiki-Seiten veröffentlicht.
 
@@ -167,6 +175,7 @@ Die Freifunk München DNS-Resolver folgen einem **Datenminimierungsansatz**:
 
 * Der Dienst speichert **keine identifizierbaren benutzerspezifischen DNS-Abfrage-Logs**.
 * Es findet keine Langzeitspeicherung vollständiger Abfragenamen verknüpft mit Client-IP-Adressen statt.
+* Der HTTPS-Zugang (DNS over HTTPS) führt aus rechtlichen und betrieblichen Gründen technische Zugriffsprotokolle. Client-IP-Adressen werden darin gekürzt gespeichert (IPv4 auf /24, IPv6 auf /64).
 * Aus operativen Gründen (z.B. Ratenbegrenzung, Missbrauchsschutz) führen die Resolver **temporäre IP-basierte Abfragezähler**.
 * Nur **aggregierte Statistiken** (z.B. Gesamtabfragevolumen, Fehlerraten) werden für Service-Überwachung und Kapazitätsplanung gespeichert.
 
@@ -176,6 +185,7 @@ Die Freifunk München DNS-Resolver folgen einem **Datenminimierungsansatz**:
 
 * **Aggregierte Statistiken:** nach Bedarf für Betrieb und Planung aufbewahrt.
 * **Ratenbegrenzungszähler:** nur so lange aufbewahrt, wie für die technische Durchsetzung erforderlich.
+* **Zugriffsprotokolle des HTTPS-Zugangs:** werden spätestens nach 14 Tagen gelöscht.
 * **Benutzerspezifische historische DNS-Abfrage-Logs:** werden nicht aufbewahrt.
 
 ---
@@ -231,6 +241,7 @@ Wir unterstützen verschlüsseltes DNS, minimieren Logging, verkaufen oder teile
 
 * DNS: [https://ffmuc.net/wiki/doku.php?id=knb:dns](https://ffmuc.net/wiki/doku.php?id=knb:dns)
 * DoH / DoT / DoQ: [https://ffmuc.net/wiki/knb:dohdot](https://ffmuc.net/wiki/knb:dohdot)
+* Setup guide: [https://dns-setup.ffmuc.net](https://dns-setup.ffmuc.net)
 * **RFC 8932 – Recommendations for DNS Privacy Service Operators:**
   [https://datatracker.ietf.org/doc/html/rfc8932](https://datatracker.ietf.org/doc/html/rfc8932)
 
@@ -251,6 +262,8 @@ The resolver infrastructure supports:
 * **DNS over HTTPS (DoH)**
 * **DNS over TLS (DoT)**
 * **DNS over QUIC (DoQ)**
+* **DNSCrypt** (port 8443)
+* **DNS64** (optional, encrypted only, `dns64.ffmuc.net`): synthesizes `64:ff9b::/96` AAAA records for IPv4-only names. Only useful in networks with a NAT64 gateway; all other endpoints return unmodified answers.
 
 Public endpoints and IP addresses are published on the Freifunk München wiki pages linked above.
 
@@ -269,6 +282,7 @@ The Freifunk München DNS resolvers follow a **data-minimization approach**:
 
 * The service does **not retain identifiable per-user DNS query logs**.
 * No long-term storage of full query names linked to client IP addresses takes place.
+* The HTTPS front end (DNS over HTTPS) keeps technical access logs for legal and operational reasons. Client IP addresses in these logs are shortened (IPv4 to /24, IPv6 to /64).
 * For operational reasons (e.g. rate limiting, abuse protection), the resolvers maintain **temporary per-IP query counters**.
 * Only **aggregated statistics** (e.g. total query volume, error rates) are stored for service monitoring and capacity planning.
 
@@ -278,6 +292,7 @@ The Freifunk München DNS resolvers follow a **data-minimization approach**:
 
 * **Aggregate statistics:** retained as needed for operation and planning.
 * **Rate-limit counters:** retained only as long as required for technical enforcement.
+* **Access logs of the HTTPS front end:** deleted after 14 days at the latest.
 * **Per-user historical DNS query logs:** not retained.
 
 ---
