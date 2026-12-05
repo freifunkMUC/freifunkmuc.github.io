@@ -1,6 +1,6 @@
 ---
 layout: posts
-title: "Parker: 1000 Knoten, ein Fehler in Jool und CLAT auf dem Laptop"
+title: "Parker: 1000 Knoten, ein Fehler in Jool, CLAT auf dem Laptop und Parker für andere Communities"
 date: 2026-12-05 10:00:00 +0100
 categories: freifunkmuc firmware
 translations: [en, fr, es, ua]
@@ -8,7 +8,7 @@ translations: [en, fr, es, ua]
 
 <section data-lang="de" class="language-content active" markdown="1">
 
-**Kurz gesagt:** Seit dem [letzten Beitrag]({% post_url 2026-12-02-parker-einfach-erklaert %}) sind viele weitere Knoten auf **Parker** umgezogen. Stand 5. Dezember 2026, 09:53 Uhr laufen **1000 Knoten** mit Parker, davon **944 online**. Das sind **50,0 %** aller Gluon-Knoten in München. Auf dem Weg haben wir einen **Fehler in Jool** gefunden und behoben. Jool übersetzt auf unseren Gateways IPv4 und IPv6 (NAT64). Dazu kommen weitere Korrekturen, eine Anleitung für **CLAT auf Windows und Linux** und Antworten für andere Communities.
+**Kurz gesagt:** Seit dem [letzten Beitrag]({% post_url 2026-12-02-parker-einfach-erklaert %}) sind viele weitere Knoten auf **Parker** umgezogen. Jetzt laufen **1000 Knoten** mit Parker, davon **944 online**. Das sind **50,0 %** aller Gluon-Knoten in München. Auf dem Weg haben wir einen **Fehler in Jool** gefunden und behoben. Jool übersetzt auf unseren Gateways IPv4 und IPv6 (NAT64). Dazu kommen weitere Korrekturen, eine Anleitung für **CLAT auf Windows und Linux** und Antworten für andere Communities.
 
 Alle Aufgaben zu Parker verfolgen wir im Tracking-Issue [site-ffm#1011](https://github.com/freifunkMUC/site-ffm/issues/1011).
 
@@ -18,7 +18,7 @@ Frühere Beiträge: [experimentelle Tests]({% post_url 2026-11-18-parker-experim
 
 ![Online-Knoten in Grafana vom 17. November bis 5. Dezember 2026: Parker steigt, Classic fällt](/assets/posts/2026-12-05-parker-vs-classic-nodes.png)
 
-*Online-Knoten pro Stunde, Parker (grün) und Classic (gelb). Quelle: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview), Stand 5. Dezember 2026, 09:53 Uhr.*
+*Online-Knoten pro Stunde, Parker (grün) und Classic (gelb). Quelle: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview).*
 
 | | Knoten | davon online |
 |---|--:|--:|
@@ -26,14 +26,14 @@ Frühere Beiträge: [experimentelle Tests]({% post_url 2026-11-18-parker-experim
 | Alle Gluon-Knoten ([map.ffmuc.net](https://map.ffmuc.net/)) | 2001 | 1836 |
 | Anteil Parker | 50,0 % | 51,4 % |
 
-Stand 5. Dezember 2026, 09:53 Uhr. Wir zählen alle Knoten ohne Gateways. Ein Knoten zählt als Parker, wenn seine Firmware-Version „parker“ enthält. Die Daten kommen aus `meshviewer.json` der beiden Karten.
+Stand: 5. Dezember 2026
 
 Umzüge seit dem 2. Dezember:
 
 - **3. Dezember:** 100 einzelne Knoten aus dem Stable-Zweig ([ffmuc-salt-public#1393](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1393)).
 - **4. Dezember:** Das Mesh in **Weßling**: 3 Access Points und 1 Offloader ([#1426](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1426), [#1427](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1427)). Am Abend waren alle 4 Knoten auf parker15. 141 Clients waren wieder online.
 - **Freising:** Das Mesh in Freising mit 44 Knoten ist umgezogen. In der Domäne Freising laufen jetzt 57 Knoten mit Parker.
-- **5. Dezember:** Eine Gruppe von 215 einzelnen Knoten. Sie kamen um 09:30 und 09:35 Uhr in die Canary-Gruppe. Um 09:53 Uhr liefen 16 davon schon mit Parker. Die anderen 199 laden das Update in der nächsten Stunde. In der Tabelle zählen wir alle 215 Knoten schon als Parker. Die Grafik zeigt nur die Knoten, die schon umgezogen sind.
+- **5. Dezember:** 215 einzelne Knoten bekommen jetzt das Update auf Parker. Die Tabelle zählt sie schon mit, die Grafik zeigt sie noch nicht.
 
 ## Wir haben einen Fehler in Jool gefunden
 
@@ -149,7 +149,7 @@ Die vollständige Beschreibung ist in wgkex: [`Docs/openapi.yaml`](https://githu
 
 ## Parker in Zahlen
 
-Wir zählen gemergte PRs mit „parker“ im Titel, im Text oder im Namen des Branches, ohne Renovate und Dependabot. Issues zählen wir mit „parker“ im Titel oder Text. Repositories: [site-ffm](https://github.com/freifunkMUC/site-ffm), [community-packages](https://github.com/freifunkMUC/community-packages), [ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public), [wgkex](https://github.com/freifunkMUC/wgkex) und [polld](https://github.com/freifunkMUC/polld). Diese Regel ist breiter als im Beitrag vom 29. November. Die Zahlen sind darum nicht direkt vergleichbar. Stand 5. Dezember 2026, 09:53 Uhr.
+Stand: 5. Dezember 2026
 
 **Seit dem letzten Beitrag (2. Dezember):**
 
@@ -193,9 +193,9 @@ Wir zählen gemergte PRs mit „parker“ im Titel, im Text oder im Namen des Br
 
 <section data-lang="en" class="language-content" markdown="1">
 
-## Parker: 1000 nodes, a bug in Jool, and CLAT on your laptop
+## Parker: 1000 nodes, a bug in Jool, CLAT on your laptop, and Parker for other communities
 
-**In short:** Since the [last post]({% post_url 2026-12-02-parker-einfach-erklaert %}), many more nodes moved to **Parker**. At 5 December 2026, 09:53 CET, **1000 nodes** run Parker. **944** of them are online. This is **50.0 %** of all Gluon nodes in Munich. On the way, we found and fixed a **bug in Jool**. Jool translates between IPv4 and IPv6 on our gateways (NAT64). We also fixed other problems. We show how to turn on **CLAT on Windows and Linux**. And we answer questions from other communities.
+**In short:** Since the [last post]({% post_url 2026-12-02-parker-einfach-erklaert %}), many more nodes moved to **Parker**. Now **1000 nodes** run Parker. **944** of them are online. This is **50.0 %** of all Gluon nodes in Munich. On the way, we found and fixed a **bug in Jool**. Jool translates between IPv4 and IPv6 on our gateways (NAT64). We also fixed other problems. We show how to turn on **CLAT on Windows and Linux**. And we answer questions from other communities.
 
 We track all Parker tasks in the tracking issue [site-ffm#1011](https://github.com/freifunkMUC/site-ffm/issues/1011).
 
@@ -205,7 +205,7 @@ Earlier posts: [experimental tests]({% post_url 2026-11-18-parker-experimentelle
 
 ![Online nodes in Grafana from 17 November to 5 December 2026: Parker goes up, Classic goes down](/assets/posts/2026-12-05-parker-vs-classic-nodes.png)
 
-*Online nodes per hour, Parker (green) and Classic (yellow). Source: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview), at 5 December 2026, 09:53 CET.*
+*Online nodes per hour, Parker (green) and Classic (yellow). Source: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview).*
 
 | | Nodes | Online |
 |---|--:|--:|
@@ -213,14 +213,14 @@ Earlier posts: [experimental tests]({% post_url 2026-11-18-parker-experimentelle
 | All Gluon nodes ([map.ffmuc.net](https://map.ffmuc.net/)) | 2001 | 1836 |
 | Parker share | 50.0 % | 51.4 % |
 
-At 5 December 2026, 09:53 CET. We count all nodes except gateways. A node is a Parker node if its firmware version contains "parker". The data comes from `meshviewer.json` of the two maps.
+As of 5 December 2026
 
 Moves since 2 December:
 
 - **3 December:** 100 single nodes from the stable branch ([ffmuc-salt-public#1393](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1393)).
 - **4 December:** The mesh in **Weßling**: 3 access points and 1 offloader ([#1426](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1426), [#1427](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1427)). In the evening, all 4 nodes ran parker15. 141 clients were online again.
 - **Freising:** The mesh in Freising with 44 nodes moved. The Freising domain now has 57 Parker nodes.
-- **5 December:** A group of 215 single nodes. They went into the canary group at 09:30 and 09:35. At 09:53, 16 of them already ran Parker. The other 199 get the update in the next hour. In the table, we count all 215 nodes as Parker already. The graph shows only the nodes that already moved.
+- **5 December:** 215 single nodes get the Parker update now. The table counts them already. The graph does not show them yet.
 
 ## We found a bug in Jool
 
@@ -336,7 +336,7 @@ The full description is in wgkex: [`Docs/openapi.yaml`](https://github.com/freif
 
 ## Parker in numbers
 
-We count merged PRs with "parker" in the title, the text or the branch name. We do not count Renovate and Dependabot. We count issues with "parker" in the title or text. Repositories: [site-ffm](https://github.com/freifunkMUC/site-ffm), [community-packages](https://github.com/freifunkMUC/community-packages), [ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public), [wgkex](https://github.com/freifunkMUC/wgkex) and [polld](https://github.com/freifunkMUC/polld). This rule is wider than in the post from 29 November. So the numbers are not directly comparable. At 5 December 2026, 09:53 CET.
+As of 5 December 2026
 
 **Since the last post (2 December):**
 
@@ -380,9 +380,9 @@ We count merged PRs with "parker" in the title, the text or the branch name. We 
 
 <section data-lang="fr" class="language-content" markdown="1">
 
-## Parker : 1000 nœuds, un bug dans Jool et CLAT sur votre ordinateur portable
+## Parker : 1000 nœuds, un bug dans Jool, CLAT sur votre ordinateur portable et Parker pour d'autres communautés
 
-**En bref :** Depuis le [dernier article]({% post_url 2026-12-02-parker-einfach-erklaert %}), beaucoup d'autres nœuds sont passés à **Parker**. Le 5 décembre 2026, 09:53 CET, **1000 nœuds** fonctionnent avec Parker. **944** d'entre eux sont en ligne. Cela fait **50,0 %** de tous les nœuds Gluon à Munich. En chemin, nous avons trouvé et corrigé un **bug dans Jool**. Jool traduit entre IPv4 et IPv6 sur nos passerelles (NAT64). Nous avons aussi corrigé d'autres problèmes. Nous montrons comment activer **CLAT sous Windows et Linux**. Et nous répondons aux questions d'autres communautés.
+**En bref :** Depuis le [dernier article]({% post_url 2026-12-02-parker-einfach-erklaert %}), beaucoup d'autres nœuds sont passés à **Parker**. Maintenant, **1000 nœuds** fonctionnent avec Parker. **944** d'entre eux sont en ligne. Cela fait **50,0 %** de tous les nœuds Gluon à Munich. En chemin, nous avons trouvé et corrigé un **bug dans Jool**. Jool traduit entre IPv4 et IPv6 sur nos passerelles (NAT64). Nous avons aussi corrigé d'autres problèmes. Nous montrons comment activer **CLAT sous Windows et Linux**. Et nous répondons aux questions d'autres communautés.
 
 Nous suivons toutes les tâches Parker dans le ticket de suivi [site-ffm#1011](https://github.com/freifunkMUC/site-ffm/issues/1011).
 
@@ -392,7 +392,7 @@ Articles précédents : [tests expérimentaux]({% post_url 2026-11-18-parker-exp
 
 ![Nœuds en ligne dans Grafana du 17 novembre au 5 décembre 2026 : Parker monte, Classic descend](/assets/posts/2026-12-05-parker-vs-classic-nodes.png)
 
-*Nœuds en ligne par heure, Parker (vert) et Classic (jaune). Source : [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview), le 5 décembre 2026, 09:53 CET.*
+*Nœuds en ligne par heure, Parker (vert) et Classic (jaune). Source : [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview).*
 
 | | Nœuds | En ligne |
 |---|--:|--:|
@@ -400,14 +400,14 @@ Articles précédents : [tests expérimentaux]({% post_url 2026-11-18-parker-exp
 | Tous les nœuds Gluon ([map.ffmuc.net](https://map.ffmuc.net/)) | 2001 | 1836 |
 | Part de Parker | 50,0 % | 51,4 % |
 
-Le 5 décembre 2026, 09:53 CET. Nous comptons tous les nœuds sauf les passerelles. Un nœud est un nœud Parker si sa version de firmware contient « parker ». Les données viennent du fichier `meshviewer.json` des deux cartes.
+État : 5 décembre 2026
 
 Passages depuis le 2 décembre :
 
 - **3 décembre :** 100 nœuds isolés de la branche stable ([ffmuc-salt-public#1393](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1393)).
 - **4 décembre :** Le maillage de **Weßling** : 3 points d'accès et 1 offloader ([#1426](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1426), [#1427](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1427)). Le soir, les 4 nœuds fonctionnaient avec parker15. 141 clients étaient de nouveau en ligne.
 - **Freising :** Le maillage de Freising avec 44 nœuds est passé à Parker. Le domaine Freising a maintenant 57 nœuds Parker.
-- **5 décembre :** Un groupe de 215 nœuds isolés. Ils sont entrés dans le groupe canary à 09:30 et à 09:35. À 09:53, 16 d'entre eux fonctionnaient déjà avec Parker. Les 199 autres reçoivent la mise à jour dans l'heure qui suit. Dans le tableau, nous comptons déjà les 215 nœuds comme nœuds Parker. Le graphique montre seulement les nœuds déjà passés.
+- **5 décembre :** 215 nœuds isolés reçoivent maintenant la mise à jour Parker. Le tableau les compte déjà. Le graphique ne les montre pas encore.
 
 ## Nous avons trouvé un bug dans Jool
 
@@ -523,7 +523,7 @@ La description complète se trouve dans wgkex : [`Docs/openapi.yaml`](https://gi
 
 ## Parker en chiffres
 
-Nous comptons les PR fusionnées avec « parker » dans le titre, le texte ou le nom de branche. Nous ne comptons pas Renovate et Dependabot. Nous comptons les tickets avec « parker » dans le titre ou le texte. Dépôts : [site-ffm](https://github.com/freifunkMUC/site-ffm), [community-packages](https://github.com/freifunkMUC/community-packages), [ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public), [wgkex](https://github.com/freifunkMUC/wgkex) et [polld](https://github.com/freifunkMUC/polld). Cette règle est plus large que dans l'article du 29 novembre. Les chiffres ne sont donc pas directement comparables. Le 5 décembre 2026, 09:53 CET.
+État : 5 décembre 2026
 
 **Depuis le dernier article (2 décembre) :**
 
@@ -567,9 +567,9 @@ Nous comptons les PR fusionnées avec « parker » dans le titre, le texte ou le
 
 <section data-lang="es" class="language-content" markdown="1">
 
-## Parker: 1000 nodos, un error en Jool y CLAT en tu portátil
+## Parker: 1000 nodos, un error en Jool, CLAT en tu portátil y Parker para otras comunidades
 
-**En resumen:** Desde la [última entrada]({% post_url 2026-12-02-parker-einfach-erklaert %}), muchos más nodos se pasaron a **Parker**. El 5 de diciembre de 2026, 09:53 CET, **1000 nodos** funcionan con Parker. **944** de ellos están en línea. Esto es el **50,0 %** de todos los nodos Gluon de Múnich. Por el camino, encontramos y corregimos un **error en Jool**. Jool traduce entre IPv4 e IPv6 en nuestras pasarelas (NAT64). También corregimos otros problemas. Mostramos cómo activar **CLAT en Windows y Linux**. Y respondemos preguntas de otras comunidades.
+**En resumen:** Desde la [última entrada]({% post_url 2026-12-02-parker-einfach-erklaert %}), muchos más nodos se pasaron a **Parker**. Ahora, **1000 nodos** funcionan con Parker. **944** de ellos están en línea. Esto es el **50,0 %** de todos los nodos Gluon de Múnich. Por el camino, encontramos y corregimos un **error en Jool**. Jool traduce entre IPv4 e IPv6 en nuestras pasarelas (NAT64). También corregimos otros problemas. Mostramos cómo activar **CLAT en Windows y Linux**. Y respondemos preguntas de otras comunidades.
 
 Seguimos todas las tareas de Parker en la incidencia de seguimiento [site-ffm#1011](https://github.com/freifunkMUC/site-ffm/issues/1011).
 
@@ -579,7 +579,7 @@ Entradas anteriores: [pruebas experimentales]({% post_url 2026-11-18-parker-expe
 
 ![Nodos en línea en Grafana del 17 de noviembre al 5 de diciembre de 2026: Parker sube, Classic baja](/assets/posts/2026-12-05-parker-vs-classic-nodes.png)
 
-*Nodos en línea por hora, Parker (verde) y Classic (amarillo). Fuente: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview), a 5 de diciembre de 2026, 09:53 CET.*
+*Nodos en línea por hora, Parker (verde) y Classic (amarillo). Fuente: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview).*
 
 | | Nodos | En línea |
 |---|--:|--:|
@@ -587,14 +587,14 @@ Entradas anteriores: [pruebas experimentales]({% post_url 2026-11-18-parker-expe
 | Todos los nodos Gluon ([map.ffmuc.net](https://map.ffmuc.net/)) | 2001 | 1836 |
 | Proporción de Parker | 50,0 % | 51,4 % |
 
-A 5 de diciembre de 2026, 09:53 CET. Contamos todos los nodos excepto las pasarelas. Un nodo es un nodo Parker si su versión de firmware contiene «parker». Los datos vienen de `meshviewer.json` de los dos mapas.
+Fecha: 5 de diciembre de 2026
 
 Cambios desde el 2 de diciembre:
 
 - **3 de diciembre:** 100 nodos individuales de la rama stable ([ffmuc-salt-public#1393](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1393)).
 - **4 de diciembre:** La malla de **Weßling**: 3 puntos de acceso y 1 offloader ([#1426](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1426), [#1427](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1427)). Por la tarde, los 4 nodos funcionaban con parker15. 141 clientes estaban otra vez en línea.
 - **Freising:** La malla de Freising con 44 nodos se pasó a Parker. El dominio Freising tiene ahora 57 nodos Parker.
-- **5 de diciembre:** Un grupo de 215 nodos individuales. Entraron en el grupo canary a las 09:30 y a las 09:35. A las 09:53, 16 de ellos ya funcionaban con Parker. Los otros 199 reciben la actualización en la próxima hora. En la tabla, ya contamos los 215 nodos como Parker. El gráfico muestra solo los nodos que ya se pasaron.
+- **5 de diciembre:** 215 nodos individuales reciben ahora la actualización a Parker. La tabla ya los cuenta. El gráfico todavía no los muestra.
 
 ## Encontramos un error en Jool
 
@@ -710,7 +710,7 @@ La descripción completa está en wgkex: [`Docs/openapi.yaml`](https://github.co
 
 ## Parker en cifras
 
-Contamos las PR fusionadas con «parker» en el título, el texto o el nombre de la rama. No contamos Renovate ni Dependabot. Contamos las incidencias con «parker» en el título o el texto. Repositorios: [site-ffm](https://github.com/freifunkMUC/site-ffm), [community-packages](https://github.com/freifunkMUC/community-packages), [ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public), [wgkex](https://github.com/freifunkMUC/wgkex) y [polld](https://github.com/freifunkMUC/polld). Esta regla es más amplia que en la entrada del 29 de noviembre. Por eso, las cifras no son directamente comparables. A 5 de diciembre de 2026, 09:53 CET.
+Fecha: 5 de diciembre de 2026
 
 **Desde la última entrada (2 de diciembre):**
 
@@ -754,9 +754,9 @@ Contamos las PR fusionadas con «parker» en el título, el texto o el nombre de
 
 <section data-lang="ua" class="language-content" markdown="1">
 
-## Parker: 1000 вузлів, помилка в Jool і CLAT на вашому ноутбуці
+## Parker: 1000 вузлів, помилка в Jool, CLAT на вашому ноутбуці та Parker для інших спільнот
 
-**Коротко:** Після [останнього допису]({% post_url 2026-12-02-parker-einfach-erklaert %}) багато інших вузлів перейшли на **Parker**. Станом на 5 грудня 2026, 09:53 CET, **1000 вузлів** працюють на Parker. **944** з них онлайн. Це **50,0 %** усіх вузлів Gluon у Мюнхені. Дорогою ми знайшли й виправили **помилку в Jool**. Jool перекладає між IPv4 та IPv6 на наших шлюзах (NAT64). Ми також виправили інші проблеми. Ми показуємо, як увімкнути **CLAT у Windows та Linux**. І ми відповідаємо на запитання інших спільнот.
+**Коротко:** Після [останнього допису]({% post_url 2026-12-02-parker-einfach-erklaert %}) багато інших вузлів перейшли на **Parker**. Зараз **1000 вузлів** працюють на Parker. **944** з них онлайн. Це **50,0 %** усіх вузлів Gluon у Мюнхені. Дорогою ми знайшли й виправили **помилку в Jool**. Jool перекладає між IPv4 та IPv6 на наших шлюзах (NAT64). Ми також виправили інші проблеми. Ми показуємо, як увімкнути **CLAT у Windows та Linux**. І ми відповідаємо на запитання інших спільнот.
 
 Ми відстежуємо всі завдання Parker у задачі для відстеження [site-ffm#1011](https://github.com/freifunkMUC/site-ffm/issues/1011).
 
@@ -766,7 +766,7 @@ Contamos las PR fusionadas con «parker» en el título, el texto o el nombre de
 
 ![Онлайн-вузли в Grafana з 17 листопада до 5 грудня 2026: Parker зростає, Classic падає](/assets/posts/2026-12-05-parker-vs-classic-nodes.png)
 
-*Онлайн-вузли за годину, Parker (зелений) і Classic (жовтий). Джерело: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview), станом на 5 грудня 2026, 09:53 CET.*
+*Онлайн-вузли за годину, Parker (зелений) і Classic (жовтий). Джерело: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview).*
 
 | | Вузли | Онлайн |
 |---|--:|--:|
@@ -774,14 +774,14 @@ Contamos las PR fusionadas con «parker» en el título, el texto o el nombre de
 | Усі вузли Gluon ([map.ffmuc.net](https://map.ffmuc.net/)) | 2001 | 1836 |
 | Частка Parker | 50,0 % | 51,4 % |
 
-Станом на 5 грудня 2026, 09:53 CET. Ми рахуємо всі вузли, крім шлюзів. Вузол є вузлом Parker, якщо його версія прошивки містить «parker». Дані взято з `meshviewer.json` обох мап.
+Станом на 5 грудня 2026
 
 Переходи з 2 грудня:
 
 - **3 грудня:** 100 окремих вузлів зі стабільної гілки ([ffmuc-salt-public#1393](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1393)).
 - **4 грудня:** Меш-мережа у **Weßling**: 3 точки доступу та 1 offloader ([#1426](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1426), [#1427](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1427)). Увечері всі 4 вузли працювали на parker15. 141 клієнт знову був онлайн.
 - **Freising:** Меш-мережа у Freising із 44 вузлами перейшла на Parker. Домен Freising тепер має 57 вузлів Parker.
-- **5 грудня:** Група з 215 окремих вузлів. Вони потрапили до групи canary о 09:30 та о 09:35. О 09:53 16 з них уже працювали на Parker. Інші 199 отримають оновлення протягом наступної години. У таблиці ми вже рахуємо всі 215 вузлів як Parker. Графік показує лише вузли, які вже перейшли.
+- **5 грудня:** 215 окремих вузлів зараз отримують оновлення на Parker. Таблиця вже їх враховує. Графік їх ще не показує.
 
 ## Ми знайшли помилку в Jool
 
@@ -897,7 +897,7 @@ nmcli connection up "<назва профілю>"
 
 ## Parker у цифрах
 
-Ми рахуємо злиті PR зі словом «parker» у назві, тексті або назві гілки. Ми не рахуємо Renovate і Dependabot. Ми рахуємо задачі зі словом «parker» у назві або тексті. Репозиторії: [site-ffm](https://github.com/freifunkMUC/site-ffm), [community-packages](https://github.com/freifunkMUC/community-packages), [ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public), [wgkex](https://github.com/freifunkMUC/wgkex) і [polld](https://github.com/freifunkMUC/polld). Це правило ширше, ніж у дописі від 29 листопада. Тому цифри не можна порівнювати напряму. Станом на 5 грудня 2026, 09:53 CET.
+Станом на 5 грудня 2026
 
 **Від останнього допису (2 грудня):**
 
