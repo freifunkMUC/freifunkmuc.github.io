@@ -28,7 +28,7 @@ Die Seite zeigt euch den Ping-Befehl für euer Betriebssystem.
 
 [![Freifunk Weihnachts-Puzzle: Schiebepuzzle mit Ping-Befehlen](/assets/posts/2026-12-09-weihnachts-puzzle.jpg)](https://puzzle.ffmuc.net)
 
-Auf **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** löst ihr **alle zusammen** ein Schiebepuzzle. Mit einem Ping stimmt ihr über den nächsten Zug ab. Jede Richtung hat eine eigene Adresse: `::1` bis `::4` in `2001:678:ed0:2412::/64`.
+Auf **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** löst ihr **alle zusammen** ein Schiebepuzzle. Mit einem Ping stimmt ihr über den nächsten Zug ab. Jede Richtung hat eine eigene Adresse: `::1` bis `::4` in `2001:678:ed0:1224::/64`.
 
 - Wir zählen die Stimmen pro **/64-Netz**.
 - Jeden Adventstag gibt es ein Teil eines großen Weihnachtsbilds. Am **24. Dezember** ist das Bild fertig.
@@ -67,7 +67,7 @@ The page shows the ping command for your operating system.
 
 [![Freifunk Christmas Puzzle: sliding puzzle with ping commands](/assets/posts/2026-12-09-weihnachts-puzzle.jpg)](https://puzzle.ffmuc.net)
 
-On **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** you solve a sliding puzzle **all together**. With a ping you vote for the next move. Each direction has its own address: `::1` to `::4` in `2001:678:ed0:2412::/64`.
+On **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** you solve a sliding puzzle **all together**. With a ping you vote for the next move. Each direction has its own address: `::1` to `::4` in `2001:678:ed0:1224::/64`.
 
 - We count the votes per **/64 network**.
 - Every Advent day gives one part of a big Christmas picture. On **24 December** the picture is complete.
@@ -106,7 +106,7 @@ La page montre la commande ping pour votre système.
 
 [![Puzzle de Noël Freifunk : taquin avec des commandes ping](/assets/posts/2026-12-09-weihnachts-puzzle.jpg)](https://puzzle.ffmuc.net)
 
-Sur **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** vous résolvez un taquin **tous ensemble**. Avec un ping, vous votez pour le prochain coup. Chaque direction a sa propre adresse : `::1` à `::4` dans `2001:678:ed0:2412::/64`.
+Sur **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** vous résolvez un taquin **tous ensemble**. Avec un ping, vous votez pour le prochain coup. Chaque direction a sa propre adresse : `::1` à `::4` dans `2001:678:ed0:1224::/64`.
 
 - Nous comptons les votes par **réseau /64**.
 - Chaque jour de l'Avent donne une partie d'une grande image de Noël. Le **24 décembre**, l'image est complète.
@@ -145,7 +145,7 @@ La página muestra el comando ping para tu sistema operativo.
 
 [![Puzle de Navidad Freifunk: puzle deslizante con comandos ping](/assets/posts/2026-12-09-weihnachts-puzzle.jpg)](https://puzzle.ffmuc.net)
 
-En **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** resolvéis un puzle deslizante **todos juntos**. Con un ping votas el siguiente movimiento. Cada dirección tiene su propia dirección IP: `::1` a `::4` en `2001:678:ed0:2412::/64`.
+En **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** resolvéis un puzle deslizante **todos juntos**. Con un ping votas el siguiente movimiento. Cada dirección tiene su propia dirección IP: `::1` a `::4` en `2001:678:ed0:1224::/64`.
 
 - Contamos los votos por **red /64**.
 - Cada día de Adviento da una parte de una gran imagen de Navidad. El **24 de diciembre** la imagen está completa.
@@ -184,7 +184,7 @@ La idea viene de [jinglepings.com](https://jinglepings.com/). ¡Gracias!
 
 [![Різдвяний пазл Freifunk: пазл-п'ятнашки з командами ping](/assets/posts/2026-12-09-weihnachts-puzzle.jpg)](https://puzzle.ffmuc.net)
 
-На **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** ви розв'язуєте пазл-п'ятнашки **всі разом**. Пінгом ви голосуєте за наступний хід. Кожен напрямок має свою адресу: `::1` до `::4` у `2001:678:ed0:2412::/64`.
+На **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** ви розв'язуєте пазл-п'ятнашки **всі разом**. Пінгом ви голосуєте за наступний хід. Кожен напрямок має свою адресу: `::1` до `::4` у `2001:678:ed0:1224::/64`.
 
 - Ми рахуємо голоси для кожної **мережі /64**.
 - Кожен день Адвенту дає одну частину великої різдвяної картини. **24 грудня** картина завершена.
