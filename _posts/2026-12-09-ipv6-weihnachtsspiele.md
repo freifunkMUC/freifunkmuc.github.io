@@ -8,225 +8,170 @@ translations: [en, fr, es, ua]
 
 <section data-lang="de" class="language-content active" markdown="1">
 
-*Draußen wird es früh dunkel, die Lichterketten leuchten, und im Netz liegt ein bisschen Schnee in der Luft.* 🎄
+*Draußen wird es früh dunkel, überall leuchten Lichterketten – höchste Zeit für ein bisschen Schnee im Netz.* 🎄
 
-**Kurz gesagt:** Zum Advent haben wir etwas Kleines, Festliches und Nerdiges gebaut: zwei Weihnachtsspiele, die ihr mit **IPv6-Pings** spielt. Ihr braucht nur ein Gerät mit IPv6 und ein Terminal.
+Zum Advent haben wir eine kleine, leicht nerdige Spielerei gebaut: zwei Weihnachtsspiele, die ihr per **IPv6-Ping** direkt aus dem Terminal steuert.
 
-Wir unterstützen IPv6 sehr. **Jeder Client im Freifunk München hat IPv6**, auch mit der klassischen Firmware. Darum kann jeder in unserem WLAN mitspielen. Unsere neue Firmware **Parker** geht den nächsten Schritt: **IPv6 zuerst**. Moderne Geräte nutzen nur noch IPv6 (IPv6-mostly, DHCP-Option 108), und IPv4 läuft nur noch über IPv6 (464XLAT und NAT64). Mehr zu Parker: [Parker einfach erklärt]({% post_url 2026-12-02-parker-einfach-erklaert %}) und [1000 Knoten mit Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}).
+Bei Freifunk München ist das keine Hürde: **Jedes Gerät in unserem WLAN bekommt IPv6**, auch an Knoten mit der klassischen Firmware. Ihr könnt also alle sofort mitspielen. Mit der neuen Firmware **Parker** gehen wir noch einen Schritt weiter, hin zu IPv6 first: Parker setzt auf IPv6-mostly (DHCP-Option 108), und IPv4 läuft nur noch über IPv6 (464XLAT und NAT64). Mehr dazu: [Parker einfach erklärt]({% post_url 2026-12-02-parker-einfach-erklaert %}) und [1000 Knoten mit Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}).
 
 ## Schneepings
 
 [![Schneepings: Schneeflocken fallen über das Bild der Webcam](/assets/posts/2026-12-09-schneepings.jpg)](https://christmas.ffmuc.net)
 
-Auf **[christmas.ffmuc.net](https://christmas.ffmuc.net)** seht ihr eine Live-Webcam. Jeder Ping an eine Adresse in `2001:678:ed0:1224::/64` lässt eine **Schneeflocke** über das Bild fallen. Die Adresse bestimmt den Ort und die Art der Flocke.
+Auf **[christmas.ffmuc.net](https://christmas.ffmuc.net)** läuft eine Live-Webcam, und für den Schnee sorgt ihr selbst: Jeder Ping an eine Adresse aus `2001:678:ed0:1224::/64` lässt eine **Schneeflocke** ins Bild fallen. Wo sie landet und wie sie aussieht, bestimmt die Adresse. Der Schnee bleibt liegen, der echte Wind verweht ihn, und bei Sonne und Wärme schmilzt er wieder. Ab und zu geht sogar eine **Lawine** ab. Den passenden Ping-Befehl für euer Betriebssystem zeigt euch die Seite gleich mit.
 
-Die Webcam hängt am **Silo** beim Heimstettener See. Das Silo ist der wichtigste Knotenpunkt unseres **Wireless Backbone**. Die Webcam ist komplett über das Backbone angebunden: über 60-GHz-Richtfunk. Den Silo-Knoten seht ihr [auf der Karte](https://map.ffmuc.net/#/en/map/e43883225c99). Den Verkehr im Backbone seht ihr live in der [Statistik](https://stats.ffmuc.net/d/awhpft6/wireless-backbone?from=now-6h&to=now&timezone=browser&refresh=1m).
-
-- Der Schnee bleibt liegen und wird höher.
-- Er treibt mit dem echten Wind. In Sonne und Wärme schmilzt er (Live-Wetter).
-- Manchmal rutscht eine **Lawine** ab.
-
-Die Seite zeigt euch den Ping-Befehl für euer Betriebssystem.
+Die Kamera hängt am **Silo** beim Heimstettner See, dem wichtigsten Knoten unseres **Wireless Backbone**, und ist komplett über 60-GHz-Richtfunk angebunden. Den Knoten findet ihr [auf der Karte](https://map.ffmuc.net/#/en/map/e43883225c99), und was gerade über das Backbone läuft, verrät live die [Statistik](https://stats.ffmuc.net/d/awhpft6/wireless-backbone?from=now-6h&to=now&timezone=browser&refresh=1m).
 
 ## Freifunk Weihnachts-Puzzle
 
 [![Freifunk Weihnachts-Puzzle: Schiebepuzzle mit Ping-Befehlen](/assets/posts/2026-12-09-weihnachts-puzzle.jpg)](https://puzzle.ffmuc.net)
 
-Auf **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** löst ihr **alle zusammen** ein Schiebepuzzle. Mit einem Ping stimmt ihr über den nächsten Zug ab. Jede Richtung hat eine eigene Adresse: `::1` bis `::4` in `2001:678:ed0:1224::/64`.
+Auf **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** löst ihr gemeinsam ein Schiebepuzzle. Über den nächsten Zug stimmt ihr per Ping ab: Jede Richtung hat ihre eigene Adresse, `::1` bis `::4` im selben Netz `2001:678:ed0:1224::/64`. Gezählt wird pro **/64-Netz**, und eine **Rangliste** zeigt, welcher Provider am fleißigsten mitpuzzelt.
 
-- Wir zählen die Stimmen pro **/64-Netz**.
-- Jeden Adventstag gibt es ein Teil eines großen Weihnachtsbilds. Am **24. Dezember** ist das Bild fertig.
-- Verpasste Tage könnt ihr später lösen.
-- Eine **Rangliste** zeigt, welcher Provider am meisten hilft.
+An jedem Adventstag kommt ein Stück des großen Weihnachtsbilds dazu, bis es am **24. Dezember** komplett ist. Verpasste Tage könnt ihr nachholen.
 
-## Warum Pings?
+## Warum ausgerechnet Pings?
 
-Jede Schneeflocke und jede Stimme ist ein einzelnes ICMPv6-Echo-Request-Paket. Mit IPv6 hat **jedes Gerät eine eigene, erreichbare Adresse**. Ein Ping erreicht genau eine Adresse. Wir brauchen keine NAT-Tricks. Die Spiele zeigen das auf eine lustige Art.
+Hinter jeder Flocke und jeder Stimme steckt genau ein ICMPv6 Echo Request. Das klappt, weil mit IPv6 **jedes Gerät eine eigene, erreichbare Adresse** hat – ganz ohne NAT-Tricks.
 
-Die Idee kommt von [jinglepings.com](https://jinglepings.com/). Danke dafür!
+Die Idee haben wir uns bei [jinglepings.com](https://jinglepings.com/) abgeschaut – vielen Dank dafür! Beide Seiten gibt es auf Deutsch und Englisch.
 
-**Probiert es aus:** Pingt mit, und prüft dabei euer eigenes IPv6. Beide Seiten gibt es auf Deutsch und Englisch.
-
-Wir wünschen euch eine schöne Adventszeit, frohe Weihnachten und viele Pakete, die ankommen. 🎁❄️
+Also: Terminal auf, mitpingen und dabei gleich prüfen, ob euer IPv6 sauber läuft. Wir wünschen euch eine schöne Adventszeit und frohe Weihnachten! ❄️
 
 </section>
 
 <section data-lang="en" class="language-content" markdown="1">
 
-*It gets dark early, the fairy lights are on, and there is a bit of snow in the network.* 🎄
+*It gets dark early, fairy lights are glowing everywhere – high time for a little snow on the network.* 🎄
 
-**In short:** For Advent we built something small, festive and nerdy: two Christmas games that you play with **IPv6 pings**. You only need a device with IPv6 and a terminal.
+For Advent we built a small and slightly nerdy treat: two Christmas games that you play with an **IPv6 ping**, straight from your terminal.
 
-We strongly support IPv6. **Every client on Freifunk München has IPv6**, also with the classic firmware. So everyone on our Wi-Fi can play. Our new firmware **Parker** takes the next step: **IPv6 first**. Modern devices use only IPv6 (IPv6-mostly, DHCP option 108), and IPv4 travels only over IPv6 (464XLAT and NAT64). More about Parker: [Parker explained simply]({% post_url 2026-12-02-parker-einfach-erklaert %}) and [1000 nodes on Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}).
+On Freifunk München that is no obstacle at all: **every device on our Wi-Fi gets IPv6**, even on nodes that still run the classic firmware. So all of you can join in right away. With our new firmware **Parker** we go one step further, towards IPv6 first: Parker relies on IPv6-mostly (DHCP option 108), and IPv4 only travels over IPv6 (464XLAT and NAT64). Want to know more? Read [Parker explained simply]({% post_url 2026-12-02-parker-einfach-erklaert %}) and [1000 nodes on Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}).
 
 ## Schneepings
 
 [![Schneepings: snowflakes fall over the webcam picture](/assets/posts/2026-12-09-schneepings.jpg)](https://christmas.ffmuc.net)
 
-On **[christmas.ffmuc.net](https://christmas.ffmuc.net)** you see a live webcam. Each ping to an address in `2001:678:ed0:1224::/64` makes a **snowflake** fall over the picture. The address chooses the position and the style of the flake.
+Over at **[christmas.ffmuc.net](https://christmas.ffmuc.net)** there is a live webcam, and the snow is up to you: every ping to an address in `2001:678:ed0:1224::/64` drops a **snowflake** into the picture. The address decides where it lands and what it looks like. The snow piles up, the real wind blows it around, and sunshine and mild weather melt it away again. Every now and then an **avalanche** even comes down. The page also shows you the right ping command for your operating system.
 
-The webcam is on the **silo** near Lake Heimstetten. The silo is the main hop of our **wireless backbone**. The webcam connects fully through the backbone: over 60 GHz radio links. You can see the silo node [on the map](https://map.ffmuc.net/#/en/map/e43883225c99). You can see the live backbone traffic in our [statistics](https://stats.ffmuc.net/d/awhpft6/wireless-backbone?from=now-6h&to=now&timezone=browser&refresh=1m).
-
-- The snow stays and piles up.
-- It drifts with the real wind. It melts in sun and warmth (live weather).
-- Sometimes an **avalanche** slides down.
-
-The page shows the ping command for your operating system.
+The camera sits on the **silo** by the Heimstettner See, the most important node of our **wireless backbone**, and is connected entirely over 60 GHz radio links. You can find the node [on the map](https://map.ffmuc.net/#/en/map/e43883225c99), and our [statistics](https://stats.ffmuc.net/d/awhpft6/wireless-backbone?from=now-6h&to=now&timezone=browser&refresh=1m) show live what is flowing over the backbone right now.
 
 ## Freifunk Christmas Puzzle
 
 [![Freifunk Christmas Puzzle: sliding puzzle with ping commands](/assets/posts/2026-12-09-weihnachts-puzzle.jpg)](https://puzzle.ffmuc.net)
 
-On **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** you solve a sliding puzzle **all together**. With a ping you vote for the next move. Each direction has its own address: `::1` to `::4` in `2001:678:ed0:1224::/64`.
+On **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** we solve a sliding puzzle together. You vote on the next move with a ping: each direction has its own address, `::1` to `::4` in the same `2001:678:ed0:1224::/64` network. Votes are counted per **/64 network**, and a **leaderboard** shows which provider is puzzling along the hardest.
 
-- We count the votes per **/64 network**.
-- Every Advent day gives one part of a big Christmas picture. On **24 December** the picture is complete.
-- You can solve missed days later.
-- A **leaderboard** shows which provider helps most.
+Each day of Advent adds a piece of the big Christmas picture until it is complete on **24 December**. Missed a day? You can catch up later.
 
-## Why pings?
+## Why pings, of all things?
 
-Each snowflake and each vote is one ICMPv6 echo request packet. With IPv6, **every device has its own reachable address**. A ping reaches one specific address. We need no NAT tricks. The games show this in a fun way.
+Behind every flake and every vote is exactly one ICMPv6 echo request. That works because with IPv6 **every device has its own reachable address** – no NAT tricks needed.
 
-The idea comes from [jinglepings.com](https://jinglepings.com/). Thank you!
+We borrowed the idea from [jinglepings.com](https://jinglepings.com/) – thank you! Both pages are available in German and English.
 
-**Try it:** Ping along, and check your own IPv6. Both pages are in German and English.
-
-We wish you a cosy Advent, a merry Christmas and many packets that arrive. 🎁❄️
+So: open a terminal, ping along, and check on the way that your IPv6 is working properly. We wish you a lovely Advent season and a merry Christmas! ❄️
 
 </section>
 
 <section data-lang="fr" class="language-content" markdown="1">
 
-*La nuit tombe tôt, les guirlandes brillent, et il y a un peu de neige dans le réseau.* 🎄
+*La nuit tombe tôt, les guirlandes brillent partout – il est grand temps de faire neiger un peu sur le réseau.* 🎄
 
-**En bref :** Pour l'Avent, nous avons créé quelque chose de petit, festif et geek : deux jeux de Noël auxquels vous jouez avec des **pings IPv6**. Il vous faut seulement un appareil avec IPv6 et un terminal.
+Pour l'Avent, nous avons bricolé un petit plaisir un brin geek : deux jeux de Noël que vous pilotez par **ping IPv6**, directement depuis votre terminal.
 
-Nous soutenons fortement IPv6. **Chaque client de Freifunk München a IPv6**, aussi avec le firmware classique. Donc tout le monde sur notre Wi-Fi peut jouer. Notre nouveau firmware **Parker** fait le pas suivant : **IPv6 d'abord**. Les appareils modernes utilisent uniquement IPv6 (IPv6-mostly, option DHCP 108), et IPv4 passe uniquement par IPv6 (464XLAT et NAT64). Plus sur Parker : [Parker expliqué simplement]({% post_url 2026-12-02-parker-einfach-erklaert %}) et [1000 nœuds avec Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}).
+Chez Freifunk München, ce n'est pas un obstacle : **chaque appareil sur notre Wi-Fi reçoit une adresse IPv6**, même sur les nœuds qui tournent encore avec le firmware classique. Tout le monde peut donc jouer tout de suite. Avec notre nouveau firmware **Parker**, nous allons encore plus loin, vers l'IPv6 d'abord : Parker mise sur l'IPv6-mostly (option DHCP 108), et l'IPv4 ne passe plus que par l'IPv6 (464XLAT et NAT64). Pour en savoir plus : [Parker expliqué simplement]({% post_url 2026-12-02-parker-einfach-erklaert %}) et [1000 nœuds avec Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}).
 
 ## Schneepings
 
 [![Schneepings : des flocons tombent sur l'image de la webcam](/assets/posts/2026-12-09-schneepings.jpg)](https://christmas.ffmuc.net)
 
-Sur **[christmas.ffmuc.net](https://christmas.ffmuc.net)** vous voyez une webcam en direct. Chaque ping vers une adresse dans `2001:678:ed0:1224::/64` fait tomber un **flocon de neige** sur l'image. L'adresse choisit la position et le style du flocon.
+Sur **[christmas.ffmuc.net](https://christmas.ffmuc.net)**, une webcam filme en direct, et c'est vous qui apportez la neige : chaque ping vers une adresse de `2001:678:ed0:1224::/64` fait tomber un **flocon** dans l'image. L'adresse décide de l'endroit où il atterrit et de son allure. La neige s'accumule, le vrai vent la balaie, et le soleil et la douceur la font fondre. De temps en temps, une **avalanche** se déclenche même. La page vous donne aussi la bonne commande ping pour votre système.
 
-La webcam est sur le **silo** près du lac de Heimstetten. Le silo est le nœud principal de notre **backbone sans fil**. La webcam est connectée entièrement par ce backbone : par des liaisons radio à 60 GHz. Vous pouvez voir le nœud du silo [sur la carte](https://map.ffmuc.net/#/en/map/e43883225c99). Vous pouvez voir le trafic du backbone en direct dans nos [statistiques](https://stats.ffmuc.net/d/awhpft6/wireless-backbone?from=now-6h&to=now&timezone=browser&refresh=1m).
-
-- La neige reste et s'accumule.
-- Elle dérive avec le vrai vent. Elle fond au soleil et à la chaleur (météo en direct).
-- Parfois, une **avalanche** glisse.
-
-La page montre la commande ping pour votre système.
+La caméra est installée sur le **silo** près du lac Heimstettner See, le nœud le plus important de notre **backbone sans fil**, et elle est raccordée entièrement par faisceaux hertziens à 60 GHz. Vous trouverez le nœud [sur la carte](https://map.ffmuc.net/#/en/map/e43883225c99), et nos [statistiques](https://stats.ffmuc.net/d/awhpft6/wireless-backbone?from=now-6h&to=now&timezone=browser&refresh=1m) montrent en direct ce qui circule sur le backbone.
 
 ## Puzzle de Noël Freifunk
 
 [![Puzzle de Noël Freifunk : taquin avec des commandes ping](/assets/posts/2026-12-09-weihnachts-puzzle.jpg)](https://puzzle.ffmuc.net)
 
-Sur **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** vous résolvez un taquin **tous ensemble**. Avec un ping, vous votez pour le prochain coup. Chaque direction a sa propre adresse : `::1` à `::4` dans `2001:678:ed0:1224::/64`.
+Sur **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)**, on résout un taquin tous ensemble. Le prochain coup se vote par ping : chaque direction a sa propre adresse, de `::1` à `::4` dans le même réseau `2001:678:ed0:1224::/64`. Les votes sont comptés par **réseau /64**, et un **classement** montre quel fournisseur d'accès s'active le plus.
 
-- Nous comptons les votes par **réseau /64**.
-- Chaque jour de l'Avent donne une partie d'une grande image de Noël. Le **24 décembre**, l'image est complète.
-- Vous pouvez résoudre les jours manqués plus tard.
-- Un **classement** montre quel fournisseur d'accès aide le plus.
+Chaque jour de l'Avent ajoute un morceau de la grande image de Noël, jusqu'à ce qu'elle soit complète le **24 décembre**. Vous avez manqué un jour ? Vous pourrez le rattraper.
 
-## Pourquoi des pings ?
+## Pourquoi des pings, justement ?
 
-Chaque flocon et chaque vote est un seul paquet ICMPv6 echo request. Avec IPv6, **chaque appareil a sa propre adresse joignable**. Un ping atteint une adresse précise. Nous n'avons pas besoin d'astuces NAT. Les jeux le montrent de façon amusante.
+Derrière chaque flocon et chaque vote se cache exactement un ICMPv6 Echo Request. Cela fonctionne parce qu'avec l'IPv6, **chaque appareil a sa propre adresse joignable** – sans aucune astuce de NAT.
 
-L'idée vient de [jinglepings.com](https://jinglepings.com/). Merci !
+L'idée nous vient de [jinglepings.com](https://jinglepings.com/) – un grand merci ! Les deux pages existent en allemand et en anglais.
 
-**Essayez :** Pinguez avec nous et vérifiez votre propre IPv6. Les deux pages existent en allemand et en anglais.
-
-Nous vous souhaitons un bel Avent, un joyeux Noël et beaucoup de paquets qui arrivent. 🎁❄️
+Alors : ouvrez un terminal, pinguez avec nous et vérifiez au passage que votre IPv6 fonctionne bien. Nous vous souhaitons une belle période de l'Avent et un joyeux Noël ! ❄️
 
 </section>
 
 <section data-lang="es" class="language-content" markdown="1">
 
-*Anochece pronto, las luces de Navidad brillan y hay un poco de nieve en la red.* 🎄
+*Anochece pronto y las luces de Navidad brillan por todas partes: ya va siendo hora de que nieve un poco en la red.* 🎄
 
-**En resumen:** Para el Adviento hemos creado algo pequeño, festivo y friki: dos juegos de Navidad que se juegan con **pings IPv6**. Solo necesitas un dispositivo con IPv6 y una terminal.
+Para el Adviento hemos montado un pequeño capricho algo friki: dos juegos navideños que controláis con un **ping IPv6**, directamente desde la terminal.
 
-Apoyamos mucho IPv6. **Cada cliente de Freifunk München tiene IPv6**, también con el firmware clásico. Por eso todos en nuestro wifi pueden jugar. Nuestro nuevo firmware **Parker** da el siguiente paso: **IPv6 primero**. Los dispositivos modernos usan solo IPv6 (IPv6-mostly, opción DHCP 108), e IPv4 viaja solo sobre IPv6 (464XLAT y NAT64). Más sobre Parker: [Parker explicado fácil]({% post_url 2026-12-02-parker-einfach-erklaert %}) y [1000 nodos con Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}).
+En Freifunk München eso no es ningún problema: **todos los dispositivos de nuestro wifi reciben IPv6**, incluso en los nodos que aún usan el firmware clásico. Así que podéis jugar todos desde ya. Con nuestro nuevo firmware **Parker** vamos un paso más allá, hacia IPv6 primero: Parker apuesta por IPv6-mostly (opción DHCP 108), e IPv4 solo viaja ya sobre IPv6 (464XLAT y NAT64). Si queréis saber más: [Parker explicado fácil]({% post_url 2026-12-02-parker-einfach-erklaert %}) y [1000 nodos con Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}).
 
 ## Schneepings
 
 [![Schneepings: copos de nieve caen sobre la imagen de la webcam](/assets/posts/2026-12-09-schneepings.jpg)](https://christmas.ffmuc.net)
 
-En **[christmas.ffmuc.net](https://christmas.ffmuc.net)** ves una webcam en directo. Cada ping a una dirección en `2001:678:ed0:1224::/64` hace caer un **copo de nieve** sobre la imagen. La dirección elige la posición y el estilo del copo.
+En **[christmas.ffmuc.net](https://christmas.ffmuc.net)** hay una webcam en directo, y la nieve la ponéis vosotros: cada ping a una dirección de `2001:678:ed0:1224::/64` hace caer un **copo de nieve** en la imagen. La dirección decide dónde cae y qué aspecto tiene. La nieve se va acumulando, el viento real la arrastra y, con sol y buen tiempo, se derrite. De vez en cuando incluso se suelta un **alud**. La página también os muestra el comando ping adecuado para vuestro sistema operativo.
 
-La webcam está en el **silo** junto al lago de Heimstetten. El silo es el nodo principal de nuestra **red troncal inalámbrica** (wireless backbone). La webcam se conecta por completo a través de esta red: por radioenlaces de 60 GHz. Puedes ver el nodo del silo [en el mapa](https://map.ffmuc.net/#/en/map/e43883225c99). Puedes ver el tráfico de la red troncal en directo en nuestras [estadísticas](https://stats.ffmuc.net/d/awhpft6/wireless-backbone?from=now-6h&to=now&timezone=browser&refresh=1m).
-
-- La nieve se queda y se acumula.
-- Se mueve con el viento real. Se derrite con sol y calor (tiempo en directo).
-- A veces cae un **alud**.
-
-La página muestra el comando ping para tu sistema operativo.
+La cámara está en el **silo** junto al lago Heimstettner See, el nodo más importante de nuestra **red troncal inalámbrica** (wireless backbone), y se conecta por completo mediante radioenlaces de 60 GHz. El nodo lo encontráis [en el mapa](https://map.ffmuc.net/#/en/map/e43883225c99), y nuestras [estadísticas](https://stats.ffmuc.net/d/awhpft6/wireless-backbone?from=now-6h&to=now&timezone=browser&refresh=1m) muestran en directo lo que circula ahora mismo por la red troncal.
 
 ## Puzle de Navidad Freifunk
 
 [![Puzle de Navidad Freifunk: puzle deslizante con comandos ping](/assets/posts/2026-12-09-weihnachts-puzzle.jpg)](https://puzzle.ffmuc.net)
 
-En **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** resolvéis un puzle deslizante **todos juntos**. Con un ping votas el siguiente movimiento. Cada dirección tiene su propia dirección IP: `::1` a `::4` en `2001:678:ed0:1224::/64`.
+En **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** resolvemos juntos un puzle deslizante. El siguiente movimiento se vota con un ping: cada dirección tiene su propia dirección IP, de `::1` a `::4` en la misma red `2001:678:ed0:1224::/64`. Los votos se cuentan por **red /64**, y una **clasificación** muestra qué proveedor está echando más ganas.
 
-- Contamos los votos por **red /64**.
-- Cada día de Adviento da una parte de una gran imagen de Navidad. El **24 de diciembre** la imagen está completa.
-- Puedes resolver los días perdidos más tarde.
-- Una **clasificación** muestra qué proveedor ayuda más.
+Cada día de Adviento se suma un trozo de la gran imagen navideña, hasta que el **24 de diciembre** queda completa. ¿Os habéis perdido un día? Podéis recuperarlo más tarde.
 
-## ¿Por qué pings?
+## ¿Por qué precisamente pings?
 
-Cada copo y cada voto es un solo paquete ICMPv6 echo request. Con IPv6, **cada dispositivo tiene su propia dirección alcanzable**. Un ping llega a una dirección concreta. No necesitamos trucos de NAT. Los juegos lo muestran de forma divertida.
+Detrás de cada copo y de cada voto hay exactamente un ICMPv6 Echo Request. Funciona porque con IPv6 **cada dispositivo tiene su propia dirección alcanzable**, sin ningún truco de NAT.
 
-La idea viene de [jinglepings.com](https://jinglepings.com/). ¡Gracias!
+La idea la sacamos de [jinglepings.com](https://jinglepings.com/): ¡muchas gracias! Las dos páginas están en alemán y en inglés.
 
-**Pruébalo:** Haz ping con nosotros y comprueba tu propio IPv6. Las dos páginas están en alemán e inglés.
-
-Os deseamos un bonito Adviento, una feliz Navidad y muchos paquetes que llegan. 🎁❄️
+Así que ya sabéis: abrid la terminal, haced ping con nosotros y, de paso, comprobad que vuestro IPv6 funciona bien. ¡Os deseamos un feliz Adviento y una feliz Navidad! ❄️
 
 </section>
 
 <section data-lang="ua" class="language-content" markdown="1">
 
-*Рано темніє, світяться гірлянди, а в мережі вже трохи пахне снігом.* 🎄
+*Рано темніє, всюди світяться гірлянди – саме час трохи засніжити мережу.* 🎄
 
-**Коротко:** До Адвенту ми зробили щось маленьке, святкове і трохи гіківське: дві різдвяні гри, у які грають за допомогою **IPv6-пінгів**. Вам потрібен лише пристрій з IPv6 і термінал.
+До Адвенту ми зробили маленьку і трохи гіківську забавку: дві різдвяні гри, якими ви керуєте **IPv6-пінгом** просто з термінала.
 
-Ми дуже підтримуємо IPv6. **Кожен клієнт Freifunk München має IPv6**, також з класичною прошивкою. Тому кожен у нашій Wi-Fi-мережі може грати. Наша нова прошивка **Parker** робить наступний крок: **IPv6 перш за все**. Сучасні пристрої використовують лише IPv6 (IPv6-mostly, опція DHCP 108), а IPv4 передається лише через IPv6 (464XLAT і NAT64). Більше про Parker: [Parker простими словами]({% post_url 2026-12-02-parker-einfach-erklaert %}) і [1000 вузлів з Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}).
+У Freifunk München з цим немає жодних проблем: **кожен пристрій у нашій Wi-Fi-мережі отримує IPv6**, навіть на вузлах із класичною прошивкою. Тож грати можуть усі й одразу. З новою прошивкою **Parker** ми йдемо ще далі, до принципу IPv6 first: Parker робить ставку на IPv6-mostly (опція DHCP 108), а IPv4 передається лише через IPv6 (464XLAT і NAT64). Докладніше: [Parker простими словами]({% post_url 2026-12-02-parker-einfach-erklaert %}) і [1000 вузлів з Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}).
 
 ## Schneepings
 
 [![Schneepings: сніжинки падають на зображення вебкамери](/assets/posts/2026-12-09-schneepings.jpg)](https://christmas.ffmuc.net)
 
-На **[christmas.ffmuc.net](https://christmas.ffmuc.net)** ви бачите вебкамеру в реальному часі. Кожен пінг на адресу в `2001:678:ed0:1224::/64` змушує **сніжинку** впасти на зображення. Адреса визначає місце і вигляд сніжинки.
+На **[christmas.ffmuc.net](https://christmas.ffmuc.net)** працює вебкамера в прямому ефірі, а про сніг дбаєте ви самі: кожен пінг на адресу з `2001:678:ed0:1224::/64` скидає в кадр **сніжинку**. Де вона впаде і як виглядатиме, вирішує адреса. Сніг накопичується, справжній вітер його розносить, а сонце й тепло знову його розтоплюють. Іноді навіть сходить **лавина**. Сторінка одразу підкаже потрібну команду ping для вашої операційної системи.
 
-Вебкамера висить на **силосній вежі** біля озера Гаймштеттен. Ця вежа є головним вузлом нашої **бездротової магістралі** (wireless backbone). Вебкамера повністю підключена через цю магістраль: радіоканалами 60 ГГц. Вузол на вежі можна побачити [на карті](https://map.ffmuc.net/#/en/map/e43883225c99). Трафік магістралі в реальному часі можна побачити в нашій [статистиці](https://stats.ffmuc.net/d/awhpft6/wireless-backbone?from=now-6h&to=now&timezone=browser&refresh=1m).
-
-- Сніг залишається і накопичується.
-- Він рухається зі справжнім вітром. Він тане на сонці та в теплі (погода в реальному часі).
-- Іноді сходить **лавина**.
-
-Сторінка показує команду ping для вашої операційної системи.
+Камера висить на **силосній вежі** біля озера Heimstettner See – найважливішому вузлі нашої **бездротової магістралі** (wireless backbone) – і повністю підключена радіорелейними каналами 60 ГГц. Вузол можна знайти [на карті](https://map.ffmuc.net/#/en/map/e43883225c99), а що саме зараз іде магістраллю, наживо показує [статистика](https://stats.ffmuc.net/d/awhpft6/wireless-backbone?from=now-6h&to=now&timezone=browser&refresh=1m).
 
 ## Різдвяний пазл Freifunk
 
 [![Різдвяний пазл Freifunk: пазл-п'ятнашки з командами ping](/assets/posts/2026-12-09-weihnachts-puzzle.jpg)](https://puzzle.ffmuc.net)
 
-На **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** ви розв'язуєте пазл-п'ятнашки **всі разом**. Пінгом ви голосуєте за наступний хід. Кожен напрямок має свою адресу: `::1` до `::4` у `2001:678:ed0:1224::/64`.
+На **[puzzle.ffmuc.net](https://puzzle.ffmuc.net)** ми разом розв'язуємо пазл-п'ятнашки. За наступний хід голосують пінгом: кожен напрямок має власну адресу, від `::1` до `::4` в тій самій мережі `2001:678:ed0:1224::/64`. Голоси рахуються для кожної **мережі /64**, а **таблиця лідерів** показує, який провайдер пазлить найзавзятіше.
 
-- Ми рахуємо голоси для кожної **мережі /64**.
-- Кожен день Адвенту дає одну частину великої різдвяної картини. **24 грудня** картина завершена.
-- Пропущені дні можна розв'язати пізніше.
-- **Таблиця лідерів** показує, який провайдер допомагає найбільше.
+Щодня в Адвент додається шматочок великої різдвяної картини, аж поки **24 грудня** вона не буде готова. Пропустили день? Його можна надолужити пізніше.
 
-## Чому пінги?
+## Чому саме пінги?
 
-Кожна сніжинка і кожен голос — це один пакет ICMPv6 echo request. З IPv6 **кожен пристрій має власну досяжну адресу**. Пінг досягає однієї конкретної адреси. Нам не потрібні трюки з NAT. Ігри показують це весело.
+За кожною сніжинкою і кожним голосом стоїть рівно один ICMPv6 Echo Request. Це працює, бо з IPv6 **кожен пристрій має власну досяжну адресу** – без жодних трюків з NAT.
 
-Ідея походить від [jinglepings.com](https://jinglepings.com/). Дякуємо!
+Ідею ми підгледіли на [jinglepings.com](https://jinglepings.com/) – щиро дякуємо! Обидві сторінки є німецькою та англійською.
 
-**Спробуйте:** Пінгуйте разом з нами і перевірте своє IPv6. Обидві сторінки є німецькою та англійською мовами.
-
-Бажаємо вам затишного Адвенту, веселого Різдва і багато пакетів, які доходять. 🎁❄️
+Тож відкривайте термінал, пінгуйте разом з нами і заодно перевірте, чи добре працює ваш IPv6. Бажаємо вам затишного Адвенту і веселого Різдва! ❄️
 
 </section>
