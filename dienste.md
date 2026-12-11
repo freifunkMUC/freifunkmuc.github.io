@@ -27,7 +27,7 @@ Sofort startklar (Account oft optional oder gar nicht nötig):
 
 ### Privates DNS
 
-Wir betreiben öffentliche DNS-Resolver mit **DNS-over-HTTPS (DoH)**, **DNS-over-TLS (DoT)** und **DNS-over-QUIC (DoQ)**.
+Wir betreiben öffentliche DNS-Resolver mit **DNS-over-HTTPS (DoH)**, **DNS-over-TLS (DoT)** und **DNS-over-QUIC (DoQ)**, außerdem DNSCrypt und optional DNS64 (nur für IPv6-only-Netze mit NAT64).
 Kein Login, kein Tracking-Produkt. Geeignet für Handy, Laptop, Browser und Router.
 
 - **Einrichtungshelfer:** [dns-setup.ffmuc.net](https://dns-setup.ffmuc.net)
