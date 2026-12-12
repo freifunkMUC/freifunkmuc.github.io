@@ -12,9 +12,9 @@ permalink: /privacy/
 
 Verantwortlich ist die **Freie Netze München e. V.**, Parkstraße 28, 82131 Gauting, eingetragen im Vereinsregister des Amtsgerichts München unter VR 206402, vertreten durch den Vorstand. Weitere Angaben im [Impressum](/impressum/). Datenschutzanfragen: hilfe@ffmuc.bayern. Einen Datenschutzbeauftragten haben wir nicht benannt.
 
-Diese Erklärung gilt für ffmuc.net und alle Dienste unter ffmuc.net (u. a. Wiki, Meet, Cloud, Chat, Mastodon, Karte, Firmware, Webmail, VPN, VMs, DNS, Status, Pads, Spenden, Mitgliedschaft, Knotenverwaltung), für die weiteren Domains ffmuc.bayern, fnmuc.net, ffmeet.net, ffmeet.de, klassenkonferenz.de, freifunk-muenchen.de/.net, freewifi.bayern und freie-netze.org, soweit sie auf unsere Dienste verweisen, sowie für den Internetzugang über Freifunk-Knoten und Gateways. Für die DNS-Resolver gilt zusätzlich die [DNS-Privacy-Erklärung](/dns-privacy/).
+Diese Erklärung gilt für ffmuc.net und alle Dienste unter ffmuc.net (u. a. Wiki, Meet, Cloud, Chat, Mastodon, Karte, Firmware, Webmail, VPN, VMs, DNS, Status, Pads, Spenden, Mitgliedschaft, Knotenverwaltung, Knoten-Alarm), für die weiteren Domains ffmuc.bayern, fnmuc.net, ffmeet.net, ffmeet.de, klassenkonferenz.de, freifunk-muenchen.de/.net, freewifi.bayern und freie-netze.org, soweit sie auf unsere Dienste verweisen, sowie für den Internetzugang über Freifunk-Knoten und Gateways. Für die DNS-Resolver gilt zusätzlich die [DNS-Privacy-Erklärung](/dns-privacy/).
 
-Stand: 25.11.2026, Fassung 1.0. Frühere Fassungen auf Anfrage.
+Stand: 12.12.2026, Fassung 1.0. Frühere Fassungen auf Anfrage.
 
 ## 2. Das Wichtigste in Kürze
 
@@ -47,11 +47,11 @@ Wir speichern keine Inhalte und protokollieren nicht, welche Person welche Seite
 |---|---|---|---|
 | Besuch der Websites und Dienstseiten (ffmuc.net, Wiki, Spende, Mitglieder, VPN, VMs, DNS-Einrichtung, Karte, Firmware, Status) | IP-Adresse, Zeitpunkt, aufgerufene Adresse, Statuscode, Datenmenge, Browserkennung, Referrer | sicherer, störungsfreier Betrieb, Fehlersuche, Missbrauchsabwehr; Art. 6 Abs. 1 lit. f DSGVO | Zugriffsprotokolle auf den Webservern 14 Tage; an den vorgeschalteten Lastverteilern wenige Stunden (IP-Adresse gekürzt); Verbindungen zu Anwendungen 7 Tage; in der zentralen Protokollsammlung Zugriffsprotokolle 2 bis 3 Tage, Anwendungsprotokolle 7 bis 9 Tage |
 | Statistik (ffmuc.net, Wiki) | Matomo, selbst betrieben, ohne Cookies; IP-Adresse wird vor der Speicherung gekürzt (zwei Bytes); „Do Not Track“ wird beachtet | Nutzungszahlen zur Verbesserung des Angebots; Art. 6 Abs. 1 lit. f DSGVO, Widerspruch jederzeit (Abschnitt 7) | Rohdaten 180 Tage |
-| Knotenkarte (map.ffmuc.net, föderierte Karte) | Name, Standort (Koordinaten), technische Daten und Geräte-Merkmale eines Knotens; die föderierte Karte zeigt zusätzlich Knoten anderer Freifunk-Communities nach deren Veröffentlichung (Quelle: die jeweilige Community) | Netz sichtbar machen, Störungen finden; Art. 6 Abs. 1 lit. f DSGVO | solange der Knoten gemeldet wird; danach nur Statistiken ohne Personenbezug |
+| Knotenkarte (map.ffmuc.net, föderierte Karte) | Name, Standort (Koordinaten), technische Daten und Geräte-Merkmale eines Knotens; die föderierte Karte zeigt zusätzlich Knoten anderer Freifunk-Communities nach deren Veröffentlichung (Quelle: die jeweilige Community, gelistet bei api.freifunk.net) und übernimmt keine Kontaktangaben; Statistiken der Communities ruft unser Server ab, nicht Ihr Browser | Netz sichtbar machen, Störungen finden; Art. 6 Abs. 1 lit. f DSGVO | solange der Knoten gemeldet wird; danach nur Statistiken ohne Personenbezug |
 
 Interessenabwägung: Wir haben ein berechtigtes Interesse am sicheren Betrieb; der Eingriff ist gering, weil die Daten nur kurz gespeichert, nur von Administratoren gelesen und nicht zur Profilbildung genutzt werden.
 
-**Externe Inhalte.** Unsere Seiten laden keine Schriften, Skripte oder Bilder von Dritten, mit diesen Ausnahmen: Auf der Spenden- und der Mitgliederseite werden erst beim Klick auf die PayPal-Schaltfläche Daten an PayPal übertragen (Abschnitt 3.4). In der Karte können Sie als Hintergrund ein Satellitenbild von Esri wählen; erst dann verbindet sich Ihr Browser mit Esri (USA). Die übrigen Kartenkacheln liefert unser eigener Zwischenserver. Links zu sozialen Netzwerken sind einfache Verweise; eine Verbindung dorthin entsteht erst beim Klick.
+**Externe Inhalte.** Unsere Seiten laden keine Schriften, Skripte oder Bilder von Dritten, mit diesen Ausnahmen: Auf der Spenden- und der Mitgliederseite werden erst beim Klick auf die PayPal-Schaltfläche Daten an PayPal übertragen (Abschnitt 3.4). In der Karte können Sie als Hintergrund ein Satellitenbild von Esri wählen; erst dann verbindet sich Ihr Browser mit Esri (USA). In der föderierten Karte können Sie die Ebene „OpenStreetMap“ wählen; erst dann lädt Ihr Browser Kacheln direkt von der OpenStreetMap Foundation (Vereinigtes Königreich). Die übrigen Kartenkacheln liefert unser eigener Zwischenserver. Links zu sozialen Netzwerken sind einfache Verweise; eine Verbindung dorthin entsteht erst beim Klick.
 
 **Domains über Cloudflare.** Aufrufe der Domains fnmuc.net, ffmeet.net, ffmeet.de, klassenkonferenz.de und freewifi.bayern laufen über Cloudflare (Abschnitt 4); Cloudflare verarbeitet dabei IP-Adresse, aufgerufene Adresse und Kopfzeilen und leitet zu unseren Diensten weiter. Bild und Ton von Meet, E-Mail-Verkehr und Webmail laufen nicht darüber. Die Seite freie-netze.org wird von GitHub Pages ausgeliefert (Abschnitt 4).
 
@@ -72,6 +72,7 @@ Alle Dienste sind nur für den genannten Zweck bestimmt. Die Anmeldung erfolgt �
 | Wiki (ffmuc.net/wiki) | Konto (bei Bearbeitung), Seitenänderungen mit Name und Zeitpunkt; beim Lesen nur Zugriffsprotokoll und Statistik (3.2) | Dokumentation der Community; Art. 6 Abs. 1 lit. b DSGVO, Protokolle lit. f | Änderungsverlauf dauerhaft, solange die Seite besteht (Kriterium: Nachvollziehbarkeit); Konto bis zur Löschung |
 | Livestream (silo.ffmuc.net) | Zuschauer: IP-Adresse, Zeitpunkt; Chat-Name bei Nutzung des Chats | Übertragung von Veranstaltungen; Art. 6 Abs. 1 lit. f DSGVO | Zugriffsprotokolle wie 3.2 |
 | VPN und VMs für Mitglieder | Konto, Gerätename, öffentlicher Schlüssel, VPN-Adresse, Zeitpunkt der letzten Verbindung, Datenmenge, Endpunkt-Adresse (nur während der Verbindung); Name und Ressourcen der VM, Verbindungsdaten; Inhalte der VM sehen wir nicht ein | Zugang und Plattform für Mitglieder-Projekte; Art. 6 Abs. 1 lit. b DSGVO | bis zur Löschung des Geräts, der VM oder des Kontos; für VM-Inhalte sind die Mitglieder selbst verantwortlich |
+| Knoten-Alarm (knotenalarm.ffmuc.net) | angegebene Adresse (E-Mail-Adresse, Telegram-Chat, Matrix-ID, Webhook- oder ntfy-Adresse; verschlüsselt gespeichert), gewählte Knoten, Wunsch nach Update-Hinweisen, Zeitpunkte von Anmeldung und Benachrichtigungen; Knotendaten (Name, letzter Kontakt, Firmware) aus den öffentlichen Karten von Freifunk München und anderen Communities; IP-Adressen nur kurz im Arbeitsspeicher zur Missbrauchsabwehr, Zugriffsprotokolle ohne aufgerufene Adresse und Referrer | Benachrichtigung, wenn Knoten offline gehen oder ein Update ansteht; Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch bestätigte Anmeldung, Widerruf jederzeit über den Abmelde-Link in jeder Nachricht), Missbrauchsabwehr lit. f | unbestätigte Anmeldungen 24 Stunden; alle Daten bis zur Abmeldung, dann sofort gelöscht |
 
 ### 3.4 Mitgliedschaft und Spenden
 
@@ -112,12 +113,14 @@ Alle Dienste sind nur für den genannten Zweck bestimmt. Die Anmeldung erfolgt �
 | meinverein.de (Anbieter der Mitgliederverwaltung) | Mitglieds- und Beitragsdaten | Deutschland | Auftragsverarbeitung (Art. 28 DSGVO) |
 | GitHub, Inc. (GitHub Pages) | Auslieferung der Seite freie-netze.org (IP-Adresse beim Aufruf) | USA | EU-U.S. Data Privacy Framework bzw. Standardvertragsklauseln (Art. 46 Abs. 2 lit. c) |
 | Esri (nur bei Wahl der Satellitenkarte) | Kartenkacheln; Ihr Browser übermittelt IP-Adresse und Kartenausschnitt | USA | Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch Auswahl der Ebene) |
+| OpenStreetMap Foundation (nur bei Wahl der Ebene „OpenStreetMap“ in der föderierten Karte) | Kartenkacheln; Ihr Browser übermittelt IP-Adresse und Kartenausschnitt | Vereinigtes Königreich | Angemessenheitsbeschluss (Art. 45 DSGVO); Art. 6 Abs. 1 lit. a (Einwilligung durch Auswahl der Ebene) |
+| Von Ihnen gewählter Nachrichtendienst beim Knoten-Alarm (Telegram, Discord, ntfy oder ein eigener Webhook) | Benachrichtigungen mit Knotenname und Verwaltungslink, bei Telegram die Chat-ID | je nach Anbieter, auch außerhalb der EU | Art. 6 Abs. 1 lit. a DSGVO; Übermittlung in Drittländer auf Ihre ausdrückliche Wahl (Art. 49 Abs. 1 lit. a); es gilt die Datenschutzerklärung des Anbieters |
 | Banken, Steuerberater/Kassenprüfer | Beiträge, Spenden, Buchhaltung | Deutschland | gesetzliche Pflichten (Art. 6 Abs. 1 lit. c) |
 | Andere Fediverse-Server | Beiträge, Profile bei Föderation (derzeit Mastodon); öffentlich sichtbar | weltweit | Art. 6 Abs. 1 lit. b DSGVO (Nutzung des Dienstes); Löschung dort nur anstoßbar |
 | Mail-Gegenstellen | Zustellung und Annahme von E-Mail | weltweit | Art. 6 Abs. 1 lit. b DSGVO; Transport ohne Ende-zu-Ende-Verschlüsselung lesbar |
 | Aufsichts- und Strafverfolgungsbehörden | nur bei gesetzlicher Pflicht | | Art. 6 Abs. 1 lit. c DSGVO |
 
-Drittlandübermittlungen betreffen Cloudflare, Backblaze, GitHub und Esri (USA) sowie ggf. Gcore und PayPal je nach Standort. Eine Kopie der Garantien erhalten Sie auf Anfrage unter der Adresse in Abschnitt 1.
+Drittlandübermittlungen betreffen Cloudflare, Backblaze, GitHub und Esri (USA), die OpenStreetMap Foundation (Vereinigtes Königreich), den beim Knoten-Alarm gewählten Nachrichtendienst sowie ggf. Gcore und PayPal je nach Standort. Eine Kopie der Garantien erhalten Sie auf Anfrage unter der Adresse in Abschnitt 1.
 
 ## 5. Speicherdauer
 
@@ -137,6 +140,7 @@ Drittlandübermittlungen betreffen Cloudflare, Backblaze, GitHub und Esri (USA) 
 | Netzflussdaten | einzelne Flüsse 15 Tage; verdichtete Zähler ohne Endgeräte-Adressen bis zu 1 Jahr | automatisch |
 | Verbindungsdaten Freifunk-Netz | Zuteilung 10 bis 60 Minuten, Meldungen am Gateway rund 4 Tage, zentral höchstens 9 Tage, Verbindungstabelle bis Verbindungsende bzw. Inaktivität | automatisch |
 | Statistik | Rohdaten 180 Tage | automatisch |
+| Knoten-Alarm | unbestätigte Anmeldungen 24 Stunden; Abonnements bis zur Abmeldung | automatisch bzw. sofort bei Abmeldung |
 | Konten und Inhalte aller Dienste | bis zur Löschung des Kontos | Löschung auf Wunsch (Abschnitt 7) |
 | Datensicherungen | bis zu 4 Wochen plus Bereinigung des Speichers | automatisch |
 | Mitglieds- und Spendenbelege | 8 bzw. 10 Jahre nach § 147 AO | nach Fristablauf |
@@ -179,9 +183,9 @@ Wir passen diese Erklärung an, wenn sich Dienste oder Verarbeitungen ändern, u
 
 Controller: **Freie Netze München e. V.**, Parkstraße 28, 82131 Gauting, Germany, registered at the Amtsgericht München, VR 206402, represented by the board. See the [legal notice](/impressum/). Data protection requests: hilfe@ffmuc.bayern. We have not appointed a data protection officer.
 
-This policy covers ffmuc.net and all services under ffmuc.net (wiki, Meet, cloud, chat, Mastodon, map, firmware, webmail, VPN, VMs, DNS, status, pads, donations, membership, node management), the further domains ffmuc.bayern, fnmuc.net, ffmeet.net, ffmeet.de, klassenkonferenz.de, freifunk-muenchen.de/.net, freewifi.bayern and freie-netze.org where they point to our services, and internet access through Freifunk nodes and gateways. The DNS resolvers have their own [DNS privacy statement](/dns-privacy/).
+This policy covers ffmuc.net and all services under ffmuc.net (wiki, Meet, cloud, chat, Mastodon, map, firmware, webmail, VPN, VMs, DNS, status, pads, donations, membership, node management, node alert), the further domains ffmuc.bayern, fnmuc.net, ffmeet.net, ffmeet.de, klassenkonferenz.de, freifunk-muenchen.de/.net, freewifi.bayern and freie-netze.org where they point to our services, and internet access through Freifunk nodes and gateways. The DNS resolvers have their own [DNS privacy statement](/dns-privacy/).
 
-As of: 25 November 2026, version 1.0. Earlier versions on request.
+As of: 12 December 2026, version 1.0. Earlier versions on request.
 
 ## 2. In brief
 
@@ -214,11 +218,11 @@ We store no content and do not log which person visits which sites. At the gatew
 |---|---|---|---|
 | Visiting websites and service pages (ffmuc.net, wiki, donations, membership, VPN, VMs, DNS setup, map, firmware, status) | IP address, time, requested address, status code, data volume, browser identifier, referrer | secure, reliable operation, troubleshooting, abuse protection; Art. 6(1)(f) GDPR | access logs on the web servers 14 days; at the upstream load balancers a few hours (IP address shortened); connections to applications 7 days; in the central log collection access logs 2 to 3 days, application logs 7 to 9 days |
 | Statistics (ffmuc.net, wiki) | Matomo, self-hosted, without cookies; IP address shortened before storage (two bytes); “Do Not Track” is respected | usage figures to improve the offering; Art. 6(1)(f) GDPR, objection at any time (section 7) | raw data 180 days |
-| Node map (map.ffmuc.net, federated map) | name, location (coordinates), technical data and device characteristics of a node; the federated map also shows nodes of other Freifunk communities as published by them (source: that community) | making the network visible, finding faults; Art. 6(1)(f) GDPR | while the node is reported; afterwards only statistics without personal reference |
+| Node map (map.ffmuc.net, federated map) | name, location (coordinates), technical data and device characteristics of a node; the federated map also shows nodes of other Freifunk communities as published by them (source: that community, listed at api.freifunk.net) and takes over no contact details; community statistics are fetched by our server, not by your browser | making the network visible, finding faults; Art. 6(1)(f) GDPR | while the node is reported; afterwards only statistics without personal reference |
 
 Balancing of interests: we have a legitimate interest in secure operation; the intrusion is small because the data is kept only briefly, read only by administrators and not used for profiling.
 
-**External content.** Our pages load no fonts, scripts or images from third parties, with these exceptions: on the donation and membership pages, data goes to PayPal only when you click the PayPal button (section 3.4). In the map you can choose a satellite image from Esri as background; only then does your browser connect to Esri (USA). The other map tiles come from our own intermediate server. Links to social networks are plain links; a connection arises only on click.
+**External content.** Our pages load no fonts, scripts or images from third parties, with these exceptions: on the donation and membership pages, data goes to PayPal only when you click the PayPal button (section 3.4). In the map you can choose a satellite image from Esri as background; only then does your browser connect to Esri (USA). In the federated map you can choose the “OpenStreetMap” layer; only then does your browser load tiles directly from the OpenStreetMap Foundation (United Kingdom). The other map tiles come from our own intermediate server. Links to social networks are plain links; a connection arises only on click.
 
 **Domains via Cloudflare.** Requests to fnmuc.net, ffmeet.net, ffmeet.de, klassenkonferenz.de and freewifi.bayern run through Cloudflare (section 4); Cloudflare processes IP address, requested address and headers and forwards to our services. Video and audio of Meet, e-mail traffic and webmail do not pass through it. The site freie-netze.org is served by GitHub Pages (section 4).
 
@@ -239,6 +243,7 @@ All services are for the stated purpose only. Login uses a central login with a 
 | Wiki (ffmuc.net/wiki) | account (when editing), page changes with name and time; when reading only access log and statistics (3.2) | community documentation; Art. 6(1)(b) GDPR, logs (f) | change history permanent while the page exists (criterion: traceability); account until deletion |
 | Live stream (silo.ffmuc.net) | viewers: IP address, time; chat name when using the chat | broadcasting events; Art. 6(1)(f) GDPR | access logs as in 3.2 |
 | VPN and VMs for members | account, device name, public key, VPN address, time of last connection, data volume, endpoint address (only while connected); VM name and resources, connection data; we do not inspect VM content | access and platform for member projects; Art. 6(1)(b) GDPR | until the device, VM or account is deleted; members are responsible for VM content |
+| Node alert (knotenalarm.ffmuc.net) | the address you give (e-mail address, Telegram chat, Matrix ID, webhook or ntfy address; stored encrypted), selected nodes, whether update notices are wanted, times of sign-up and notifications; node data (name, last contact, firmware) from the public maps of Freifunk München and other communities; IP addresses only briefly in memory against abuse, access logs without requested path and referrer | notification when nodes go offline or an update is due; Art. 6(1)(a) GDPR (consent by confirmed sign-up, withdrawal at any time via the unsubscribe link in every message), abuse prevention (f) | unconfirmed sign-ups 24 hours; all data until unsubscribe, then deleted immediately |
 
 ### 3.4 Membership and donations
 
@@ -279,12 +284,14 @@ All services are for the stated purpose only. Login uses a central login with a 
 | meinverein.de (provider of the membership administration) | member and fee data | Germany | processing on behalf (Art. 28 GDPR) |
 | GitHub, Inc. (GitHub Pages) | delivery of the site freie-netze.org (IP address on access) | USA | EU-U.S. Data Privacy Framework or standard contractual clauses (Art. 46(2)(c)) |
 | Esri (only if the satellite map is chosen) | map tiles; your browser transmits IP address and map section | USA | Art. 6(1)(a) GDPR (consent by choosing the layer) |
+| OpenStreetMap Foundation (only if the “OpenStreetMap” layer is chosen in the federated map) | map tiles; your browser transmits IP address and map section | United Kingdom | adequacy decision (Art. 45 GDPR); Art. 6(1)(a) (consent by choosing the layer) |
+| Messaging service you choose for the node alert (Telegram, Discord, ntfy or your own webhook) | notifications with node name and management link; for Telegram the chat ID | depending on the provider, also outside the EU | Art. 6(1)(a) GDPR; third-country transfer at your explicit choice (Art. 49(1)(a)); the provider's privacy policy applies |
 | Banks, tax advisers/auditors | fees, donations, bookkeeping | Germany | legal obligation (Art. 6(1)(c)) |
 | Other fediverse servers | posts, profiles under federation (currently Mastodon); publicly visible | worldwide | Art. 6(1)(b) GDPR (use of the service); deletion there can only be requested |
 | Mail counterparts | delivery and receipt of e-mail | worldwide | Art. 6(1)(b) GDPR; transport readable without end-to-end encryption |
 | Supervisory and law enforcement authorities | only on legal obligation | | Art. 6(1)(c) GDPR |
 
-Third-country transfers concern Cloudflare, Backblaze, GitHub and Esri (USA) and, depending on location, Gcore and PayPal. You can get a copy of the safeguards on request at the address in section 1.
+Third-country transfers concern Cloudflare, Backblaze, GitHub and Esri (USA), the OpenStreetMap Foundation (United Kingdom), the messaging service chosen for the node alert and, depending on location, Gcore and PayPal. You can get a copy of the safeguards on request at the address in section 1.
 
 ## 5. Retention
 
@@ -304,6 +311,7 @@ Third-country transfers concern Cloudflare, Backblaze, GitHub and Esri (USA) and
 | Network flow data | single flows 15 days; aggregated counters without end-device addresses up to 1 year | automatic |
 | Connection data Freifunk network | assignment 10 to 60 minutes, messages at the gateway about 4 days, centrally at most 9 days, connection table until connection end or inactivity | automatic |
 | Statistics | raw data 180 days | automatic |
+| Node alert | unconfirmed sign-ups 24 hours; subscriptions until unsubscribe | automatic, or immediately on unsubscribe |
 | Accounts and content of all services | until the account is deleted | deletion on request (section 7) |
 | Backups | up to 4 weeks plus storage clean-up | automatic |
 | Membership and donation records | 8 or 10 years under § 147 AO | after expiry |
