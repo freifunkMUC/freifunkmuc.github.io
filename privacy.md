@@ -187,7 +187,7 @@ Mehr Informationen zum Datenschutz bei Cloudflare finden Sie auf <a class="adsim
 <p>Parkstraße 28</p>
 <p>82131 Gauting</p>
 <p>Germany</p>
-<p>Email: hilfe@ffmuc.bayern</p>
+<p>Email: hilfe@ffmuc.net</p>
 <p>Website: www.ffmuc.net</p>
 
 <h4>3. Cookies</h4>

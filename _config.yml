@@ -38,7 +38,7 @@ sitemap: true
 # Site Author
 author:
   name: "Freie Netze München e.V."
-  email: "hilfe@ffmuc.bayern"
+  email: "hilfe@ffmuc.net"
   avatar: "/assets/favicon/apple-touch-icon.png"
   links:
     - label: "Chat"

@@ -22,7 +22,7 @@ E-Mail: [presse@ffmuc.net](mailto:presse@ffmuc.net)
 
 ### Kontakt / Hilfe / Ticketsystem
 
-E-Mail: [hilfe@ffmuc.bayern](mailto:hilfe@ffmuc.bayern) / Web: [tickets.ffmuc.net](https://tickets.ffmuc.net)
+E-Mail: [hilfe@ffmuc.net](mailto:hilfe@ffmuc.net) / Web: [tickets.ffmuc.net](https://tickets.ffmuc.net)
 
 ### Abuse Kontakt / Anlaufstelle für Auskunftsersuchen
 
