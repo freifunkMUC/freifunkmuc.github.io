@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Dienste
+description: "Freie Netze München e.V. betreibt private DNS-Resolver (DoH, DoT, DoQ), Videokonferenz, Chat und CryptPad. Nichtkommerziell, auch ohne Router nutzbar."
 permalink: /dienste/
 classes: wide
 author_profile: false

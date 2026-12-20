@@ -2,6 +2,7 @@
 layout: home
 permalink: /
 hidden: true
+description: "Freifunk München: offenes WLAN und digitale Dienste für alle. Nichtkommerziell, datensparsam und in Europa gehostet vom Verein Freie Netze München e.V."
 author_profile: true
 sidebar:
   - title: '<a href="https://silo.ffmuc.net" target="_blank" rel="noopener" style="color: inherit;">Richtfunk – Webcam</a>'

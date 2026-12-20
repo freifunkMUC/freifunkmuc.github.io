@@ -4,6 +4,7 @@ title: FAQ
 permalink: /faq/
 classes: wide
 author_profile: false
+sitemap: false
 ---
 
 <head>

@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Kontakt
+description: "Kontakt zu Freifunk München: Treffen, Chat, Mastodon, Presse, Hilfe und Ticketsystem sowie Abuse-Kontakt und Anlaufstelle für Auskunftsersuchen."
 permalink: /kontakt/
 classes: wide
 author_profile: false
