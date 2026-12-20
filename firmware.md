@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Firmware herunterladen
+description: "Freifunk-Firmware für München: Firmware-Selector, Hinweise vor dem Kauf und der Unterschied zwischen Erstinstallation (factory) und Update (sysupgrade)."
 permalink: /firmware/
 classes: wide
 author_profile: false
