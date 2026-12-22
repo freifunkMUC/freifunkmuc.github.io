@@ -38,7 +38,7 @@ sitemap: true
 # Site Author
 author:
   name: "Freie Netze München e.V."
-  email: "hilfe@ffmuc.bayern"
+  email: "hilfe@ffmuc.net"
   avatar: "/assets/favicon/apple-touch-icon.png"
   links:
     - label: "Chat"
@@ -264,6 +264,13 @@ defaults:
       layout: single
       author_profile: false
       classes: wide
+  # Default share image (large card) for all pages; posts keep their own
+  - scope:
+      path: ""
+      type: pages
+    values:
+      header:
+        og_image: /assets/banner.jpg
   - scope:
       path: "assets"
     values:
@@ -287,9 +294,8 @@ pagination:
     before: 2
     after: 2
 
-seo:
-  type: "Organization"
-  name: "Freifunk München"
-  twitter:
-    card: "summary_large_image"
-    username: "freifunkMUC"
+# Social cards: the theme only emits twitter:* with twitter.username set.
+twitter:
+  username: "freifunkMUC"
+og_image: /assets/banner.jpg
+og_image_alt: "Freifunk München"

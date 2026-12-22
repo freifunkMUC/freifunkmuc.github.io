@@ -40,7 +40,7 @@ jobs:
             ${{ runner.os }}-gems-
 
       - name: Set up Ruby environment
-        uses: ruby/setup-ruby@7f797815d8adceb1c412e7abefdd1ab4abc47a5f # v1.335.0
+        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
         with:
           ruby-version: "3.4"
           bundler-cache: true
@@ -60,7 +60,7 @@ jobs:
           ls -al _site
 
       - name: Deploy via rsync
-        uses: burnett01/rsync-deployments@2cbb5ed94b73d111d07a40b071b1c7d3c0272435 # v9
+        uses: burnett01/rsync-deployments@b8733f9f81fe2d9c29b756e57cd373429be7bae2 # v9
         with:
           switches: -avzr --delete --stats
           path: _site/

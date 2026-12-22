@@ -4,7 +4,7 @@ title: Impressum
 permalink: /impressum/
 ---
 
-# Impressum
+Stand: November 2026
 
 Freie Netze München e. V.  
 Parkstraße 28  

@@ -1,0 +1,27 @@
+{%- comment -%} Structured data: Organization and WebSite on every page. {%- endcomment -%}
+{%- assign sameas = site.author.links | where_exp: "l", "l.label != 'Chat'" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": {{ '/#organization' | absolute_url | jsonify }},
+      "name": {{ site.name | jsonify }},
+      "alternateName": {{ site.title | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
+      "logo": {{ '/assets/favicon/android-chrome-512x512.png' | absolute_url | jsonify }},
+      "sameAs": [{% for l in sameas %}{{ l.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ '/#website' | absolute_url | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "inLanguage": {{ site.locale | jsonify }},
+      "publisher": { "@id": {{ '/#organization' | absolute_url | jsonify }} }
+    }
+  ]
+}
+</script>

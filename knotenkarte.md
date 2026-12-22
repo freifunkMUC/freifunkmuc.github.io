@@ -2,6 +2,7 @@
 layout: single
 title: Wo empfange ich Freifunk?
 permalink: /map
+sitemap: false
 ---
 
 <head>
