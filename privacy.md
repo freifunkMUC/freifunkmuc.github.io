@@ -10,7 +10,7 @@ permalink: /privacy/
 
 ## 1. Verantwortlicher, Geltung, Stand
 
-Verantwortlich ist die **Freie Netze München e. V.**, Parkstraße 28, 82131 Gauting, eingetragen im Vereinsregister des Amtsgerichts München unter VR 206402, vertreten durch den Vorstand. Weitere Angaben im [Impressum](/impressum/). Datenschutzanfragen: hilfe@ffmuc.bayern. Einen Datenschutzbeauftragten haben wir nicht benannt.
+Verantwortlich ist die **Freie Netze München e. V.**, Parkstraße 28, 82131 Gauting, eingetragen im Vereinsregister des Amtsgerichts München unter VR 206402, vertreten durch den Vorstand. Weitere Angaben im [Impressum](/impressum/). Datenschutzanfragen: hilfe@ffmuc.net. Einen Datenschutzbeauftragten haben wir nicht benannt.
 
 Diese Erklärung gilt für ffmuc.net und alle Dienste unter ffmuc.net (u. a. Wiki, Meet, Cloud, Chat, Mastodon, Karte, Firmware, Webmail, VPN, VMs, DNS, Status, Pads, Spenden, Mitgliedschaft, Knotenverwaltung, Knoten-Alarm), für die weiteren Domains ffmuc.bayern, fnmuc.net, ffmeet.net, ffmeet.de, klassenkonferenz.de, freifunk-muenchen.de/.net, freewifi.bayern und freie-netze.org, soweit sie auf unsere Dienste verweisen, sowie für den Internetzugang über Freifunk-Knoten und Gateways. Für die DNS-Resolver gilt zusätzlich die [DNS-Privacy-Erklärung](/dns-privacy/).
 
@@ -24,7 +24,7 @@ Stand: 12.12.2026, Fassung 1.0. Frühere Fassungen auf Anfrage.
 - **Mitgliedschaft und Spenden.** Mitglieds- und Spendendaten verarbeiten wir für die Vereinsverwaltung; Belege bewahren wir nach den gesetzlichen Fristen auf (8 bzw. 10 Jahre). Bei PayPal fließen Daten erst, wenn Sie die Schaltfläche anklicken (Abschnitt 3.4).
 - **Kein Tracking, keine Werbung.** Außer der cookielosen Statistik gibt es keine Nutzerverfolgung.
 - **Empfänger.** Daten gehen nur an Dienstleister, die wir dafür brauchen (Rechenzentren, DNS, Datensicherung, Mitgliederverwaltung, Zahlungen, Angriffsabwehr), teils in die USA; die jeweilige Garantie steht in Abschnitt 4.
-- **Ihre Rechte.** Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit, Widerspruch und Beschwerde bei der Aufsichtsbehörde (Abschnitt 7). Kontakt: hilfe@ffmuc.bayern.
+- **Ihre Rechte.** Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit, Widerspruch und Beschwerde bei der Aufsichtsbehörde (Abschnitt 7). Kontakt: hilfe@ffmuc.net.
 
 ## 3. Einzelheiten nach Bereich
 
@@ -158,9 +158,9 @@ Auf unseren Websites setzen wir **keine** Cookies zu Werbe- oder Analysezwecken;
 
 ## 7. Ihre Rechte
 
-Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21); eine Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3). Anfragen richten Sie an hilfe@ffmuc.bayern. Wir antworten innerhalb eines Monats (Art. 12 Abs. 3), kostenfrei; zur Auskunft kann eine Identitätsprüfung nötig sein (Art. 12 Abs. 6). Für Konten und Mitgliedschaft sind Name, E-Mail-Adresse und Zugangsdaten nötig; ohne sie können wir den Dienst nicht bereitstellen. Für den offenen Internetzugang über Freifunk ist keine Anmeldung nötig. Eine automatisierte Entscheidungsfindung einschließlich Profiling (Art. 22 DSGVO) findet nicht statt.
+Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21); eine Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3). Anfragen richten Sie an hilfe@ffmuc.net. Wir antworten innerhalb eines Monats (Art. 12 Abs. 3), kostenfrei; zur Auskunft kann eine Identitätsprüfung nötig sein (Art. 12 Abs. 6). Für Konten und Mitgliedschaft sind Name, E-Mail-Adresse und Zugangsdaten nötig; ohne sie können wir den Dienst nicht bereitstellen. Für den offenen Internetzugang über Freifunk ist keine Anmeldung nötig. Eine automatisierte Entscheidungsfindung einschließlich Profiling (Art. 22 DSGVO) findet nicht statt.
 
-> **Widerspruchsrecht (Art. 21 DSGVO).** Soweit wir Ihre Daten auf Grundlage berechtigter Interessen (Art. 6 Abs. 1 lit. f DSGVO) verarbeiten, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit Widerspruch einlegen. Wir verarbeiten die Daten dann nicht mehr, es sei denn, wir weisen zwingende schutzwürdige Gründe nach, die Ihre Interessen überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen. Formlos per E-Mail an hilfe@ffmuc.bayern.
+> **Widerspruchsrecht (Art. 21 DSGVO).** Soweit wir Ihre Daten auf Grundlage berechtigter Interessen (Art. 6 Abs. 1 lit. f DSGVO) verarbeiten, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit Widerspruch einlegen. Wir verarbeiten die Daten dann nicht mehr, es sei denn, wir weisen zwingende schutzwürdige Gründe nach, die Ihre Interessen überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen. Formlos per E-Mail an hilfe@ffmuc.net.
 
 **Beschwerde.** Sie können sich bei einer Aufsichtsbehörde beschweren (Art. 77 DSGVO), insbesondere am Ort Ihres Aufenthalts:
 
@@ -181,7 +181,7 @@ Wir passen diese Erklärung an, wenn sich Dienste oder Verarbeitungen ändern, u
 
 ## 1. Controller, scope, date
 
-Controller: **Freie Netze München e. V.**, Parkstraße 28, 82131 Gauting, Germany, registered at the Amtsgericht München, VR 206402, represented by the board. See the [legal notice](/impressum/). Data protection requests: hilfe@ffmuc.bayern. We have not appointed a data protection officer.
+Controller: **Freie Netze München e. V.**, Parkstraße 28, 82131 Gauting, Germany, registered at the Amtsgericht München, VR 206402, represented by the board. See the [legal notice](/impressum/). Data protection requests: hilfe@ffmuc.net. We have not appointed a data protection officer.
 
 This policy covers ffmuc.net and all services under ffmuc.net (wiki, Meet, cloud, chat, Mastodon, map, firmware, webmail, VPN, VMs, DNS, status, pads, donations, membership, node management, node alert), the further domains ffmuc.bayern, fnmuc.net, ffmeet.net, ffmeet.de, klassenkonferenz.de, freifunk-muenchen.de/.net, freewifi.bayern and freie-netze.org where they point to our services, and internet access through Freifunk nodes and gateways. The DNS resolvers have their own [DNS privacy statement](/dns-privacy/).
 
@@ -195,7 +195,7 @@ As of: 12 December 2026, version 1.0. Earlier versions on request.
 - **Membership and donations.** We process member and donation data for association administration; records are kept for the statutory periods (8 or 10 years). Data flows to PayPal only once you click its button (section 3.4).
 - **No tracking, no advertising.** Apart from the cookie-free statistics there is no user tracking.
 - **Recipients.** Data goes only to providers we need for this (data centres, DNS, backup, membership administration, payments, attack defence), partly in the USA; the safeguard for each is in section 4.
-- **Your rights.** Access, rectification, erasure, restriction, portability, objection and complaint to the supervisory authority (section 7). Contact: hilfe@ffmuc.bayern.
+- **Your rights.** Access, rectification, erasure, restriction, portability, objection and complaint to the supervisory authority (section 7). Contact: hilfe@ffmuc.net.
 
 ## 3. Details by area
 
@@ -329,9 +329,9 @@ On our websites we set **no** cookies for advertising or analytics; the statisti
 
 ## 7. Your rights
 
-You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18), data portability (Art. 20) and to object (Art. 21); you may withdraw consent at any time with effect for the future (Art. 7(3)). Send requests to hilfe@ffmuc.bayern. We reply within one month (Art. 12(3)), free of charge; an identity check may be needed for access requests (Art. 12(6)). For accounts and membership, name, e-mail address and login data are required; without them we cannot provide the service. The open internet access via Freifunk needs no registration. No automated decision-making including profiling (Art. 22 GDPR) takes place.
+You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18), data portability (Art. 20) and to object (Art. 21); you may withdraw consent at any time with effect for the future (Art. 7(3)). Send requests to hilfe@ffmuc.net. We reply within one month (Art. 12(3)), free of charge; an identity check may be needed for access requests (Art. 12(6)). For accounts and membership, name, e-mail address and login data are required; without them we cannot provide the service. The open internet access via Freifunk needs no registration. No automated decision-making including profiling (Art. 22 GDPR) takes place.
 
-> **Right to object (Art. 21 GDPR).** Where we process your data on the basis of legitimate interests (Art. 6(1)(f) GDPR) you may object at any time on grounds relating to your particular situation. We will then stop processing unless we demonstrate compelling legitimate grounds that override your interests, or the processing serves the establishment, exercise or defence of legal claims. Informally by e-mail to hilfe@ffmuc.bayern.
+> **Right to object (Art. 21 GDPR).** Where we process your data on the basis of legitimate interests (Art. 6(1)(f) GDPR) you may object at any time on grounds relating to your particular situation. We will then stop processing unless we demonstrate compelling legitimate grounds that override your interests, or the processing serves the establishment, exercise or defence of legal claims. Informally by e-mail to hilfe@ffmuc.net.
 
 **Complaint.** You may complain to a supervisory authority (Art. 77 GDPR), in particular at your place of residence:
 
