@@ -63,6 +63,8 @@ Raum öffnen, Link teilen, fertig.
 ## Freifunk-Netz
 
 - **Knotenkarte:** alle aktiven Knoten auf [map.ffmuc.net](https://map.ffmuc.net/)
+- **Föderierte Knotenkarte:** Freifunk-Communities auf einer gemeinsamen Karte unter [federated-map.ffmuc.net](https://federated-map.ffmuc.net/)
+- **Parker-Testkarte:** Knoten mit der Firmware Parker unter [map-parker.ffmuc.net](https://map-parker.ffmuc.net/)
 - **Firmware:** freifunk-fähige Router-Software unter [firmware.ffmuc.net](https://firmware.ffmuc.net)
 - **Wiki:** Anleitungen und Hintergrund unter [ffmuc.net/wiki](https://ffmuc.net/wiki/)
 
@@ -77,6 +79,7 @@ Raum öffnen, Link teilen, fertig.
 
 ## Netzwerk, Status & Tools
 
+- **Status:** Verfügbarkeit unserer Dienste unter [status.ffmuc.net](https://status.ffmuc.net/)
 - **IP-Lookup:** aktuelle öffentliche Adresse unter [ip.ffmuc.net](https://ip.ffmuc.net)
 - **Öffentliche Statistiken:** [stats.ffmuc.net](https://stats.ffmuc.net/)
 - **Speedtest:** [speed.ffmuc.net](https://speed.ffmuc.net) · OOKLA-Server-ID `69406`
