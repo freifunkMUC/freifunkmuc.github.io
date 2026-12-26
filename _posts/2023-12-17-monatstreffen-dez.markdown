@@ -3,6 +3,7 @@ layout: posts
 title: "Monatliches Freifunk München Meeting im Dezember entfällt"
 date: 2023-12-17 14:00:00
 categories: freifunkmuc
+description: "Aufgrund der bevorstehenden Feiertage zwischen den Jahren möchten wir euch darüber informieren, dass das reguläre monatliche Treffen im Dezember ausfallen…"
 ---
 
 Aufgrund der bevorstehenden Feiertage zwischen den Jahren möchten wir euch darüber informieren, dass das reguläre monatliche Treffen im Dezember ausfallen wird.

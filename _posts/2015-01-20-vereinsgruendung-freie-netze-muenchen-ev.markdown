@@ -3,6 +3,7 @@ layout: posts
 title: "Gründung des Vereins Freie Netze München"
 date: 2015-01-20 23:42:23
 categories: organisation
+description: "Heute fand die Gründungsveranstaltung des Vereins Freie Netze München statt. Mit Hilfe von 17 anwesenden Gründungsmitgliedern wurde die Satzung des Vereins…"
 ---
 
 Heute fand die Gründungsveranstaltung des Vereins Freie Netze München statt.

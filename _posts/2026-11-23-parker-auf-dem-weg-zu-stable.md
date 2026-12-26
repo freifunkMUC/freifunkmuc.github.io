@@ -4,9 +4,10 @@ title: "Parker nach dem Wochenende: Viele neue Funktionen, Kurs auf Stable"
 date: 2026-11-23 08:00:00 +0100
 categories: freifunkmuc firmware
 translations: [en, fr, es, ua]
+description: "Kurz gesagt: Seit heute Morgen ist Parker v2026.11.1-parker8 auf dem Branch parker verfügbar. Knoten auf diesem Branch aktualisieren sich automatisch. Am…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 **Kurz gesagt:** Seit heute Morgen ist **Parker v2026.11.1-parker8** auf dem Branch `parker` verfügbar. Knoten auf diesem Branch aktualisieren sich automatisch. Am Wochenende haben wir Fehler behoben und große Tests im Labor gemacht. **Wir haben ein gutes Gefühl, dass Parker bald stable wird.** Dafür brauchen wir **jetzt mehr Tester**.
 
@@ -73,7 +74,7 @@ Wir haben ein gutes Gefühl, dass Parker bald die stabile Firmware wird. Vorher 
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Parker after the weekend: many new features, heading to stable
 
@@ -142,7 +143,7 @@ We have a good feeling that Parker becomes the stable firmware soon. Before that
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Parker après le week-end : beaucoup de nouvelles fonctions, cap sur stable
 
@@ -211,7 +212,7 @@ Nous avons un bon pressentiment : Parker deviendra bientôt le firmware stable. 
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Parker después del fin de semana: muchas funciones nuevas, rumbo a stable
 
@@ -280,7 +281,7 @@ Tenemos una buena sensación: Parker será pronto el firmware estable. Antes que
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Parker після вихідних: багато нових функцій, курс на stable
 

@@ -3,9 +3,10 @@ layout: posts
 title: "Infrastruktur Reboot Teil 1.5"
 date: 2019-05-27 12:00:00
 categories: freifunkmuc
+description: "Wir ihr bereits in unserer letzten Neuigkeit lesen konntet, geht es mit der neuen Infrastruktur in großen Schritten voran."
 ---
 
-# Infrastruktur Reboot Teil 1.5
+## Infrastruktur Reboot Teil 1.5
 
 Wir ihr bereits in unserer letzten [Neuigkeit](https://ffmuc.net/freifunkmuc/2019/05/20/infrastruktur-reboot-teil1/) lesen konntet, geht es mit der neuen Infrastruktur in großen Schritten voran.
 

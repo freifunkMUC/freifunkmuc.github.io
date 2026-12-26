@@ -4,9 +4,10 @@ title: "Hinweis: Auffälligkeiten beim Stable-Firmware-Rollout v2025.12.2"
 date: 2026-01-06 09:00:00
 categories: freifunkmuc firmware
 translations: [en, fr, es, ua]
+description: "beim heutigen Stable-Rollout der Firmware v2025.12.2 / gluon-v2023.2.5+ haben wir erhöhte Ausfallzahlen bemerkt, die über dem üblichen Niveau liegen. Das ist…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 **Liebe Freifunkerinnen und Freifunker,**
 
@@ -37,7 +38,7 @@ Euer Freifunk München Team
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 **Dear Freifunk Community,**
 
@@ -68,7 +69,7 @@ Your Freifunk München Team
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 **Chère communauté Freifunk,**
 
@@ -99,7 +100,7 @@ Votre équipe Freifunk München
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 **Estimada comunidad Freifunk,**
 
@@ -130,7 +131,7 @@ Su equipo Freifunk München
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 **Дорога спільнота Freifunk,**
 

@@ -3,6 +3,7 @@ layout: posts
 title: "1000 Knoten online"
 date: 2015-10-14 14:00:00
 categories: freifunkmuc
+description: "Wir sind vierstellig! Nach nur 5 Monaten wurde die Knotenanzahl verdoppelt; heute Mittag waren 1000 Nodes gleichzeitig online."
 ---
 
 Wir sind vierstellig! Nach nur 5 Monaten wurde die Knotenanzahl verdoppelt; heute Mittag waren 1000 Nodes gleichzeitig online.

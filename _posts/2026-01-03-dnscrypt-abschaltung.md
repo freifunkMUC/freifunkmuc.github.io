@@ -4,9 +4,10 @@ title: "Abschaltung von DNSCrypt"
 date: 2026-01-03 16:00:00 +0200
 categories: services dns
 translations: [en, fr, es, ua]
+description: "Wir haben uns dazu entschlossen, nach Ende Februar 2026 die DNSCrypt Endpoints von unseren öffentlichen DNS Resolvern abzuschalten."
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## Abschaltung von DNSCrypt
 
@@ -39,7 +40,7 @@ Bei Fragen oder Anmerkungen könnt ihr euch jederzeit bei uns im Chat melden: <h
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Disabling DNSCrypt
 
@@ -72,7 +73,7 @@ If you have questions or comments, please reach out to us in our chat: <https://
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Désactivation de DNSCrypt
 
@@ -105,7 +106,7 @@ Pour toute question ou remarque, n'hésitez pas à nous contacter dans notre cha
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Desactivación de DNSCrypt
 
@@ -138,7 +139,7 @@ Si tienes preguntas o comentarios, puedes contactarnos en nuestro chat en cualqu
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Вимкнення DNSCrypt
 

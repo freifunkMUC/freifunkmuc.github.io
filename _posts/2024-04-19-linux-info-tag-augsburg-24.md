@@ -3,6 +3,7 @@ layout: posts
 title: "Besucht uns auf dem 20. Augsburger Linux-Infotag"
 date: 2024-04-19 09:30:00
 categories: meta
+description: "Besucht unseren Stand auf dem Augsburger Linux-Infotag am 20. April 2024!"
 ---
 
 Besucht unseren Stand auf dem Augsburger Linux-Infotag am 20. April 2024!

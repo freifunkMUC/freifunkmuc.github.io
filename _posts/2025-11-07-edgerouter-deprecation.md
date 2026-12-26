@@ -3,6 +3,7 @@ layout: posts
 title: "Firmware: Support-Ende für EdgeRouter X und EdgeRouter X SFP"
 date: 2025-11-07 00:00:00
 categories: freifunkmuc
+description: "Ab voraussichtlich 2026 werden wir den Support für folgende Geräte einstellen:"
 ---
 
 ## Support-Ende für EdgeRouter X und EdgeRouter X SFP

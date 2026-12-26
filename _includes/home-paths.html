@@ -1,23 +1,64 @@
-<section class="home-section home-paths" aria-labelledby="home-paths-heading">
-  <h2 id="home-paths-heading" class="home-section__title">Einstieg</h2>
+{%- comment -%}
+  Entry points.
 
-  <div class="card-grid card-grid--paths">
-    <a class="feature-card feature-card--compact" href="/wasistfreifunk/">
-      <span class="feature-card__icon" aria-hidden="true"><i class="fas fa-wifi"></i></span>
-      <h3 class="feature-card__title">Was ist Freifunk?</h3>
-      <p class="feature-card__text">Freies WLAN ohne Login und warum wir das machen.</p>
-    </a>
+  Deliberately not three equal cards with an icon on top: a list, with one
+  route given more room than the others because more people take it.
+{%- endcomment -%}
+<section class="ff-section" aria-labelledby="home-paths-heading">
+  <h2 class="ff-section__title" id="home-paths-heading">Wo fange ich an?</h2>
 
-    <a class="feature-card feature-card--compact" href="/mitmachen/">
-      <span class="feature-card__icon" aria-hidden="true"><i class="fas fa-broadcast-tower"></i></span>
-      <h3 class="feature-card__title">Knoten aufstellen</h3>
-      <p class="feature-card__text">Hardware, Flashen und Aufstellen Schritt für Schritt.</p>
-    </a>
+  <div class="ff-split">
+    <div class="ff-split__main">
+      <article class="ff-service ff-service--lead">
+        <h3 class="ff-service__title">
+          <i class="fas fa-wifi ff-service__icon" aria-hidden="true"></i>
+          <a href="{{ '/mitmachen/' | relative_url }}">Einen Knoten aufstellen</a>
+        </h3>
+        <p>
+          Rund 1.800 Router in der Stadt und im Umland funken schon mit. Einer
+          davon kann deiner sein: passendes Gerät kaufen, unsere Firmware
+          draufspielen, ans Internet hängen. Danach taucht es auf der
+          Knotenkarte auf. Welche Modelle wir empfehlen,
+          was sie kosten und worauf du bei der Hardware-Revision achten musst,
+          steht auf der Mitmachen-Seite.
+        </p>
+        <p>
+          Du brauchst dafür keine Netzwerkkenntnisse. Wenn etwas klemmt, frag
+          im <a href="https://chat.ffmuc.net" rel="noopener">Chat</a> oder komm
+          zum Monatstreffen.
+        </p>
+        <p class="ff-service__actions">
+          <a class="btn btn--primary btn--small" href="{{ '/mitmachen/' | relative_url }}">Zur Anleitung</a>
+          <a class="btn btn--outline btn--small" href="https://firmware.ffmuc.net" rel="noopener">Firmware herunterladen</a>
+        </p>
+      </article>
+    </div>
 
-    <a class="feature-card feature-card--compact" href="/dienste/#auch-ohne-eigenen-router">
-      <span class="feature-card__icon" aria-hidden="true"><i class="fas fa-shield-alt"></i></span>
-      <h3 class="feature-card__title">Auch ohne Freifunk-Router</h3>
-      <p class="feature-card__text">DNS, Meet, IP-Lookup und mehr. Sofort nutzbar.</p>
-    </a>
+    <div class="ff-split__aside">
+      <article class="ff-service">
+        <h3 class="ff-service__title">
+          <i class="fas fa-server ff-service__icon" aria-hidden="true"></i>
+          Auch ohne eigenen Router
+        </h3>
+        <p>Unsere Dienste stehen allen offen, egal von welchem Anschluss aus.</p>
+        <ul class="ff-linklist">
+          <li><a href="https://dns-setup.ffmuc.net" rel="noopener">DNS-Resolver einrichten</a></li>
+          <li><a href="https://meet.ffmuc.net" rel="noopener">Videokonferenz starten</a></li>
+          <li><a href="{{ '/dienste/' | relative_url }}">Alle Dienste im Überblick</a></li>
+        </ul>
+      </article>
+
+      <article class="ff-service">
+        <h3 class="ff-service__title">
+          <i class="fas fa-circle-question ff-service__icon" aria-hidden="true"></i>
+          Erstmal verstehen
+        </h3>
+        <p>
+          Was Freifunk ist, warum wir das machen und wie die Haftungsfrage
+          geklärt ist:
+          <a href="{{ '/wasistfreifunk/' | relative_url }}">Was ist Freifunk?</a>
+        </p>
+      </article>
+    </div>
   </div>
 </section>

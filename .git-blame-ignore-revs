@@ -1,0 +1,11 @@
+# Commits that changed formatting or markup across many files without changing
+# what any of them says. Git uses this file for `git blame --ignore-revs-file`,
+# and _plugins/post_modified.rb reads it for the same reason: so a sweep does
+# not show up as "last changed" on every post at once.
+#
+# Enable it for blame as well:
+#   git config blame.ignoreRevsFile .git-blame-ignore-revs
+
+# chore: update deps & fmt properly — trailing whitespace and front matter
+# indentation in 98 posts, no wording changed.
+1a36610e18428d3b2e91b83160e3c2f075c03604

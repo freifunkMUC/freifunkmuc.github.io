@@ -1,151 +1,99 @@
-# Welcome to Jekyll!
+# ==========================================================================
+#  Freifunk München — site configuration
 #
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
+#  Jekyll does not reload this file on `jekyll serve`; restart after editing.
+# ==========================================================================
 
-# Theme Settings
-#
-# Review documentation to determine if you should use `theme` or `remote_theme`
-# https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/#installing-the-theme
-
-#theme                  : "minimal-mistakes-jekyll"
+# --- Theme ----------------------------------------------------------------
+# Minimal Mistakes provides the layouts, includes and Liquid. Its SCSS is NOT
+# imported — the styling lives in _sass/ffmuc/, built on design tokens, so
+# light and dark mode come from one palette instead of a pile of overrides.
+# There is therefore no `minimal_mistakes_skin`: skins only affect the theme's
+# own stylesheet, which this site does not use.
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
-minimal_mistakes_skin: "air" # "air" = clean, modern, readable. Other options: "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 
-# Site Settings
+# --- Identity -------------------------------------------------------------
 locale: "de-DE"
 title: "Freifunk München"
-title_separator: "-"
-subtitle: # site tagline that appears below site title in masthead
+title_separator: "·"
 name: "Freie Netze München e.V."
-description: "Offenes WLAN und digitale Dienste für alle. Nichtkommerziell, datensparsam, in Europa gehostet."
+description: "Offenes WLAN und datensparsame digitale Dienste für München. Nichtkommerziell, ehrenamtlich, in Europa gehostet."
 url: "https://ffmuc.net"
-baseurl: "" # set explicitly: with JEKYLL_ENV=production jekyll-github-metadata fills an empty one
+baseurl: ""
 repository: "freifunkMUC/freifunkmuc.github.io"
+logo: "/assets/logos/ffmuc-mark.svg"
 
-# Multi-language support
-languages: ["de", "en", "fr", "es", "ua"]
-default_lang: "de"
-exclude_from_localization: ["assets", "javascript", "images"]
-parallel_localization: true
-# breadcrumbs            : false # true, false (default)
-words_per_minute: 200
-
-# If you want to generate website sitemap, you can set true
-sitemap: true
-# Site Author
 author:
   name: "Freie Netze München e.V."
   email: "hilfe@ffmuc.net"
-  avatar: "/assets/favicon/apple-touch-icon.png"
-  links:
-    - label: "Chat"
-      icon: "fas fa-fw fa-comment"
-      url: "https://chat.ffmuc.net"
-    - label: "X"
-      icon: "fab fa-fw fa-square-x-twitter"
-      url: "https://twitter.com/FreifunkMUC"
-    - label: "Facebook"
-      icon: "fab fa-fw fa-facebook-square"
-      url: "https://www.facebook.com/FreifunkMUC/"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/FreifunkMUC"
-    - label: "Mastodon"
-      icon: "fab fa-fw fa-mastodon"
-      url: "https://social.ffmuc.net/@freifunkMUC"
 
-# Site Footer
-footer:
-  links:
-    - label: "Mitglied werden"
-      icon: "fa fa-fw fa-id-card"
-      url: "https://mitglieder.ffmuc.net"
-    - label: "Unterstützer"
-      icon: "fa fa-fw fa-handshake"
-      url: "/unterstuetzer/"
-    - label: "Firmware"
-      icon: "fa fa-fw fa-microchip"
-      url: "https://firmware.ffmuc.net"
-    - label: "Shop"
-      icon: "fa fa-fw fa-shopping-bag"
-      url: "https://freifunk-muenchen.myspreadshop.de/"
-    - label: "Chat"
-      icon: "fas fa-fw fa-comment"
-      url: "https://chat.ffmuc.net"
-    - label: "Mastodon"
-      icon: "fab fa-fw fa-mastodon"
-      url: "https://social.ffmuc.net/@freifunkMUC"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/FreifunkMUC"
-    - label: "X"
-      icon: "fab fa-fw fa-square-x-twitter"
-      url: "https://twitter.com/FreifunkMUC"
-    - label: "Facebook"
-      icon: "fab fa-fw fa-facebook-square"
-      url: "https://www.facebook.com/FreifunkMUC/"
-    - label: "Impressum"
-      icon: "fa fa-fw fa-book"
-      url: "/impressum"
-    - label: "Datenschutzerklärung"
-      icon: "fa fa-fw fa-book"
-      url: "/privacy"
-    - label: "Freie Netze München e.V."
-      icon: "fa fa-fw fa-users"
-      url: "https://ffmuc.net/wiki/doku.php?id=ev:start"
+# Social card image, used by the theme's seo.html for og:image / twitter:image.
+og_image: /assets/banner.jpg
+og_image_alt: "Blick über München mit dem Olympiaturm"
+twitter:
+  username: "freifunkMUC"
 
-# Reading Files
-include:
-  - .htaccess
-  - _pages
-exclude:
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - vendor
-  - .asset-cache
-  - .bundle
-  - .jekyll-assets-cache
-  - .sass-cache
-  - assets/js/plugins
-  - assets/js/_main.js
-  - assets/js/vendor
-  - Capfile
-  - CHANGELOG
-  - config
-  - Gemfile
-  - Gruntfile.js
-  - gulpfile.js
-  - LICENSE
-  - log
-  - node_modules
-  - package.json
-  - package-lock.json
-  - Rakefile
-  - README
-  - CNAME
-  - CODEOWNERS
-  - tmp
-  - /docs # ignore Minimal Mistakes /docs
-  - /test # ignore Minimal Mistakes /test
-  - MULTILANG_SIMPLE_GUIDE.md
-  - CLAUDE.md
-keep_files:
-  - .git
-  - .svn
+# Single source for the organisation's profile links. _includes/head/custom.html
+# reads `links` into the Organization record's sameAs.
+#
+# `type` matters even though our own _includes/schema.html is empty: if the
+# theme's schema.html ever comes back, this is what keeps it from emitting
+# "@type": "Person" for an association.
+social:
+  type: "Organization"
+  name: "Freie Netze München e.V."
+  links:
+    - "https://social.ffmuc.net/@freifunkMUC"
+    - "https://github.com/FreifunkMUC"
+    - "https://twitter.com/FreifunkMUC"
+    - "https://www.facebook.com/FreifunkMUC/"
+
+# --- Languages ------------------------------------------------------------
+# Posts may carry translations as <section data-lang="…"> blocks; see
+# MULTILANG_SIMPLE_GUIDE.md. _data/ui-text.yml is trimmed to exactly this set.
+languages: ["de", "en", "fr", "es", "ua"]
+default_lang: "de"
+exclude_from_localization: ["assets", "javascript", "images"]
+
+# --- Build ----------------------------------------------------------------
 encoding: "utf-8"
-markdown_ext: "markdown,mkdown,mkdn,mkd,md"
-
-# Conversion
 markdown: kramdown
 highlighter: rouge
 lsi: false
 excerpt_separator: "\n\n"
 incremental: false
+permalink: pretty
+timezone: Europe/Berlin
+words_per_minute: 200
 
-# Markdown Processing
+include:
+  - .htaccess
+  - _pages
+exclude:
+  - .bundle
+  - .jekyll-assets-cache
+  - .sass-cache
+  - CLAUDE.md
+  # CNAME gehoert bewusst NICHT hierher: beim Deployment ueber Actions wird
+  # genau das gebaute Verzeichnis ausgeliefert. Fehlt die Datei darin, faellt
+  # die eigene Domain weg und die Seite ist nur noch unter github.io da.
+  - CODEOWNERS
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - MULTILANG_SIMPLE_GUIDE.md
+  - README.md
+  - node_modules
+  - package-lock.json
+  - package.json
+  - script
+  - tmp
+  - vendor
+keep_files:
+  - .git
+  - .svn
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
 kramdown:
   input: GFM
   hard_wrap: false
@@ -153,90 +101,44 @@ kramdown:
   footnote_nr: 1
   entity_output: as_char
   toc_levels: 1..6
-  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  smart_quotes: sbquo,lsquo,bdquo,ldquo # German „…“ / ‚…‘
   enable_coderay: false
 
-# Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  style: compressed
 
-# Outputting
-permalink: pretty
-timezone: Europe/Berlin
-
-# Plugins (previously gems:)
 plugins:
+  - jekyll-remote-theme
   - jekyll-paginate-v2
   - jekyll-sitemap
-  - jekyll-gist
   - jekyll-feed
   - jekyll-include-cache
 
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate-v2
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jekyll-include-cache
+compress_html:
+  clippings: all
+  ignore:
+    envs: development
 
-# Archives
-#  Type
-#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
-#  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
-#  Path (examples)
-#  - Archive page should exist at path when using Liquid method or you can
-#    expect broken links (especially with breadcrumbs enabled)
-#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path>/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path>/my-awesome-category/index.html ~> path: /
+# --- Archives -------------------------------------------------------------
 category_archive:
   type: liquid
   path: /categories/
 tag_archive:
   type: liquid
   path: /tags/
-# https://github.com/jekyll/jekyll-archives
-# jekyll-archives:
-#   enabled:
-#     - categories
-#     - tags
-#   layouts:
-#     category: archive-taxonomy
-#     tag: archive-taxonomy
-#   permalinks:
-#     category: /categories/:name/
-#     tag: /tags/:name/
 
-# HTML Compression
-# - https://jch.penibelst.de/
-compress_html:
-  clippings: all
-  ignore:
-    envs: development
+# --- Pagination -----------------------------------------------------------
+# Only /archiv/ and the taxonomy pages list every post. The homepage shows the
+# newest few and links on; it used to paginate, which generated twenty-one
+# near-identical copies of the homepage at /page/2/ … /page/21/, each one
+# repeating the hero, the cards and the donation banner.
+pagination:
+  enabled: false
 
-teaser: /assets/banner.jpg
-logo: "/assets/favicon/apple-touch-icon.png"
-header:
-  image: /assets/banner.jpg
-  og_image: /assets/banner.jpg
-
-# Defaults
+# --- Defaults -------------------------------------------------------------
 defaults:
-  # _posts with single layout (regular posts)
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: # true
-      share: true
-      related: true
-      show_date: true
-  # _posts with posts layout (multi-language posts)
+  # News posts.
   - scope:
       path: ""
       type: posts
@@ -245,18 +147,11 @@ defaults:
       author_profile: false
       classes: wide
       read_time: true
-      comments: # true
       share: true
       related: true
       show_date: true
-  - scope:
-      path: "_pages"
-      type: pages
-    values:
-      layout: single
-      author_profile: false
-      classes: wide
-  # Top-level content pages (mitmachen.md, dienste.md, …)
+
+  # Pages in _pages/ and at the repository root alike.
   - scope:
       path: ""
       type: pages
@@ -264,38 +159,44 @@ defaults:
       layout: single
       author_profile: false
       classes: wide
-  # Default share image (large card) for all pages; posts keep their own
-  - scope:
-      path: ""
-      type: pages
-    values:
       header:
         og_image: /assets/banner.jpg
+
   - scope:
       path: "assets"
     values:
       sitemap: false
 
+# --- Analytics ------------------------------------------------------------
+# Matomo, self-hosted and cookieless; see _includes/analytics-providers/custom.html
 analytics:
   provider: "custom"
 
-# Custom headers
+# --- Local development ----------------------------------------------------
+# Mirrors the Content-Security-Policy the production server sends, so a policy
+# violation shows up here rather than in production. Keep the two in sync:
+# https://github.com/freifunkMUC/ffmuc-salt-public
+#
+#   img-src    status.ffmuc.net  — the uptime badge on the homepage
+#   frame-src  silo.ffmuc.net    — the Richtfunk webcam
+#   font-src   'self'            — Carlito is self-hosted, no Google Fonts
+#   connect-src social.ffmuc.net — the Mastodon feed on the homepage. It is
+#                                  fetched, not framed: that server sends
+#                                  X-Frame-Options: DENY.
+#   img-src    social.ffmuc.net — the preview images of those posts. Same host
+#                                 as the API; that instance serves its own
+#                                 media rather than a separate CDN.
 webrick:
   headers:
-    Content-Security-Policy: default-src 'none'; script-src 'unsafe-eval' 'unsafe-inline' 'self' https://matomo.ffmuc.net ; connect-src 'self' firmware.ffmuc.net https://matomo.ffmuc.net; img-src 'self' cdn.rawgit.com raw.githubusercontent.com ; style-src 'self' 'unsafe-inline' 'unsafe-eval' ;    media-src 'self' ; font-src 'self'; frame-src 'self' https://silo.ffmuc.net;
-
-pagination:
-  enabled: true
-  per_page: 5
-  sort_reverse: true
-  title: ":title - Seite :num"
-  permalink: /page/:num/
-  trail:
-    before: 2
-    after: 2
-
-# Social cards: the theme only emits twitter:* with twitter.username set.
-twitter:
-  username: "freifunkMUC"
-og_image: /assets/banner.jpg
-og_image_alt: "Freifunk München"
+    Content-Security-Policy: >-
+      default-src 'none';
+      script-src 'self' 'unsafe-inline' https://matomo.ffmuc.net;
+      connect-src 'self' https://firmware.ffmuc.net https://matomo.ffmuc.net https://social.ffmuc.net;
+      img-src 'self' data: https://status.ffmuc.net https://matomo.ffmuc.net https://social.ffmuc.net;
+      style-src 'self' 'unsafe-inline';
+      font-src 'self';
+      media-src 'self';
+      frame-src 'self' https://silo.ffmuc.net;
+      form-action 'self';
+      base-uri 'self';
+      frame-ancestors 'none'

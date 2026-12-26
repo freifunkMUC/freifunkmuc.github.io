@@ -3,6 +3,7 @@ layout: posts
 title: "Neuer Switch für den Standort München"
 date: 2024-10-11 09:00:00
 categories: freifunkmuc
+description: "Morgen, am 12.10.2024, ist der Tag des Switch Upgrades in München. Wir rüsten von Arista DCS7050 auf DCS-7280SR3E-40YC6-F auf! Das heißt unsere Server sind…"
 ---
 
 **Neuer Switch für den Standort München**

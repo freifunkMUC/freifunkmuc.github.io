@@ -3,6 +3,7 @@ layout: posts
 title: "Start des Produktivbetriebs am 16. März 2015"
 date: 2015-03-12 12:55:00
 categories: testbetrieb freifunkmuc
+description: "Größeres Upgrade des Freifunk-München Netzes Wir planen gerade am Montag, den 16.03.2015 ein größeres Upgrade des Freifunk-München Netzes. Damit einher geht…"
 ---
 
 **Größeres Upgrade des Freifunk-München Netzes**

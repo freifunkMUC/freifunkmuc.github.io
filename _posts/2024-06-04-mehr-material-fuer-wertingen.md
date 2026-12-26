@@ -3,6 +3,7 @@ layout: posts
 title: "Mehr Material für die Notunterkunft in Wertingen eingetroffen"
 date: 2024-06-04 12:00:00
 categories: freifunkmuc
+description: "Nachdem heute Morgen in der Notunterkunft in Wertingen zunächst eine behelfsmäßige Verbindung zum Internet über LTE und 2 Extreme Networks WS-AP3825i…"
 ---
 
 Nachdem heute Morgen in der Notunterkunft in Wertingen zunächst eine behelfsmäßige Verbindung zum Internet über LTE und 2 Extreme Networks WS-AP3825i installiert worden war, konnte jetzt mehr Material übergeben werden:

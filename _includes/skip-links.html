@@ -1,2 +1,9 @@
-<!-- Skip to main content link for keyboard users -->
-<a href="#main" class="skip-link">{{ site.data.ui-text[site.locale].skip_to_content | default: "Zum Hauptinhalt springen" }}</a>
+{%- comment -%}
+  Three targets, in the order a keyboard visitor needs them. The theme ships
+  the same idea; the site had cut it down to one link.
+{%- endcomment -%}
+<div class="ff-skip-links">
+  <a href="#main" class="ff-skip-link">Zum Hauptinhalt springen</a>
+  <a href="#ff-nav" class="ff-skip-link">Zur Navigation springen</a>
+  <a href="#ff-footer" class="ff-skip-link">Zur Fußzeile springen</a>
+</div>

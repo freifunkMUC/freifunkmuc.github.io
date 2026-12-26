@@ -4,6 +4,7 @@ title: 'Weitere Stellungnahme zum Referentenentwurf zur IP-Adressspeicherung'
 date: 2026-02-11 07:00:00 +0100
 categories: politik freifunk gesetzgebung
 author: Freifunk München / Freie Netze München e.V.
+description: "Der Verein Freie Netze München e.V. betreibt unter dem Namen Freifunk München eines der größten ehrenamtlich getragenen, gemeinnützigen WLAN-Netze in…"
 ---
 
 ## Vorbemerkung

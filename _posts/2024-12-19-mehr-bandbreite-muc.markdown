@@ -3,6 +3,7 @@ layout: posts
 title: "🚀 Mehr Bandbreite für Münchner Rechenzentrum 🚀"
 date: 2024-12-19 09:00:00
 categories: freifunkmuc
+description: "Seit 19.12.2024 haben wir im Münchner Rechenzentrum einen neuen Transit Provider mit 2x25G. Somit haben wir nun insgeamt 60G Bandbreite in München zur…"
 ---
 
 Seit 19.12.2024 haben wir im Münchner Rechenzentrum einen neuen Transit Provider mit 2x25G.

@@ -3,6 +3,7 @@ layout: posts
 title: "Freifunk auf dem Kulturspektakel 2024 in Gauting"
 date: 2024-07-18 12:00:00
 categories: freifunkmuc
+description: "Heute um 16:00 Uhr startet wieder das Kulturspektakel in Gauting: Ein Open-Air-Festival mit Live-Musik auf 3 Bühnen mit kostenlosem Eintritt, Workshops…"
 ---
 
 Heute um 16:00 Uhr startet wieder das [Kulturspektakel](https://www.kulturspektakel.de/) in Gauting:

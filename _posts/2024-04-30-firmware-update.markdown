@@ -3,6 +3,7 @@ layout: posts
 title: "Firmware Rollout auf v2024.4.2 - Ulm Integration"
 date: 2024-04-30 10:00:00
 categories: freifunkmuc
+description: "Der Monat April neigt sich dem Ende zu und wir waren wieder fleißig. Momentan befindet sich die Version v2024.4.2 für stable sowie v2022.5.7 für Legacy…"
 ---
 
 Der Monat April neigt sich dem Ende zu und wir waren wieder fleißig.  

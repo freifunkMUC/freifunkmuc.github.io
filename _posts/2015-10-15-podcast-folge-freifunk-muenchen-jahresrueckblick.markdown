@@ -3,6 +3,7 @@ layout: posts
 title: "Podcast Folge 03 - Freifunk München Jahresrückblick"
 date: 2015-10-15 19:15:00
 categories: freifunkmuc podcast
+description: "Hier und unter [ffmuc.net/podcast][podcast] gibt es eine neue Folge des Freifunk München Podcasts zum Anhören und zum Download."
 ---
 
 Hier und unter [ffmuc.net/podcast][podcast] gibt es eine neue Folge des

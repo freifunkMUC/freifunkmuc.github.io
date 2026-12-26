@@ -4,9 +4,10 @@ title: "Neue föderierte Knotenkarte: freifunk-map-modern"
 date: 2026-02-24 12:00:00 +0100
 categories: freifunk karte community
 translations: [en, fr, es, ua]
+description: "Wir haben einen kleinen Service gebaut, der versucht alle Freifunk-Communities über die Freifunk API zu finden und auf einer gemeinsamen Karte darzustellen…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## Neue föderierte Knotenkarte
 
@@ -47,7 +48,7 @@ Der gesamte Quellcode ist Open Source (AGPL-3.0): **[github.com/freifunkMUC/frei
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## New Federated Node Map
 
@@ -88,7 +89,7 @@ The full source code is open source (AGPL-3.0): **[github.com/freifunkMUC/freifu
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Nouvelle carte fédérée des nœuds
 
@@ -129,7 +130,7 @@ Le code source complet est open source (AGPL-3.0) : **[github.com/freifunkMUC/fr
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Nuevo mapa federado de nodos
 
@@ -170,7 +171,7 @@ El código fuente completo es open source (AGPL-3.0): **[github.com/freifunkMUC/
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Нова федеративна карта вузлів
 

@@ -1,0 +1,40 @@
+{%- comment -%}
+  Links to the translated sections of one post.
+
+  Each link carries the post title in a visually-hidden span. Without it a
+  screen reader's link list on /archiv/ read "English, Français, Español,
+  Українська" thirty times over with nothing to tell them apart, and the same
+  on any page listing several posts.
+
+  `lang` sits on the label alone, never on the whole link: the hidden title is
+  German, and wrapping it in lang="en" would have it read out with English
+  pronunciation. `data-lang` stays as the switcher's own key so existing #ua
+  links keep working, but `hreflang`/`lang` get the real BCP-47 code — "ua" is
+  Ukraine the country, "uk" is the Ukrainian language.
+
+  include.post   the post
+  include.style  "short" for two-letter labels, anything else for full names
+{%- endcomment -%}
+{%- assign post_url = include.post.url | relative_url -%}
+{%- assign post_title = include.post.title | markdownify | strip_html | strip_newlines -%}
+{%- if include.post.translations and include.post.translations.size > 0 -%}
+  <span class="ff-translations">
+    <span class="visually-hidden">Auch verfügbar auf:</span>
+    {%- for lang in include.post.translations -%}
+      {%- case lang -%}
+        {%- when 'en' -%}{%- assign code = 'en' -%}{%- assign full = 'English' -%}{%- assign short = 'EN' -%}
+        {%- when 'fr' -%}{%- assign code = 'fr' -%}{%- assign full = 'Français' -%}{%- assign short = 'FR' -%}
+        {%- when 'es' -%}{%- assign code = 'es' -%}{%- assign full = 'Español' -%}{%- assign short = 'ES' -%}
+        {%- when 'ua' -%}{%- assign code = 'uk' -%}{%- assign full = 'Українська' -%}{%- assign short = 'UK' -%}
+        {%- else -%}{%- assign code = lang -%}{%- assign full = lang -%}{%- assign short = lang -%}
+      {%- endcase -%}
+      <a class="translation-lang-inline" href="{{ post_url }}#{{ lang }}" hreflang="{{ code }}"
+        >{%- if include.style == 'short' -%}
+          {{ short }}<span class="visually-hidden"> (<span lang="{{ code }}">{{ full }}</span>)</span>
+        {%- else -%}
+          <span lang="{{ code }}">{{ full }}</span>
+        {%- endif -%}
+        <span class="visually-hidden">: {{ post_title }}</span></a>
+    {%- endfor -%}
+  </span>
+{%- endif -%}

@@ -3,6 +3,7 @@ layout: posts
 title: "700 Knoten im Netz"
 date: 2015-08-11 23:32:00
 categories: freifunkmuc
+description: "Vor genau 2 Monaten haben wir die Grenze von 500 Knoten erreicht. Heute sind es schon 700 aktive Knoten, alleine 88 davon in Gauting."
 ---
 
 **700 Knoten im Netz**

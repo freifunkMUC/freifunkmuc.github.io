@@ -3,6 +3,7 @@ layout: posts
 title: "Besucht uns auf dem Corso Leopold am 12.-13.09.2026"
 date: 2026-09-12 10:00:00
 categories: events
+description: "Auch dieses Mal wird Freifunk München auf dem Corso Leopold am 12. und 13. September mit einem Stand vertreten sein! An diesen beiden Tagen laden wir euch…"
 ---
 
 Auch dieses Mal wird Freifunk München auf dem Corso Leopold am 12. und 13. September mit einem Stand vertreten sein! An diesen beiden Tagen laden wir euch herzlich ein, uns zu besuchen und mit uns auszutauschen.

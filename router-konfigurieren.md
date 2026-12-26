@@ -121,4 +121,4 @@ Das Freifunk-Netz wird getunnelt. Wo Deine Pakete wieder ins Internet entlassen 
 
 Weitere Informationen dazu findest du in der [FAQ](/faq/).
 
-Quelle: [Freifunk Magdeburg (CC BY-SA 4.0)](http://md.freifunk.net)
+Quelle: [Freifunk Magdeburg (CC BY-SA 4.0)](https://web.archive.org/web/20231210114145/https://md.freifunk.net/)

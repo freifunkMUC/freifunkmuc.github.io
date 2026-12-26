@@ -3,9 +3,10 @@ layout: posts
 title: "Infrastruktur Reboot Teil 2.0"
 date: 2019-06-03 07:00:00
 categories: freifunkmuc
+description: "Nach den ganzen Neuigkeiten der letzten Wochen, ist es nun so weit, wir stellen das komplette Netz auf die neue Hardware und damit auf die neuen Segmente um."
 ---
 
-# Infrastruktur Reboot Teil 2.0
+## Infrastruktur Reboot Teil 2.0
 
 Nach den ganzen [Neuigkeiten](https://ffmuc.net/freifunkmuc/2019/05/20/infrastruktur-reboot-teil1/) der [letzten](https://ffmuc.net/freifunkmuc/2019/05/27/infrastruktur-reboot-teil15/) [Wochen](https://ffmuc.net/freifunkmuc/2019/06/01/infrastruktur-reboot-teil175/), ist es nun so weit, wir stellen das komplette Netz auf die neue Hardware und damit auf die neuen Segmente um.
 
@@ -41,7 +42,7 @@ Nun fragt ihr euch sicher, warum das so plötzlich passiert. Nun der Grund ist e
 
 - Wie oben bereits erwähnt, reduzieren wir dadurch den Management Traffic, da wir die Broadcast Domänen deutlich verkleinern und damit weniger "Noise" im Netz entsteht.
 - Die verschiedenen SSIDs, helfen den Clients die Segmente voneinander trennen zu können und nicht in den Segmenten jeweils DHCP Anfragen für die falschen IP Addressbereiche zu stellen.
-- Noch mehr Informationen findet ihr auf [Freifunk-Ebersberg.de](https://www.freifunk-ebersberg.de/segmentierung-des-ffmuc-netzes) und auf [Freifunk-Hochstift.de](https://hochstift.freifunk.net/warum-keine-einheitliche-ssid/).
+- Noch mehr Informationen findet ihr auf [Freifunk-Ebersberg.de](https://web.archive.org/web/20260512162949/https://www.freifunk-ebersberg.de/segmentierung-des-ffmuc-netzes) und auf [Freifunk-Hochstift.de](https://hochstift.freifunk.net/warum-keine-einheitliche-ssid/).
 
 **Die neuen IP Addressbereiche**
 

@@ -3,6 +3,7 @@ layout: posts
 title: "Neue Firmware Version und erweiterte Statistiken"
 date: 2014-11-19 21:46:42
 categories: technik
+description: "Heute wurde eine neue Freifunk München Firmware Version freigegeben (snapshot~20141119). Router die Autoupdate aktiviert haben (dies ist standardmäßig der…"
 ---
 
 Heute wurde eine neue Freifunk München Firmware Version freigegeben (snapshot~20141119). \\

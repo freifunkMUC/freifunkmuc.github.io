@@ -3,6 +3,7 @@ layout: posts
 title: "Infomaterial"
 date: 2015-07-17 15:35:00
 categories: freifunkmuc
+description: "Wir haben für Euch einige Vorlagen und Logos [hier][verbreiten] zusammengestellt."
 ---
 
 **Infomaterial**

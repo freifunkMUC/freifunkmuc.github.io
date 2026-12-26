@@ -3,6 +3,7 @@ layout: posts
 title: "Neue Mailinglisten"
 date: 2014-09-10 20:03:42
 categories: organisation
+description: "Uns wurden dankenswerterweise zwei Mailinglisten von freifunk.net bereitgestellt. Auf der allgemeinen Mailingliste gibt es Informationen zu unseren Treffen…"
 ---
 
 Wir haben neue Mailinglisten!
@@ -24,6 +25,6 @@ Zu den zwei bereits bestehenden Mailinglisten haben wir nun eine dritte Mailingl
 
 [Mailingliste zur Koordination von Projekten zur Unterstützung von Flüchtlingen][fluechtListe]
 
-[allgListe]: http://lists.freifunk.net/mailman/listinfo/muenchen-freifunk.net
-[devListe]: http://lists.freifunk.net/mailman/listinfo/muenchen-dev-freifunk.net
-[fluechtListe]: http://lists.freifunk.net/mailman/listinfo/muenchen-fluechtlinge-freifunk.net
+[allgListe]: https://web.archive.org/web/20210616002950/http://lists.freifunk.net/mailman/listinfo/muenchen-freifunk.net
+[devListe]: https://web.archive.org/web/20210616005107/http://lists.freifunk.net/mailman/listinfo/muenchen-dev-freifunk.net
+[fluechtListe]: https://web.archive.org/web/20210616015438/http://lists.freifunk.net/mailman/listinfo/muenchen-fluechtlinge-freifunk.net

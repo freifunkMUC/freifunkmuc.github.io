@@ -1,0 +1,12 @@
+{
+  "name": "ffmuc-website-checks",
+  "private": true,
+  "description": "Dev-only tooling for the Freifunk München website. The site itself ships no bundled JavaScript; this is only for the accessibility check in script/check-a11y.mjs.",
+  "scripts": {
+    "check:a11y": "node script/check-a11y.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.0",
+    "playwright": "^1.49.0"
+  }
+}

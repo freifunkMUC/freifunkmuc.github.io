@@ -4,9 +4,10 @@ title: "Schneeflocken per Ping: zwei Weihnachtsspiele mit IPv6"
 date: 2026-12-09 12:00:00 +0100
 categories: freifunkmuc
 translations: [en, fr, es, ua]
+description: "Draußen wird es früh dunkel, überall leuchten Lichterketten – höchste Zeit für ein bisschen Schnee im Netz. 🎄"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 *Draußen wird es früh dunkel, überall leuchten Lichterketten – höchste Zeit für ein bisschen Schnee im Netz.* 🎄
 
@@ -40,7 +41,7 @@ Also: Terminal auf, mitpingen und dabei gleich prüfen, ob euer IPv6 sauber läu
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 *It gets dark early, fairy lights are glowing everywhere – high time for a little snow on the network.* 🎄
 
@@ -74,7 +75,7 @@ So: open a terminal, ping along, and check on the way that your IPv6 is working 
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 *La nuit tombe tôt, les guirlandes brillent partout – il est grand temps de faire neiger un peu sur le réseau.* 🎄
 
@@ -108,7 +109,7 @@ Alors : ouvrez un terminal, pinguez avec nous et vérifiez au passage que votre 
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 *Anochece pronto y las luces de Navidad brillan por todas partes: ya va siendo hora de que nieve un poco en la red.* 🎄
 
@@ -142,7 +143,7 @@ Así que ya sabéis: abrid la terminal, haced ping con nosotros y, de paso, comp
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 *Рано темніє, всюди світяться гірлянди – саме час трохи засніжити мережу.* 🎄
 

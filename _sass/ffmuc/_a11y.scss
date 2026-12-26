@@ -1,0 +1,146 @@
+// ==========================================================================
+//  Accessibility primitives
+//
+//  These rules are not decoration. Changing them changes whether a
+//  keyboard or screen-reader visitor can use the site.
+// ==========================================================================
+
+// --- Focus ----------------------------------------------------------------
+// One ring for the whole site. The dark/yellow pair (inverted in dark mode)
+// stays visible on white, on magenta buttons and over the hero photograph,
+// which a single-colour outline does not.
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--ff-focus-ring);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--ff-focus-halo);
+  border-radius: var(--ff-radius-sm);
+}
+
+// Browsers that lack :focus-visible still get a ring on :focus.
+@supports not selector(:focus-visible) {
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus {
+    outline: 3px solid var(--ff-focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+// --- Skip links -----------------------------------------------------------
+.ff-skip-links {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2000;
+  width: 100%;
+}
+
+.ff-skip-link {
+  position: absolute;
+  left: var(--ff-space-4);
+  top: var(--ff-space-2);
+  transform: translateY(-250%);
+  display: inline-block;
+  padding: var(--ff-space-3) var(--ff-space-4);
+  background: var(--ff-yellow);
+  color: #15181d;
+  font-weight: 700;
+  text-decoration: none;
+  border: 3px solid #15181d;
+  border-radius: var(--ff-radius);
+  box-shadow: var(--ff-shadow-lg);
+
+  &:focus {
+    transform: translateY(0);
+    color: #15181d;
+  }
+}
+
+// --- Screen-reader-only ---------------------------------------------------
+.visually-hidden,
+.screen-reader-text,
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+// Visible again when focused — used for in-page "back to top" style links.
+.visually-hidden--focusable:focus,
+.visually-hidden--focusable:active {
+  position: static !important;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: normal;
+}
+
+// --- Target highlight -----------------------------------------------------
+// Following an in-page link should make it obvious where you landed.
+:target {
+  scroll-margin-top: calc(var(--ff-masthead-h, 4rem) + 1rem);
+}
+
+// --- Hit targets ----------------------------------------------------------
+// WCAG 2.2 SC 2.5.8 asks for 24x24 CSS px; we aim at 44px for anything that
+// stands alone, which also helps people with tremor on touch screens.
+.ff-nav__link,
+.ff-footer a,
+.ff-chip,
+.ff-pager__link,
+.btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+// --- Motion ---------------------------------------------------------------
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  // Hover lifts are motion too.
+  .ff-card:hover,
+  .btn:hover {
+    transform: none !important;
+  }
+}
+
+// --- Forced colours (Windows high contrast) -------------------------------
+@media (forced-colors: active) {
+  .btn,
+  .ff-chip,
+  .ff-card,
+  .ff-pager__link {
+    border: 1px solid ButtonBorder;
+  }
+
+  .ff-nav__link[aria-current="page"] {
+    forced-color-adjust: none;
+    background: Highlight;
+    color: HighlightText;
+  }
+
+  // Icon-only controls must not disappear.
+  .ff-theme-toggle__icon {
+    forced-color-adjust: auto;
+  }
+}

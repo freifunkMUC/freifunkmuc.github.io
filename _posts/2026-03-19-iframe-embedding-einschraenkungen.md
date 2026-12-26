@@ -4,9 +4,10 @@ title: "Einschränkungen für Iframe-Embedding unserer Dienste"
 date: 2026-03-19 12:00:00 +0100
 categories: freifunk infrastruktur community
 translations: [en, fr, es, ua]
+description: "Wir mussten leider Maßnahmen ergreifen, um das Einbetten von meet.ffmuc.net per Iframe einzuschränken. Der Grund: Immer wieder betten Dritte unseren…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## Einschränkungen für Iframe-Embedding
 
@@ -48,7 +49,7 @@ Diese Maßnahme ist nicht nur eine Frage der Fairness, sondern auch der Sicherhe
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Restrictions on Iframe Embedding of Our Services
 
@@ -90,7 +91,7 @@ This measure is not just a matter of fairness but also of security. Embedding th
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Restrictions sur l'intégration en iframe de nos services
 
@@ -128,7 +129,7 @@ Nous demandons simplement que nos **logos et liens de don restent visibles** et 
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Restricciones para la integración con iframe de nuestros servicios
 
@@ -166,7 +167,7 @@ Solo pedimos que nuestros **logos y enlaces de donación permanezcan visibles** 
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Обмеження на вбудовування наших сервісів через iframe
 

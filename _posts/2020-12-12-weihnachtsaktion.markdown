@@ -3,6 +3,7 @@ layout: posts
 title: "Freifunk München - Weihnachtsaktion"
 date: 2020-12-12 08:43:00
 categories: freifunkmuc
+description: "Um den Betrieb von Freifunk München sicherzustellen, sind wir, wie viele Projekte, die von Ehrenamltichen betrieben werden, auf eure finanzielle…"
 ---
 
 Um den Betrieb von Freifunk München sicherzustellen, sind wir, wie viele Projekte, die von Ehrenamltichen betrieben werden, auf eure finanzielle Unterstützung angewiesen.

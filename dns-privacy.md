@@ -4,7 +4,7 @@ title: DNS-Privacy
 permalink: /dns-privacy/
 ---
 
-# Freifunk München DNS Resolver — Privacy & Terms of Use
+## Freifunk München DNS Resolver — Privacy & Terms of Use
 
 [Deutsche Version ↓](#deutsche-version)
 
@@ -344,7 +344,6 @@ We support encrypted DNS, minimize logging, do not sell or share DNS data, and o
 Für technische Fragen oder Unterstützung bei der Einrichtung wenden Sie sich bitte an:
 
 - **E-Mail:** hilfe@ffmuc.net
-- **Mailingliste:** [liste.freifunk-muenchen.de](https://liste.freifunk-muenchen.de/)
 - **Chat:** Besuchen Sie uns im [Chat](https://chat.ffmuc.net/)
 
 ## Weiterführende Links

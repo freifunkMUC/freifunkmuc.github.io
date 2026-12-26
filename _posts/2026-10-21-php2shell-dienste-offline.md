@@ -4,9 +4,10 @@ title: "PHP2Shell: PHP-basierte Dienste vorsorglich offline"
 date: 2026-10-21 12:00:00 +0200
 categories: services security
 translations: [en, fr, es, ua]
+description: "Heute Morgen (21. Oktober 2026, ca. 09:00 Uhr) haben wir vorsorglich alle unsere PHP-basierten Dienste vom Netz genommen, bis gepatchte PHP-Versionen…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## PHP2Shell: PHP-basierte Dienste vorsorglich offline
 
@@ -66,7 +67,7 @@ Bei Fragen meldet euch gern im Chat: <https://chat.ffmuc.net> oder auf Mastodon:
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## PHP2Shell: PHP-based services taken offline as a precaution
 
@@ -126,7 +127,7 @@ If you have questions, reach out in our chat: <https://chat.ffmuc.net> or on Mas
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## PHP2Shell : services PHP mis hors ligne par précaution
 
@@ -186,7 +187,7 @@ Pour toute question, contactez-nous dans notre chat : <https://chat.ffmuc.net> o
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## PHP2Shell: servicios basados en PHP desconectados por precaución
 
@@ -246,7 +247,7 @@ Si tienes preguntas, contáctanos en nuestro chat: <https://chat.ffmuc.net> o en
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## PHP2Shell: сервіси на PHP тимчасово вимкнено з міркувань безпеки
 

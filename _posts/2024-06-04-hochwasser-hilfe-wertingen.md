@@ -3,6 +3,7 @@ layout: posts
 title: "Internet für die Flutopfer in Wertingen"
 date: 2024-06-04 09:00:00
 categories: freifunkmuc
+description: "Für die Notunterkunft in der Stadthalle von Wertingen - das liegt zwischen Augsburg und Donauwörth - wurde von Freifunk Wertingen gerade eine behelfsmäßige…"
 ---
 
 Für die Notunterkunft in der Stadthalle von Wertingen - das liegt zwischen Augsburg und Donauwörth - wurde von [Freifunk Wertingen](https://freifunk-wertingen.de) gerade eine behelfsmäßige WLAN-Versorgung über LTE installiert.

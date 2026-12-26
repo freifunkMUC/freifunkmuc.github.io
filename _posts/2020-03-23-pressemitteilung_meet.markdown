@@ -3,6 +3,7 @@ layout: posts
 title: "Pressemitteilung zu meet.ffmuc.net: Freifunk München stellt Freifunk MEET für die Corona-Zeit vor - einen kostenlosen Video-Konferenzservice"
 date: 2020-03-23 21:30:00
 categories: freifunkmuc
+description: "- Angebot für Privatpersonen, Hilfskräfte, Medizin, Schule und Lehre, kleine Firmen und Handwerk - oder einfach Freunde und Familie -"
 ---
 
 ## Freifunk München stellt [Freifunk MEET](https://meet.ffmuc.net) für die Corona-Zeit vor - einen kostenlosen Video-Konferenzservice
@@ -30,7 +31,7 @@ IT-Chefin des Freifunk Netzwerks und des neu entwickelten Service ist Annika Wic
 „Wir sind technisch sehr gut aufgestellt“, erklärt sie.
 Unterstützt wird das Projekt von Freifunk, Privatpersonen und Firmen wie
 [Cloudflare](https://www.cloudflare.com),
-[Esplendor Group](https://esplendor.industries)
+[Esplendor Group](https://web.archive.org/web/20210127100155/https://esplendor.industries)
 [PHILUNET](https://philunet.de),
 [Vserver.site](https://vserver.site),
 [PlusServer GmbH](https://www.plusserver.com) und die
@@ -63,7 +64,7 @@ Mehr zu Freifunk auf unserer Seite [„Was ist Freifunk?“](https://ffmuc.net/w
 
 [![Alibaba Cloud](/assets/unterstuetzung/logo_alibaba_cloud.png){:.pull-left height="50px style="margin-right: 10px; margin-top: 8px; "}](https://www.alibabacloud.com)
 [![Cloudflare Inc.](/assets/unterstuetzung/logo-cloudflare-dark.svg){:.pull-left height="50px" style="margin-right: 10px"}](https://www.cloudflare.com)
-[![Esplendor Group](/assets/unterstuetzung/logo-esplendor.png){:.pull-left width="180px" style="margin-right: 10px; margin-bottom: 10px; "}](https://esplendor.industries)
+[![Esplendor Group](/assets/unterstuetzung/logo-esplendor.png){:.pull-left width="180px" style="margin-right: 10px; margin-bottom: 10px; "}](https://web.archive.org/web/20210127100155/https://esplendor.industries)
 [![level66.network UG](/assets/unterstuetzung/logo_level66.network.jpeg){:.pull-left height="50px" style="margin-right: 10px"}](https://level66.network/)
 [![PlusServer GmbH](/assets/unterstuetzung/logo-plusserver-blue.svg){:.pull-left width="180px" style="margin-right: 10px; margin-top: 10px; "}](https://www.plusserver.com)
 

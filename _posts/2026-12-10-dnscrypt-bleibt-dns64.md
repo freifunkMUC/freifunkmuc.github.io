@@ -4,9 +4,10 @@ title: "DNSCrypt bleibt, neu: DNS64"
 date: 2026-12-10 08:00:00 +0100
 categories: services dns
 translations: [en, fr, es, ua]
+description: "Zwei Neuigkeiten zu unseren öffentlichen DNS-Resolvern: DNSCrypt bleibt, und für IPv6-only-Netze gibt es einen neuen DNS64-Resolver."
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 **Liebe Freifunkerinnen und Freifunker,**
 
@@ -42,7 +43,7 @@ Bei Fragen oder Anmerkungen könnt ihr euch jederzeit bei uns im Chat melden: <h
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 **Dear Freifunk friends,**
 
@@ -78,7 +79,7 @@ If you have questions or comments, you can reach us in the chat at any time: <ht
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 **Chères et chers Freifunkers,**
 
@@ -114,7 +115,7 @@ Si vous avez des questions ou des remarques, vous pouvez nous joindre à tout mo
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 **Queridas y queridos Freifunkers,**
 
@@ -150,7 +151,7 @@ Si tienes preguntas o comentarios, puedes contactarnos en cualquier momento en e
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 **Дорогі фрайфункерки та фрайфункери,**
 

@@ -1,0 +1,41 @@
+{%- comment -%}
+  Share links.
+
+  Two changes to the theme's version. The heading was an <h4> sitting directly
+  under the page's <h1>, which made every post skip two heading levels. And the
+  buttons were tinted with each network's brand colour, several of which do not
+  carry white label text at 4.5:1 (X at #0f1419 is fine, Bluesky at #1083fe is
+  not). They all use the site's own button styling now, and name the network in
+  text rather than relying on the icon alone.
+{%- endcomment -%}
+{%- assign share_url = page.url | absolute_url | url_encode -%}
+{%- assign share_title = page.title | default: site.title | url_encode -%}
+
+<nav class="page__share" aria-labelledby="page-share-title">
+  <h2 class="page__share-title" id="page-share-title">Diesen Beitrag teilen</h2>
+
+  <a href="https://social.ffmuc.net/share?text={{ share_title }}%20{{ share_url }}"
+     class="btn btn--mastodon" rel="nofollow noopener">
+    <i class="fab fa-mastodon" aria-hidden="true"></i> Mastodon
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text={{ share_title }}%20{{ share_url }}"
+     class="btn btn--bluesky" rel="nofollow noopener">
+    <i class="fab fa-bluesky" aria-hidden="true"></i> Bluesky
+  </a>
+
+  <a href="https://x.com/intent/tweet?via={{ site.twitter.username }}&text={{ share_title }}%20{{ share_url }}"
+     class="btn btn--x" rel="nofollow noopener">
+    <i class="fab fa-x-twitter" aria-hidden="true"></i> X
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ share_url }}"
+     class="btn btn--facebook" rel="nofollow noopener">
+    <i class="fab fa-facebook" aria-hidden="true"></i> Facebook
+  </a>
+
+  <a href="mailto:?subject={{ share_title }}&body={{ share_url }}"
+     class="btn btn--quiet">
+    <i class="fas fa-envelope" aria-hidden="true"></i> E-Mail
+  </a>
+</nav>

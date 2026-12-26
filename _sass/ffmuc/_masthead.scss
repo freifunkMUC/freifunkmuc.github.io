@@ -1,0 +1,344 @@
+@use "mixins" as *;
+
+// ==========================================================================
+//  Masthead
+//
+//  Replaces the theme's greedy-nav, which measured link widths in JavaScript
+//  and pushed overflow into a floating panel. That panel was the source of
+//  most of the old stylesheet's "remove the grey overlay" patches. Here the
+//  breakpoint decides: a row on wide screens, a disclosure panel on narrow
+//  ones, with no measuring and no jQuery.
+// ==========================================================================
+
+.ff-masthead {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--ff-bg);
+  border-bottom: 1px solid var(--ff-border);
+}
+
+.ff-masthead__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--ff-space-3);
+  min-height: var(--ff-masthead-h);
+}
+
+// --- Brand ----------------------------------------------------------------
+.ff-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ff-space-3);
+  margin-right: auto;
+  padding-block: var(--ff-space-2);
+  color: var(--ff-text);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:hover {
+    color: var(--ff-text);
+  }
+}
+
+.ff-brand__mark {
+  width: auto;
+  height: 2rem;
+  border-radius: 0;
+  flex: 0 0 auto;
+
+  @media (min-width: 48em) {
+    height: 2.25rem;
+  }
+}
+
+.ff-brand__name {
+  font-size: 1.05rem;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
+
+  @media (max-width: 26em) {
+    font-size: 0.98rem;
+  }
+
+  // Fits from 360px up, which covers every phone still in use. At 320px the
+  // donate button started overlapping it. `ff-visually-hidden` rather than
+  // `display: none`, so the brand link keeps an accessible name: the logo
+  // beside it is decorative and carries an empty alt.
+  @media (max-width: 22.5em) {
+    @include ff-visually-hidden;
+  }
+
+  @media (min-width: 48em) {
+    font-size: 1.2rem;
+  }
+}
+
+.ff-brand__name b {
+  color: var(--ff-link);
+}
+
+// --- Navigation -----------------------------------------------------------
+.ff-nav {
+  @media (min-width: 62em) {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.ff-nav__list {
+  display: flex;
+  align-items: center;
+  gap: var(--ff-space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ff-nav__link {
+  padding: var(--ff-space-2) var(--ff-space-3);
+  border-radius: var(--ff-radius);
+  color: var(--ff-text);
+  font-weight: 600;
+  font-size: 0.97rem;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--ff-speed) var(--ff-ease);
+
+  &:hover {
+    background: var(--ff-bg-subtle);
+    color: var(--ff-link);
+    text-decoration: none;
+  }
+
+  // Current page is marked for everyone, not only by colour: SC 1.4.1.
+  &[aria-current="page"] {
+    color: var(--ff-link);
+    box-shadow: inset 0 -3px 0 0 var(--ff-accent);
+  }
+}
+
+.ff-nav__external-icon {
+  margin-left: 0.3em;
+  font-size: 0.78em;
+  opacity: 0.75;
+}
+
+// --- Controls -------------------------------------------------------------
+.ff-masthead__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--ff-space-2);
+  flex: 0 0 auto;
+}
+
+// The toggle belongs in the bar on wide screens and at the foot of the open
+// navigation panel on narrow ones. One element, moved, not two rendered.
+.ff-nav__tools {
+  margin-top: var(--ff-space-4);
+  padding-top: var(--ff-space-4);
+  border-top: 1px solid var(--ff-border);
+
+  @media (min-width: 62em) {
+    order: 2;
+    margin-top: 0;
+    margin-left: var(--ff-space-3);
+    padding-top: 0;
+    border-top: 0;
+  }
+}
+
+// Keep the word on the donate button. Cutting it back to a bare heart left
+// the main call to action unreadable, and an icon-only link needs a name
+// anyway.
+.ff-masthead__donate {
+  white-space: nowrap;
+
+  @media (max-width: 22.5em) {
+    padding-inline: var(--ff-space-3);
+  }
+}
+
+.ff-nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ff-space-2);
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 var(--ff-space-2);
+  border: 1px solid var(--ff-border-ui);
+  border-radius: var(--ff-radius);
+  background: var(--ff-bg);
+  color: var(--ff-text);
+  font-weight: 600;
+
+  &:hover {
+    background: var(--ff-bg-subtle);
+  }
+
+  @media (min-width: 62em) {
+    display: none;
+  }
+}
+
+.ff-nav-toggle__bars {
+  position: relative;
+  width: 1.1rem;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: currentColor;
+    border-radius: 2px;
+    transition: transform var(--ff-speed) var(--ff-ease);
+  }
+
+  &::before {
+    top: -6px;
+  }
+
+  &::after {
+    top: 6px;
+  }
+}
+
+[aria-expanded="true"] .ff-nav-toggle__bars {
+  background: transparent;
+
+  &::before {
+    transform: translateY(6px) rotate(45deg);
+  }
+
+  &::after {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+}
+
+// --- Responsive behaviour -------------------------------------------------
+// Narrow: the nav is a panel under the bar, shown by the toggle.
+// Wide: it is a row and the toggle is gone. No JS measurement either way.
+@media (max-width: 61.9375em) {
+  .ff-nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    max-height: calc(100vh - var(--ff-masthead-h));
+    overflow-y: auto;
+    padding: var(--ff-space-3) var(--ff-gutter) var(--ff-space-5);
+    background: var(--ff-bg);
+    border-bottom: 1px solid var(--ff-border);
+    box-shadow: var(--ff-shadow-lg);
+  }
+
+  .ff-nav.is-open {
+    display: block;
+  }
+
+  .ff-nav__list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .ff-nav__link {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--ff-space-3) var(--ff-space-2);
+    border-radius: var(--ff-radius-sm);
+    border-bottom: 1px solid var(--ff-border);
+    font-size: 1.05rem;
+
+    &[aria-current="page"] {
+      box-shadow: inset 3px 0 0 0 var(--ff-accent);
+    }
+  }
+
+  // Without JS the panel can never open, so the links must stay reachable.
+  .no-js .ff-nav {
+    display: block;
+    position: static;
+    max-height: none;
+    box-shadow: none;
+    padding-inline: 0;
+  }
+
+  .no-js .ff-nav-toggle {
+    display: none;
+  }
+}
+
+.ff-masthead__inner {
+  position: relative;
+}
+
+// --- Colour-scheme control -------------------------------------------------
+// Three explicit choices rather than a cycling button: a visitor using a
+// screen reader can tell which one is active from `aria-pressed`, and nobody
+// has to click three times to find out what the control does.
+.ff-theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--ff-border-ui);
+  border-radius: var(--ff-radius);
+  background: var(--ff-bg-subtle);
+}
+
+.ff-theme-toggle__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: var(--ff-radius-sm);
+  color: var(--ff-text-muted);
+
+  &:hover {
+    background: var(--ff-bg);
+    color: var(--ff-text);
+  }
+
+  &[aria-pressed="true"] {
+    background: var(--ff-bg);
+    color: var(--ff-link);
+    box-shadow: var(--ff-shadow-sm);
+  }
+}
+
+// The control needs JavaScript to do anything, so it is only shown once the
+// script has confirmed it is running.
+.no-js .ff-theme-toggle {
+  display: none;
+}
+
+// The donate button is the one call to action that follows you around the
+// site; the homepage hero therefore does not repeat it.
+.ff-masthead .btn--primary {
+  padding-inline: var(--ff-space-3);
+  font-size: 0.95rem;
+
+  // The label used to be hidden below 480px, which left the site's one
+  // standing call to action as an unlabelled heart. With the theme toggle
+  // moved into the navigation panel there is room for the word, so it stays
+  // down to the narrowest phone; only the padding gives way.
+  @media (max-width: 23.75em) {
+    padding-inline: var(--ff-space-2);
+    font-size: 0.9rem;
+
+    .fa-heart {
+      display: none;
+    }
+  }
+}

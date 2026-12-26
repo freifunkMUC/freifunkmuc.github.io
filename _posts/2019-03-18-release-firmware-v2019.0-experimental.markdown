@@ -3,6 +3,7 @@ layout: posts
 title: "Tests für v2019.0 auf experimental"
 date: 2019-03-19 00:00:00
 categories: freifunkmuc
+description: "Wie erwähnt haben alle Knoten auf 'experimental' das Update von v2016.0 auf v2018.0 heil überstanden, sodass wir uns nun dazu entschieden haben, dieses Image…"
 ---
 
 Wie [erwähnt](/freifunkmuc/2019/03/18/release-firmware-v2018.0-stable/) haben alle Knoten

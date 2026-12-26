@@ -3,6 +3,7 @@ layout: posts
 title: "Besucht uns auf dem 22. Augsburger Linux-Infotag"
 date: 2026-04-22 12:00:00 +0100
 categories: meta
+description: "Besucht unseren Stand auf dem Augsburger Linux-Infotag am 02. Mai 2026!"
 ---
 
 Besucht unseren Stand auf dem Augsburger Linux-Infotag am 02. Mai 2026!

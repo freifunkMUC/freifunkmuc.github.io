@@ -4,9 +4,10 @@ title: "Abschaltung von DNSCrypt - Reminder"
 date: 2026-02-16 12:00:00 +0100
 categories: services dns
 translations: [en, fr, es, ua]
+description: "Wir haben uns dazu entschlossen, nach Ende Februar 2026 die DNSCrypt Endpoints von unseren öffentlichen DNS Resolvern abzuschalten."
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## Abschaltung von DNSCrypt
 Hinweis: Dieser Beitrag wurde bereits am 03.01.2026 veröffentlicht — dies ist eine Erinnerung (Stand: 16.02.2026).
@@ -38,7 +39,7 @@ Bei Fragen oder Anmerkungen könnt ihr euch jederzeit bei uns im Chat melden: <h
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Disabling DNSCrypt
 Reminder: This post was originally published on 2026-01-03 — this is a reminder (as of 16 February 2026).
@@ -70,7 +71,7 @@ If you have questions or comments, please reach out to us in our chat: <https://
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Désactivation de DNSCrypt
 Rappel : Cet article a été publié initialement le 03/01/2026 — ceci est un rappel (au 16.02.2026).
@@ -102,7 +103,7 @@ Pour toute question ou remarque, n'hésitez pas à nous contacter dans notre cha
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Desactivación de DNSCrypt
 Recordatorio: Este artículo se publicó originalmente el 03.01.2026 — esto es un recordatorio (a fecha 16.02.2026).
@@ -134,7 +135,7 @@ Si tienes preguntas o comentarios, puedes contactarnos en nuestro chat en cualqu
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Вимкнення DNSCrypt
 Нагадування: Ця публікація була опублікована 03.01.2026 — це нагадування (станом на 16.02.2026).

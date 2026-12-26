@@ -4,9 +4,10 @@ title: "Parker: 1000 Knoten, ein Fehler in Jool, CLAT auf dem Laptop und Parker 
 date: 2026-12-05 10:00:00 +0100
 categories: freifunkmuc firmware
 translations: [en, fr, es, ua]
+description: "Kurz gesagt: Seit dem letzten Beitrag sind viele weitere Knoten auf Parker umgezogen. Jetzt laufen 1000 Knoten mit Parker, davon 944 online. Das sind 50,0 %…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 **Kurz gesagt:** Seit dem [letzten Beitrag]({% post_url 2026-12-02-parker-einfach-erklaert %}) sind viele weitere Knoten auf **Parker** umgezogen. Jetzt laufen **1000 Knoten** mit Parker, davon **944 online**. Das sind **50,0 %** aller Gluon-Knoten in München. Auf dem Weg haben wir einen **Fehler in Jool** gefunden und behoben. Jool übersetzt auf unseren Gateways IPv4 und IPv6 (NAT64). Dazu kommen weitere Korrekturen, eine **optionale Anleitung für CLAT auf Windows und Linux** und Antworten für andere Communities.
 
@@ -20,7 +21,7 @@ Frühere Beiträge: [experimentelle Tests]({% post_url 2026-11-18-parker-experim
 
 *Online-Knoten pro Stunde, Parker (grün) und Classic (gelb). Quelle: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview).*
 
-| | Knoten | davon online |
+| Merkmal | Knoten | davon online |
 |---|--:|--:|
 | Parker | 1000 | 944 |
 | Alle Gluon-Knoten ([map.ffmuc.net](https://map.ffmuc.net/)) | 2001 | 1836 |
@@ -191,7 +192,7 @@ Stand: 5. Dezember 2026
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Parker: 1000 nodes, a bug in Jool, CLAT on your laptop, and Parker for other communities
 
@@ -207,7 +208,7 @@ Earlier posts: [experimental tests]({% post_url 2026-11-18-parker-experimentelle
 
 *Online nodes per hour, Parker (green) and Classic (yellow). Source: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview).*
 
-| | Nodes | Online |
+| Merkmal | Nodes | Online |
 |---|--:|--:|
 | Parker | 1000 | 944 |
 | All Gluon nodes ([map.ffmuc.net](https://map.ffmuc.net/)) | 2001 | 1836 |
@@ -378,7 +379,7 @@ As of 5 December 2026
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Parker : 1000 nœuds, un bug dans Jool, CLAT sur votre ordinateur portable et Parker pour d'autres communautés
 
@@ -394,7 +395,7 @@ Articles précédents : [tests expérimentaux]({% post_url 2026-11-18-parker-exp
 
 *Nœuds en ligne par heure, Parker (vert) et Classic (jaune). Source : [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview).*
 
-| | Nœuds | En ligne |
+| Merkmal | Nœuds | En ligne |
 |---|--:|--:|
 | Parker | 1000 | 944 |
 | Tous les nœuds Gluon ([map.ffmuc.net](https://map.ffmuc.net/)) | 2001 | 1836 |
@@ -565,7 +566,7 @@ La description complète se trouve dans wgkex : [`Docs/openapi.yaml`](https://gi
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Parker: 1000 nodos, un error en Jool, CLAT en tu portátil y Parker para otras comunidades
 
@@ -581,7 +582,7 @@ Entradas anteriores: [pruebas experimentales]({% post_url 2026-11-18-parker-expe
 
 *Nodos en línea por hora, Parker (verde) y Classic (amarillo). Fuente: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview).*
 
-| | Nodos | En línea |
+| Merkmal | Nodos | En línea |
 |---|--:|--:|
 | Parker | 1000 | 944 |
 | Todos los nodos Gluon ([map.ffmuc.net](https://map.ffmuc.net/)) | 2001 | 1836 |
@@ -752,7 +753,7 @@ Fecha: 5 de diciembre de 2026
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Parker: 1000 вузлів, помилка в Jool, CLAT на вашому ноутбуці та Parker для інших спільнот
 
@@ -768,7 +769,7 @@ Fecha: 5 de diciembre de 2026
 
 *Онлайн-вузли за годину, Parker (зелений) і Classic (жовтий). Джерело: [stats.ffmuc.net](https://stats.ffmuc.net/d/kUoZ2DRWz/network-overview).*
 
-| | Вузли | Онлайн |
+| Merkmal | Вузли | Онлайн |
 |---|--:|--:|
 | Parker | 1000 | 944 |
 | Усі вузли Gluon ([map.ffmuc.net](https://map.ffmuc.net/)) | 2001 | 1836 |

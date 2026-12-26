@@ -3,6 +3,7 @@ layout: posts
 title: "Flüchtlinge in München funken frei"
 date: 2015-09-09 19:47:00
 categories: freifunkmuc
+description: "Unsere Stadt München und “Freifunk München” bauen freies WLAN in allen Flüchtlingseinrichtungen für Jugendliche auf. Es wird gewünscht in weiteren Schritten…"
 ---
 
 Unsere Stadt München und “Freifunk München” bauen freies WLAN in allen

@@ -1,76 +1,59 @@
 ---
 layout: single
-title: Unterstützer
+title: "Unterstützer"
+description: "Diese Unternehmen und Organisationen stellen Freifunk München Transit, Peering, Rechenzentrumsfläche und Hardware zur Verfügung."
 permalink: /unterstuetzer/
 classes: wide
 author_profile: false
 ---
 
-Ein herzliches Dankeschön an die folgenden Institutionen für die Unterstützung von Freifunk München!  
-<small>(Die Liste ist Alphabetisch sortiert)</small>
+Freifunk München ist ehrenamtlich und nichtkommerziell. Dass trotzdem über
+300&nbsp;Gbit/s Anbindung, Server und Hardware zur Verfügung stehen, liegt an
+den folgenden Unternehmen und Organisationen. Sie stellen uns Leistungen
+kostenlos oder stark vergünstigt bereit. Herzlichen Dank dafür!
 
-### ANEXIA Internetdienstleistungs GmbH
+<h2 class="ff-section__title" id="supporters-heading">Infrastruktur-Partner</h2>
 
-[![ANEXIA logo](/assets/unterstuetzung/anexia.jpg){: style="max-height:100px;"}][anexia]
+{% include supporters.html heading_id="supporters-heading" %}
 
-### Arista Networks Inc
+<p class="ff-section__intro">
+Die Liste ist alphabetisch sortiert. Logos und Namen gehören den jeweiligen
+Organisationen; sie stehen hier als Dank, nicht als Werbung.
+</p>
 
-[![arista logo](/assets/unterstuetzung/arista-logo-color-RGB.png){: style="max-height:100px;"}][arista]
+<h2 class="ff-section__title" id="communities-heading">Freifunk-Gruppen in der Region</h2>
 
-### Cloudflare Inc
+<p class="ff-section__intro">
+Freifunk ist dezentral: jede Stadt und jeder Landkreis organisiert sich selbst.
+Diese Gruppen funken über unsere Infrastruktur: unsere Firmware, unsere
+Gateways, unser Transit. Organisatorisch stehen sie auf eigenen Füßen, manche
+als eigener eingetragener Verein. Wenn du näher an einer von ihnen wohnst,
+bist du dort meist besser aufgehoben als bei uns.
+</p>
 
-[![Cloudflare Inc logo](/assets/unterstuetzung/cf-logo.webp){: style="max-height:100px;"}][cloudflare]
+{% include communities.html heading_id="communities-heading" %}
 
-### EMC Home of Data GmbH
+<p class="ff-section__intro">
+Quelle: Abschnitt „Gruppen vor Ort“ im
+<a href="https://ffmuc.net/wiki/doku.php?id=start" rel="noopener">Freifunk-München-Wiki</a>.
+Deine Gruppe fehlt, oder Gegend und Rechtsform stimmen nicht? Schreib uns im
+<a href="https://chat.ffmuc.net" rel="noopener">Chat</a> oder an
+<a href="mailto:hilfe@ffmuc.net">hilfe@ffmuc.net</a>.
+</p>
 
-[![EMC logo](/assets/unterstuetzung/emc-logo.svg){: style="max-height:100px;"}][emc-homeofdata]
-
-### DE-CIX
-
-[![DE-CIX logo](/assets/unterstuetzung/decix_logo.svg){: style="max-height:100px;"}][de-cix]
-
-### Flexoptix GmbH
-
-[![Flexoptix logo](/assets/unterstuetzung/flexoptix.png){: style="max-height:60px;"}][flexoptix]
-
-### G-Core
-
-[![G-Core logo](/assets/unterstuetzung/gcore_logo.svg){: style="max-height:100px;"}][gcore]
-
-### Inter.link GmbH
-
-[![Inter.link logo](/assets/unterstuetzung/interlink_logo.svg){: style="max-height:100px;"}][interlink]
-
-### LWLcom GmbH
-
-[![LWLcom logo](/assets/unterstuetzung/lwlcom.jpg){: style="max-height:100px;"}][lwlcom]
-
-### meerfarbig GmbH & Co. KG
-
-[![meerfarbig logo](/assets/unterstuetzung/meerfarbig.jpeg){: style="max-height:100px;"}][meerfarbig]
-
-### PHILUNET GmbH
-
-[![PHILUNET logo](/assets/unterstuetzung/philunet_logo.svg){: style="max-height:100px;"}][philunet]
-
-### Wiit
-
-[![wiit logo](/assets/unterstuetzung/wiit.png){: style="max-height:100px;"}][wiit]
-
-### Xantaro Deutschland GmbH
-
-[![Xantaro logo](/assets/unterstuetzung/xantaro_logo.svg){: style="max-height:100px;"}][xantaro]
-
-[anexia]: https://www.anexia.com/
-[emc-homeofdata]: https://www.emc-homeofdata.de/
-[flexoptix]: https://www.flexoptix.net/
-[meerfarbig]: https://meerfarbig.net/
-[interlink]: https://inter.link/
-[wiit]: https://www.wiit.cloud/
-[cloudflare]: https://www.cloudflare.com/
-[arista]: https://www.arista.com/
-[xantaro]: https://www.xantaro.net/
-[de-cix]: https://www.de-cix.net/
-[lwlcom]: https://www.lwlcom.net/
-[philunet]: https://philunet.de/
-[gcore]: https://gcore.com/
+<div class="ff-banner" style="margin-top:var(--ff-space-7)">
+  <h2 class="ff-banner__title">Sie möchten uns unterstützen?</h2>
+  <p class="ff-banner__text">
+    Wir freuen uns über Transit und Peering, Rechenzentrumsfläche, Hardware,
+    Standorte für Richtfunk. Über Geld natürlich auch. Schreiben Sie uns, was
+    Sie beitragen können.
+  </p>
+  <div class="ff-actions">
+    <a class="btn btn--primary" href="mailto:hilfe@ffmuc.net">
+      <i class="fas fa-envelope" aria-hidden="true"></i> Kontakt aufnehmen
+    </a>
+    <a class="btn btn--outline" href="https://spende.ffmuc.net" rel="noopener">
+      <i class="fas fa-heart" aria-hidden="true"></i> Spenden
+    </a>
+  </div>
+</div>

@@ -3,6 +3,7 @@ layout: posts
 title: "Freifunk München dankt für Hardware-Spende von GitHub"
 date: 2021-10-07 10:43:00
 categories: freifunkmuc
+description: "Vielleicht habt Ihr es schon bei Twitter gesehen? Wir haben neue Hardware für Freifunk München bekommen, und zwar richtig viel:"
 ---
 
 Vielleicht habt Ihr es schon bei [Twitter](https://twitter.com/FreifunkMUC/status/1406616494230880256?s=20) gesehen?
@@ -18,7 +19,7 @@ Im Moment arbeiten wir an einem Migrationsplan, damit wir alles fehlerfrei einba
 
 Das ist auch wirklich nötig, denn unsere bisherigen Server und Netzwerkgeräte arbeiten bereits am Rand ihrer Kapazitäten.
 Deshalb wollen wir die neue Hardware so schnell wie möglich in den Rechenzentren unserer IT-Dienstleister installieren:
-bei [EMC HostCo](https://emc-hostco.de/de/) in München und bei [Anexia](https://anexia.com/de/) in Wien.
+bei [EMC HostCo, heute EMC Home of Data](https://www.emc-homeofdata.de/) in München und bei [Anexia](https://anexia.com/de/) in Wien.
 
 Bei der letzten ähnlichen Aktion schafften wir das in einem Tag. Um 6 Uhr morgens fuhren wir mit einem Mietwagen voll Hardware in die österreichische Hauptstadt.
 Und als wir gegen 22 Uhr zurück nach München kamen, hatten wir 980 Kilometer zurückgelegt und die neue Technik lief perfekt.

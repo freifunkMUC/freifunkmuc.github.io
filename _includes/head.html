@@ -1,4 +1,21 @@
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+{%- comment -%}
+  Runs before first paint so a visitor who chose dark mode never sees a white
+  flash. It only reads localStorage and sets one attribute; when it is blocked
+  the OS preference still applies through `prefers-color-scheme`.
+{%- endcomment -%}
+<script>
+  (function () {
+    var e = document.documentElement;
+    e.className = e.className.replace(/\bno-js\b/g, "") + " js";
+    try {
+      var t = window.localStorage.getItem("ffmuc-theme");
+      if (t === "light" || t === "dark") e.setAttribute("data-ff-theme", t);
+    } catch (err) {}
+  })();
+</script>
 
 {% include seo.html %}
 
@@ -6,27 +23,23 @@
   <link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ '/feed.xml' | relative_url }}{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
 {% endunless %}
 
-<!-- Enhanced Viewport for Better Mobile Experience -->
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-
-<!-- Accessibility & SEO Meta Tags -->
-<meta name="theme-color" content="#dc0067">
+{%- comment -%} Both values so the browser paints form controls and scrollbars to match. {%- endcomment -%}
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
 
-<script>
-  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
-  {% if site.enable_copy_code_button -%}
-    window.enable_copy_code_button = true;
-  {%- endif %}
-</script>
+{%- comment -%}
+  The two faces every German page needs. Self-hosted, so this is the only
+  origin involved; see assets/fonts/SOURCE.txt.
+{%- endcomment -%}
+<link rel="preload" href="{{ '/assets/fonts/carlito-regular-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/carlito-bold-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 
-<!-- For all browsers -->
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link rel="preload" href="{{ '/assets/css/fontawesome.min.css' | relative_url }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="{{ '/assets/css/fontawesome.min.css' | relative_url }}"></noscript>
 
-<!-- Heading anchor links -->
-<script src="{{ '/assets/js/heading-anchors.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/ffmuc.js' | relative_url }}" defer></script>
 
 {% if site.head_scripts %}
   {% for script in site.head_scripts %}

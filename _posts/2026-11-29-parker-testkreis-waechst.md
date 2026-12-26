@@ -4,9 +4,10 @@ title: "Parker: Der Testkreis wächst. Alte SSID, neues Mesh, ein VPN-Port"
 date: 2026-11-29 10:00:00 +0100
 categories: freifunkmuc firmware
 translations: [en, fr, es, ua]
+description: "Kurz gesagt: Parker hat jetzt eine releasefähige Version: v2026.11.2-parker12. Darum machen wir den Testkreis größer. Einige Knoten mit der alten Firmware…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 **Kurz gesagt:** Parker hat jetzt eine releasefähige Version: **v2026.11.2-parker12**. Darum machen wir den Testkreis größer. Einige Knoten mit der alten Firmware bekommen Parker jetzt automatisch. Das passiert in Gruppen. Mit Parker bekommt München seine alte SSID **`muenchen.freifunk.net`** zurück. Die **Mesh-ID** und der **VPN-Port** ändern sich. Lies diesen Beitrag, bevor du Knoten von Hand aktualisierst.
 
@@ -112,7 +113,7 @@ Von den Zeilen in wgkex kommen +10.048 aus [wgkex#323](https://github.com/freifu
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Parker: the test circle grows. Old SSID, new mesh, one VPN port
 
@@ -220,7 +221,7 @@ Of the lines in wgkex, +10,048 come from [wgkex#323](https://github.com/freifunk
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Parker : le cercle de test s'agrandit. Ancien SSID, nouveau mesh, un seul port VPN
 
@@ -328,7 +329,7 @@ Des lignes de wgkex, +10 048 viennent de [wgkex#323](https://github.com/freifunk
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Parker: el círculo de pruebas crece. SSID de antes, nuevo mesh, un solo puerto VPN
 
@@ -436,7 +437,7 @@ De las líneas de wgkex, +10.048 vienen de [wgkex#323](https://github.com/freifu
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Parker: коло тестування зростає. Старий SSID, новий mesh, один порт VPN
 

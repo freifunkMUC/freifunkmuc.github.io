@@ -3,9 +3,10 @@ layout: posts
 title: "Freifunk München auf der Make Munich"
 date: 2014-11-10 18:23:42
 categories: meta
+description: "Am 01. und 02. November fand in der Tonhalle auf dem Gelände der Kultfabrik die Maker-Messe Make Munich statt."
 ---
 
-Am 01. und 02. November fand in der Tonhalle auf dem Gelände der Kultfabrik die Maker-Messe [Make Munich](http://make-munich.de/) statt.
+Am 01. und 02. November fand in der Tonhalle auf dem Gelände der Kultfabrik die Maker-Messe [Make Munich](https://web.archive.org/web/20141019222117/http://make-munich.de/) statt.
 
 Bei über 50 Ausstellern und über 20 Vorträgen konnte man sich über aktuelle Trends und Innovationen informieren und viele tolle Basteleien und Erfindungen ansehen.
 

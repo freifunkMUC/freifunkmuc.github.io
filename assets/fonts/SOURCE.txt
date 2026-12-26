@@ -1,0 +1,7 @@
+https://github.com/googlefonts/carlito
+https://fonts.google.com/specimen/Carlito/about
+Carlito, SIL Open Font License 1.1.
+Subsets (latin, latin-ext, cyrillic, greek) generated with fonttools from the
+TTFs in github.com/freifunkMUC/logo_merchandise_ci (font/Carlito-*.ttf),
+which is the association's CI font. Self-hosted on purpose: no Google Fonts
+request, so visiting the site contacts nobody but ffmuc.net.

@@ -3,6 +3,7 @@ layout: posts
 title: "Firmware Rollout auf v2024.3.1 - Load Balancing Update"
 date: 2024-03-30 10:00:00
 categories: freifunkmuc
+description: "Wir arbeiten seit einiger Zeit an einer verbesserten Load-Balancing-Firmware, die eine gleichmäßige Verteilung der Clients auf die Gateways ermöglicht. Im…"
 ---
 
 Wir arbeiten seit einiger Zeit an einer verbesserten Load-Balancing-Firmware, die eine gleichmäßige Verteilung der Clients auf die Gateways ermöglicht.  

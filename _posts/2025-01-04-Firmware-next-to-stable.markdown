@@ -3,6 +3,7 @@ layout: posts
 title: "Rollout-Update: v2024.9.1-next auf v2025.1.1"
 date: 2025-01-04 09:00:00
 categories: freifunkmuc
+description: "Alle Knoten auf der Version v2024.9.1-next werden auf v2025.1.1 aktualisiert. Im Zuge dessen wird der Autoupdater-Branch von next auf stable umgestellt."
 ---
 
 ## Update-Ankündigung

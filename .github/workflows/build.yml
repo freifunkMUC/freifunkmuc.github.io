@@ -18,6 +18,9 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false # Safer for pull requests
+          # _plugins/post_modified.rb reads the posts' commit history. On a
+          # shallow checkout it sets no date rather than a wrong one.
+          fetch-depth: 0
 
       - name: Cache Ruby gems
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -44,3 +47,36 @@ jobs:
         run: |
           [ -d "_site" ] || exit 1
           ls -al _site
+
+      - name: Fail if the stylesheet did not compile
+        # Sass failing produces a tiny file, not a build error. Without this
+        # the site ships unstyled and every other check still passes.
+        run: |
+          css=_site/assets/css/main.css
+          [ -f "$css" ] || { echo "$css fehlt"; exit 1; }
+          size=$(wc -c < "$css")
+          echo "main.css: $size bytes"
+          [ "$size" -ge 10000 ] || { echo "main.css ist zu klein, Sass hat nicht kompiliert"; exit 1; }
+          grep -q '@use' "$css" && { echo "main.css enthaelt noch @use"; exit 1; }
+          exit 0
+
+      - name: Check markup structure
+        # Landmarks, heading order, duplicate ids, alt text, link names.
+        run: python3 -I script/check-html.py _site
+
+      - name: Set up Node
+        uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: "22"
+
+      - name: Install check tooling
+        run: npm install --no-audit --fund=false
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Check accessibility
+        # axe-core over the built pages in light and dark, desktop and mobile.
+        # Dark mode is checked separately because every contrast failure this
+        # site had was dark-mode-only.
+        run: node script/check-a11y.mjs

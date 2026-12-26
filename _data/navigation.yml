@@ -1,15 +1,19 @@
+# Main navigation.
+#
+# Six items on purpose. "Spenden" used to be here as well; it is now the
+# button in the masthead, which appears on every page, so having it in the
+# list too was the same call to action twice within one header.
+# Presse and the legal pages live in the footer.
 main:
   - title: "Mitmachen"
     url: /mitmachen/
   - title: "Dienste"
     url: /dienste/
-  - title: "News"
-    url: /archiv/
   - title: "Karte"
     url: "https://map.ffmuc.net/"
-  - title: "Spenden"
-    url: "https://spende.ffmuc.net"
   - title: "Wiki"
     url: "https://ffmuc.net/wiki"
+  - title: "News"
+    url: /archiv/
   - title: "Kontakt"
     url: /kontakt/

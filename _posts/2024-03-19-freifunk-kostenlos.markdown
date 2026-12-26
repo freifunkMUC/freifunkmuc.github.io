@@ -3,6 +3,7 @@ layout: posts
 title: "Mythos aufgeklärt - Freifunk ist nicht kostenlos"
 date: 2024-03-19 07:00:00
 categories: freifunkmuc
+description: "Freifunk, eine Initiative zur Schaffung offener WLAN-Netzwerke, wird oft als kostenlose Möglichkeit gepriesen, Internetzugang anzubieten. Doch hinter dieser…"
 ---
 
 Freifunk, eine Initiative zur Schaffung offener WLAN-Netzwerke, wird oft als kostenlose Möglichkeit gepriesen, Internetzugang anzubieten. Doch hinter dieser scheinbaren Kostenlosigkeit verbergen sich eine Reihe von Kosten, die oft übersehen werden. Von der Bereitstellung des Internetzugangs bis hin zur rechtlichen Absicherung erfordert Freifunk erhebliche finanzielle Ressourcen, die oft von Freiwilligen, Vereinsmitgliedern und Unternehmen getragen werden.

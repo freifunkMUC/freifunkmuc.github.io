@@ -1,0 +1,100 @@
+{%- comment -%}
+  Site footer.
+
+  The theme renders one flat row of a dozen icon links, which leaves the
+  legally required pages sitting between a shop and a social network. These
+  are grouped instead, and the bank details get their own block so somebody
+  who wants to give can always find them (the pattern digitalcourage uses).
+{%- endcomment -%}
+<div class="ff-footer__inner">
+  <div class="ff-footer__donate">
+    <div class="ff-footer__donate-text">
+      <h2 class="ff-footer__heading">Freifunk unterstützen</h2>
+      <p>
+        Wir finanzieren uns aus Spenden und Mitgliedsbeiträgen. Niemand hier
+        bekommt ein Gehalt.
+      </p>
+      <p>
+        <a class="btn btn--primary btn--small" href="https://spende.ffmuc.net" rel="noopener">Spenden</a>
+        <a class="btn btn--outline btn--small" href="https://mitglieder.ffmuc.net" rel="noopener">Mitglied werden</a>
+      </p>
+    </div>
+    <dl class="ff-bank">
+      <dt>Empfänger</dt>
+      <dd>Freie Netze München e.&nbsp;V.</dd>
+      <dt>IBAN</dt>
+      <dd>DE73 7025 0150 0029 4939 13</dd>
+      <dt>Bank</dt>
+      <dd>Kreissparkasse München Starnberg Ebersberg</dd>
+    </dl>
+  </div>
+
+  <div class="ff-footer__grid">
+    <div class="ff-footer__col">
+      <a class="ff-footer__brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/logos/ffmuc-mark.svg' | relative_url }}" alt="" width="32" height="32">
+        <span>Freifunk München</span>
+      </a>
+      <div class="ff-footer__about">
+        <p>
+          Die nichtkommerzielle Initiative für den Aufbau freier (Funk-)Netzwerke in München. Den eingetragenen Verein gibt es seit 2014, Netz und
+          Server betreiben wir selbst.
+        </p>
+        <ul class="ff-social">
+          <li><a href="https://social.ffmuc.net/@freifunkMUC" rel="me noopener"><i class="fab fa-mastodon" aria-hidden="true"></i> Mastodon</a></li>
+          <li><a href="https://chat.ffmuc.net" rel="noopener"><i class="fas fa-comments" aria-hidden="true"></i> Chat</a></li>
+          <li><a href="https://github.com/FreifunkMUC" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+          <li><a href="{{ '/feed.xml' | relative_url }}"><i class="fas fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ff-footer__col">
+      <h2 class="ff-footer__heading">Mitmachen</h2>
+      <ul class="ff-footer__list">
+        <li><a href="{{ '/mitmachen/' | relative_url }}">Knoten aufstellen</a></li>
+        <li><a href="{{ '/wasistfreifunk/' | relative_url }}">Was ist Freifunk?</a></li>
+        <li><a href="https://firmware.ffmuc.net" rel="noopener">Firmware</a></li>
+        <li><a href="{{ '/verbreiten/' | relative_url }}">Freifunk verbreiten</a></li>
+        <li><a href="{{ '/kontakt/' | relative_url }}">Kontakt &amp; Treffen</a></li>
+      </ul>
+    </div>
+
+    <div class="ff-footer__col">
+      <h2 class="ff-footer__heading">Dienste</h2>
+      <ul class="ff-footer__list">
+        <li><a href="https://dns-setup.ffmuc.net" rel="noopener">DNS</a></li>
+        <li><a href="https://meet.ffmuc.net" rel="noopener">Meet</a></li>
+        <li><a href="https://map.ffmuc.net/" rel="noopener">Knotenkarte</a></li>
+        <li><a href="https://status.ffmuc.net/" rel="noopener">Status</a></li>
+        <li><a href="{{ '/dienste/' | relative_url }}">Alle Dienste</a></li>
+      </ul>
+    </div>
+
+    <div class="ff-footer__col">
+      <h2 class="ff-footer__heading">Verein</h2>
+      <ul class="ff-footer__list">
+        <li><a href="https://mitglieder.ffmuc.net" rel="noopener">Mitglied werden</a></li>
+        <li><a href="{{ '/unterstuetzer/' | relative_url }}">Unterstützer</a></li>
+        <li><a href="{{ '/presse/' | relative_url }}">Presse</a></li>
+        <li><a href="https://ffmuc.net/wiki/doku.php?id=ev:start" rel="noopener">Über den Verein</a></li>
+        <li><a href="https://freifunk-muenchen.myspreadshop.de/" rel="noopener">Shop</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="ff-footer__bottom">
+    <p>
+      &copy; {{ site.time | date: '%Y' }} Freie Netze München e.&nbsp;V. &middot;
+      Inhalte unter <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" rel="license noopener">CC BY-SA 4.0</a>,
+      soweit nicht anders angegeben.
+    </p>
+    <ul class="ff-footer__legal">
+      <li><a href="{{ '/impressum/' | relative_url }}">Impressum</a></li>
+      <li><a href="{{ '/privacy/' | relative_url }}">Datenschutz</a></li>
+      <li><a href="{{ '/nutzungsbedingungen/' | relative_url }}">Nutzungsbedingungen</a></li>
+      <li><a href="{{ '/presse/' | relative_url }}">Presse</a></li>
+    </ul>
+  </div>
+</div>

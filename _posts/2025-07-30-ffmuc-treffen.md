@@ -3,6 +3,7 @@ layout: posts
 title: "Unser Verein braucht dich: heute 30.07.2025 19:30 Monatliches Treffen für neue Ideen & mehr Engagement"
 date: 2025-07-30 10:00:00
 categories: freifunkmuc
+description: "Wir sagen es offen: Uns fehlen aktive Helfer:innen. Und das bringt uns als Verein zunehmend an unsere Grenzen."
 ---
 
 wir sagen es offen: Uns fehlen aktive Helfer:innen. Und das bringt uns als Verein zunehmend an unsere Grenzen.

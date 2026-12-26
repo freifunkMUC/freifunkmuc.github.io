@@ -3,11 +3,12 @@ layout: posts
 title: "MEET - Ausfall am 21.04.2020 von 10:04 - 10:24"
 date: 2020-04-21 09:00:00
 categories: freifunkmuc
+description: "Leider hatten wir heute in der PrimeTime um 10 Uhr einen Ausfall zu verzeichnen. Die entsprechenden Gegenmaßnahmen sind getroffen und dieser Fehler tritt…"
 ---
 
 Leider hatten wir heute in der PrimeTime um 10 Uhr einen Ausfall zu verzeichnen. Die entsprechenden Gegenmaßnahmen sind getroffen und dieser Fehler tritt nicht noch einmal auf.
 
-### Hintergründe
+## Hintergründe
 
 Gegen 10 Uhr erreichten wir einen neuen Nutzerpeak. Dieser führte auf einer der Hauptkomponenten des Setups dazu, dass zuviele Backendverbindungen aufgebaut wurden. Daraufhin beendete der Dienst (Prosody) alle Nutzerverbindungen (siehe Graph). Dieser Fehler war schnell behoben und alle Nutzer konnten wieder verbinden.
 
@@ -17,7 +18,7 @@ Im weiteren Verlauf haben wir nach eben diesem Problem im Code gesucht und einen
 
 ![Postmortem](/assets/posts/2020-04-21-postmortem.png)
 
-### Nachtrag von 16:30
+## Nachtrag von 16:30
 
 Wir dachten wir hatten durch den Fix in Jicofo alle Probleme behoben und den Service wiederhergestellt, was auch soweit stimmt als das wir euch wieder bedienen konnten und die Konferenzen weiterliefen. Im Laufe des Tages wurde allerdings sichtbar, dass der Loadbalancing Algorithmus nicht mehr richtig funktioniert.
 

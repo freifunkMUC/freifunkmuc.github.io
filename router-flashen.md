@@ -44,4 +44,4 @@ Jetzt ist der Router nicht mehr unter der angegeben Adresse sichtbar und eine Fe
 
 Damit dein Router jetzt im Freifunk Netz funktioniert, musst du ihn jetzt noch [einrichten](/router-konfigurieren/).
 
-Quelle: [Freifunk Magdeburg (CC BY-SA 4.0)](http://md.freifunk.net)
+Quelle: [Freifunk Magdeburg (CC BY-SA 4.0)](https://web.archive.org/web/20231210114145/https://md.freifunk.net/)

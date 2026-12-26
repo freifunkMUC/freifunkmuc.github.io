@@ -3,6 +3,7 @@ layout: posts
 title: "DNS-over-HTTPS und DNS-over-TLS Unterstützung"
 date: 2019-09-16 10:00:00
 categories: freifunkmuc
+description: "Sicher habt ihr schon von dem Thema gehört, welches zur Zeit groß durch die IT-News geistert. Mozilla wird in Firefox Cloudflare als DoH-Server integrieren…"
 ---
 
 Sicher habt ihr schon von dem Thema gehört, welches zur Zeit groß durch die [IT-News](https://www.golem.de/news/wegen-cloudflare-openbsd-deaktiviert-doh-im-firefox-browser-1909-143884.html) geistert.
@@ -12,7 +13,13 @@ Allerdings ist es vielen Nutzern und auch uns ein Dorn im Auge, per default eine
 
 Deswegen haben wir für euch einen DoH/DoT Server aufgesetzt, den ihr zum Beispiel direkt in Firefox eintragen, per App nutzen oder mit einem sonstigen DNS Server vereinen könnt.
 
-Wir haben uns zudem auch auf der Seite des [DNSCrypt-Projektes](https://dnscrypt.info/public-servers/) eintragen lassen, wodurch wir automatisch bei den Resolvern in der App [DNSCloak](https://apps.apple.com/de/app/dnscloak-secure-dns-client/id1452162351) (iOS) oder bei [dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy) zu finden sind.
+Wir haben uns zudem auch auf der Seite des [DNSCrypt-Projektes](https://dnscrypt.info/public-servers/) eintragen lassen, wodurch wir automatisch bei den Resolvern in der App [DNSCloak](https://web.archive.org/web/20240323230105/https://apps.apple.com/de/app/dnscloak-secure-dns-client/id1452162351) (iOS, Link ins Internet Archive) oder bei [dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy) zu finden sind.
+
+> **Nachtrag:** DNSCloak wurde aus dem App Store genommen, zuletzt war die App
+> im März 2024 dort zu finden. Der Link oben zeigt deshalb auf das Internet
+> Archive. Für die Einrichtung auf iOS, Android, Windows, macOS und Linux
+> führt euch heute [dns-setup.ffmuc.net](https://dns-setup.ffmuc.net/) durch,
+> fertige Profile inklusive. Die Adressen unten gelten unverändert.
 
 Adressen:
 

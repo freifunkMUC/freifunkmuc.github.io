@@ -1,0 +1,35 @@
+{%- comment -%}
+  Homepage opening.
+
+  The text sits on the page background rather than on the photograph: over
+  the bright sky in that banner, white-on-45%-black measured about 2.3:1 and
+  failed WCAG 1.4.3.
+
+  No donate button here either, because the masthead carries one on every
+  page, and no badge or counter row above the headline.
+{%- endcomment -%}
+<section class="ff-hero" aria-labelledby="ff-hero-title">
+  <div class="ff-hero__inner ff-shell">
+    <div class="ff-hero__text">
+      <h1 class="ff-hero__title" id="ff-hero-title">Die nichtkommerzielle Initiative für den Aufbau freier (Funk-)Netzwerke in München</h1>
+      <p class="ff-hero__lede">
+        Seit 2014 bauen wir ein offenes Funknetz in München und im Umland,
+        dazu datensparsame Dienste auf eigenen Servern in Europa. Die Knoten
+        hängen in Unterkünften, Vereinsheimen, Cafés und Wohnungen.
+      </p>
+      <p class="ff-hero__actions">
+        <a class="btn btn--primary" href="{{ '/mitmachen/' | relative_url }}">Knoten aufstellen</a>
+        <a class="btn btn--outline" href="{{ '/wasistfreifunk/' | relative_url }}">Wie das funktioniert</a>
+      </p>
+    </div>
+
+    <div class="ff-hero__media">
+      <img
+        src="{{ '/assets/banner.jpg' | relative_url }}"
+        width="1918" height="651"
+        alt="Blick über München mit dem Olympiaturm in der Abenddämmerung"
+        fetchpriority="high"
+      >
+    </div>
+  </div>
+</section>

@@ -3,6 +3,7 @@ layout: posts
 title: "Auflösung des  Gewinnspiels 2020"
 date: 2020-07-19 15:43:00
 categories: freifunkmuc
+description: "Wie angekündigt verlosen wir einen Unifi AC-Mesh für den ersten und einen GL.iNET B1300 für den zweiten Platz."
 ---
 
 [Wie angekündigt](/freifunkmuc/2020/02/28/gewinnspiel/) verlosen wir einen Unifi AC-Mesh für den ersten und einen GL.iNET B1300 für den zweiten Platz.

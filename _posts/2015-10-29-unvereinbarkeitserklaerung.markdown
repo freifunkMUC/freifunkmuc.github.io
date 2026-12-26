@@ -3,6 +3,7 @@ layout: posts
 title: "Farbe bekennen gegen Rechts / Unvereinbarkeitserklärung"
 date: 2015-10-29 14:35:00
 categories: freifunkmuc
+description: "Offenheit ist eines der Prinzipien der Münchner Freifunk-Community. Dies äußert sich in unserem Einsatz für freie Kommunikationsnetze und der damit…"
 ---
 
 Offenheit der Community
@@ -24,6 +25,6 @@ hinarbeitet, deren Grundsätze auf Chauvinismus und Nationalismus beruht, arbeit
 Die Gemeinschaft der Münchner Freifunker erklärt das Vertreten von Rassismus und von der Verharmlosung der historischen und aktuellen faschistischen Gewalt für unvereinbar mit einer Mitgliedschaft. Dazu gehören insbesondere die Mitgliedschaft in oder Unterstützung einer rechtsextremen oder rechtsradikalen Organisation. Darunter verstehen wir neben zahlreichen "Freien Kameradschaften" auch beispielsweise Gruppen wie die "Deutsche Liga für Volk und Heimat", DVU, FPÖ, die
 "Hilfsgemeinschaft Nationaler Gefangener", NPD, ProKöln, PEGIDA, Bagida, Pro München und Pro Bayern.
 
-Es gab eine [LiquidFeedback-Entscheidung][lqfb] innerhalb der Community über diese Unvereinbarkeitserklärung.
-
-[lqfb]: https://lqfb.freifunk-muenchen.de/lf/initiative/show/142.html
+Es gab eine LiquidFeedback-Entscheidung innerhalb der Community über diese
+Unvereinbarkeitserklärung. Die LiquidFeedback-Instanz des Vereins gibt es nicht
+mehr, deshalb ist die Abstimmung nicht mehr abrufbar.

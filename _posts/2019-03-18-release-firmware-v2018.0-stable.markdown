@@ -3,6 +3,7 @@ layout: posts
 title: "Firmware-Release v2018.0 geplant am 26.03."
 date: 2019-03-18 15:00:00
 categories: freifunkmuc
+description: "Der Rollout der aktuellsten Firmware v2018.0 auf experimental lief (fast) wie erwartet. Wir wollten ja, wie angekündigt am 12.03.2019 die aktuelle stable auf…"
 ---
 
 Der Rollout der aktuellsten Firmware v2018.0 auf experimental lief (fast) wie erwartet.

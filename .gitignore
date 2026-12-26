@@ -8,3 +8,7 @@ vendor/
 # macOS system files
 .DS_Store
 **/.DS_Store
+
+# dev-only check tooling
+node_modules/
+package-lock.json

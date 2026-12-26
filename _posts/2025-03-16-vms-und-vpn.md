@@ -3,6 +3,7 @@ layout: posts
 title: "Mitglieder-VMs und Mitglieder-VPN"
 date: 2025-03-16 10:00:00
 categories: freifunkmuc
+description: "Wir freuen uns, euch mitteilen zu können, dass wir ab sofort georedundante Mitglieder-VMs bereitstellen! Damit könnt ihr eure VMs nun in zwei verschiedenen…"
 ---
 
 Wir freuen uns, euch mitteilen zu können, dass wir ab sofort georedundante Mitglieder-VMs bereitstellen! Damit könnt ihr eure VMs nun in zwei verschiedenen Standorten betreiben:

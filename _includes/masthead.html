@@ -1,0 +1,64 @@
+{%- comment -%}
+  Site header.
+
+  Replaces the theme's greedy-nav: that one measured link widths in jQuery and
+  moved the overflow into a floating panel, and keeping that panel readable is
+  what most of the old stylesheet's `!important` rules were for. A media query
+  does the same job here with no measuring and no jQuery.
+
+  The donate button lives here, so the homepage hero does not need to repeat
+  it (see CLAUDE.md: do not run the same call to action three times).
+{%- endcomment -%}
+<header class="ff-masthead">
+  <div class="ff-masthead__inner">
+    <a class="ff-brand" href="{{ '/' | relative_url }}">
+      <img class="ff-brand__mark" src="{{ '/assets/logos/ffmuc-mark.svg' | relative_url }}" alt="" width="40" height="40">
+      <span class="ff-brand__name">Freifunk <b>München</b></span>
+    </a>
+
+    <nav class="ff-nav" id="ff-nav" aria-label="Hauptnavigation">
+      <ul class="ff-nav__list">
+        {%- for link in site.data.navigation.main -%}
+          {%- assign is_external = false -%}
+          {%- if link.url contains '://' -%}{%- assign is_external = true -%}{%- endif -%}
+          <li>
+            <a
+              class="ff-nav__link"
+              href="{{ link.url | relative_url }}"
+              {%- if is_external %} rel="noopener"{% endif %}
+              {%- if page.url == link.url %} aria-current="page"{% endif %}
+            >{{ link.title }}{% if is_external %}<i class="fas fa-arrow-up-right-from-square ff-nav__external-icon" aria-hidden="true"></i><span class="visually-hidden"> (externe Seite)</span>{% endif %}</a>
+          </li>
+        {%- endfor -%}
+      </ul>
+
+      {%- comment -%}
+        One copy of the theme toggle. On a phone the bar held the brand, three
+        toggle buttons, a donate button and a hamburger, which clipped the
+        wordmark and squeezed the donate button down to a bare heart. Below
+        62em the toggle sits at the foot of the open navigation panel instead.
+      {%- endcomment -%}
+      <div class="ff-nav__tools">
+        {% include theme-toggle.html %}
+      </div>
+    </nav>
+
+    <div class="ff-masthead__actions">
+      <a class="btn btn--primary btn--small ff-masthead__donate" href="https://spende.ffmuc.net" rel="noopener">
+        <i class="fas fa-heart" aria-hidden="true"></i>
+        <span class="ff-btn-label">Spenden</span>
+      </a>
+
+      <button
+        class="ff-nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="ff-nav"
+        data-ff-nav-toggle
+      >
+        <span class="ff-nav-toggle__bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menü</span>
+      </button>
+    </div>
+  </div>
+</header>

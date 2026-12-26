@@ -3,6 +3,7 @@ layout: posts
 title: "Update verschoben"
 date: 2015-03-16 12:55:00
 categories: testbetrieb freifunkmuc
+description: "Größeres Upgrade des Freifunk-München Netzes verschoben!"
 ---
 
 **Größeres Upgrade des Freifunk-München Netzes verschoben!**
@@ -21,4 +22,4 @@ Für Knotenbeteiber und technisch weitergehend Interessierte kann auch unser [De
 [irc]: https://webirc.darkfasel.net/#freifunk
 [irc-dev]: https://webirc.darkfasel.net/#freifunk-dev
 [treffen]: http://freifunkmuc.github.io/mitmachen/
-[sz-artikel]: http://www.sueddeutsche.de/muenchen/hotspots-funkstille-in-muenchen-1.2394507#
+[sz-artikel]: https://www.sueddeutsche.de/muenchen/hotspots-funkstille-in-muenchen-1.2394507

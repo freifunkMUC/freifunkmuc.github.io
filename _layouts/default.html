@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 | default: 'de' }}" class="no-js">
+<html lang="{{ page.lang | default: site.locale | slice: 0,2 | default: 'de' }}" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
@@ -7,32 +7,27 @@
 
   <body class="layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}">
     {% include_cached skip-links.html %}
+
     {% if page.translations %}
       {% include language-switcher.html %}
     {% endif %}
-    {% include_cached masthead.html %}
 
-    <!-- Main Content Area with proper ARIA landmarks -->
-    <main id="main" role="main" aria-label="Hauptinhalt">
-      <div class="initial-content">
-        {{ content }}
-      </div>
-    </main>
+    {% include masthead.html %}
 
-    {% if site.search == true %}
-      <div class="search-content">
-        {% include_cached search/search_form.html %}
-      </div>
-    {% endif %}
-
-    <div id="footer" class="page__footer">
-      <footer role="contentinfo">
-        {% include footer/custom.html %}
-        {% include_cached footer.html %}
-      </footer>
+    {%- comment -%}
+      The content layouts (single, archive) emit their own `<div id="main">`,
+      so this wrapper must not repeat the id or the main landmark — two
+      elements with role="main" is both invalid and confusing to a screen
+      reader, which is what the previous version of this file produced.
+    {%- endcomment -%}
+    <div class="initial-content">
+      {{ content }}
     </div>
 
-    {% include scripts.html %}
+    <footer class="ff-footer" id="ff-footer">
+      {% include ff-footer.html %}
+    </footer>
 
+    {% include analytics.html %}
   </body>
 </html>

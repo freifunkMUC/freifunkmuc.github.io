@@ -3,6 +3,7 @@ layout: posts
 title: "Reboot der Freifunk Augsburg Community!"
 date: 2021-10-22 09:00:00
 categories: freifunkmuc
+description: "Eine große Neuerung bahnt sich schon seit einiger Zeit an. Die Augsburger unter Euch haben es vielleicht schon mitbekommen: Wir planen einen Neustart der…"
 ---
 
 Eine große Neuerung bahnt sich schon seit einiger Zeit an. Die Augsburger unter Euch haben es vielleicht schon mitbekommen: Wir planen einen Neustart der Augsburger Freifunk-Community!

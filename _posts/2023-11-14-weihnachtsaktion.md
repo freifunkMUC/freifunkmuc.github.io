@@ -3,6 +3,7 @@ layout: posts
 title: "Freifunk München - Weihnachtsaktion"
 date: 2023-11-14 10:00:00
 categories: freifunkmuc
+description: "🌟 Liebe Freifunk-Community, es ist wieder soweit - unsere Community-Aktion startet! 🌟"
 ---
 
 🌟 Liebe Freifunk-Community, es ist wieder soweit - unsere Community-Aktion startet! 🌟

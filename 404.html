@@ -1,25 +1,26 @@
 ---
-layout: default
+layout: single
+title: "Seite nicht gefunden"
+permalink: /404.html
 sitemap: false
+classes: wide
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
+<p class="ff-lede">
+  Diese Seite gibt es nicht (mehr). Vielleicht hilft einer dieser Wege weiter:
+</p>
 
-<div class="container">
-  <h1>404</h1>
+<ul class="ff-linklist">
+  <li><a href="{{ '/' | relative_url }}"><i class="fas fa-house" aria-hidden="true"></i> Startseite</a></li>
+  <li><a href="{{ '/mitmachen/' | relative_url }}"><i class="fas fa-broadcast-tower" aria-hidden="true"></i> Mitmachen: Knoten aufstellen</a></li>
+  <li><a href="{{ '/dienste/' | relative_url }}"><i class="fas fa-server" aria-hidden="true"></i> Unsere Dienste</a></li>
+  <li><a href="{{ '/archiv/' | relative_url }}"><i class="fas fa-newspaper" aria-hidden="true"></i> Alle Neuigkeiten</a></li>
+  <li><a href="https://ffmuc.net/wiki" rel="noopener"><i class="fas fa-book" aria-hidden="true"></i> Wiki und Anleitungen</a></li>
+  <li><a href="{{ '/kontakt/' | relative_url }}"><i class="fas fa-envelope" aria-hidden="true"></i> Kontakt</a></li>
+</ul>
 
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
-</div>
+<p>
+  Ein Link auf unserer Seite ist kaputt? Sag uns bitte Bescheid, im
+  <a href="https://chat.ffmuc.net" rel="noopener">Chat</a> oder per Mail an
+  <a href="mailto:hilfe@ffmuc.net">hilfe@ffmuc.net</a>.
+</p>

@@ -3,6 +3,7 @@ layout: posts
 title: "Besucht uns auf dem Corso Leopold am 01.-02.06.2024"
 date: 2024-05-25 19:00:00
 categories: events
+description: "Auch dieses Mal wird Freifunk München auf dem Corso Leopold am 01. und 02. Juni mit einem Stand vertreten sein! An diesen beiden Tagen laden wir euch…"
 ---
 
 Auch dieses Mal wird Freifunk München auf dem Corso Leopold am 01. und 02. Juni mit einem Stand vertreten sein! An diesen beiden Tagen laden wir euch herzlich ein, uns zu besuchen und mit uns auszutauschen.
