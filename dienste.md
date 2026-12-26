@@ -64,7 +64,6 @@ Raum öffnen, Link teilen, fertig.
 
 - **Knotenkarte:** alle aktiven Knoten auf [map.ffmuc.net](https://map.ffmuc.net/)
 - **Föderierte Knotenkarte:** Freifunk-Communities auf einer gemeinsamen Karte unter [federated-map.ffmuc.net](https://federated-map.ffmuc.net/)
-- **Parker-Testkarte:** Knoten mit der Firmware Parker unter [map-parker.ffmuc.net](https://map-parker.ffmuc.net/)
 - **Firmware:** freifunk-fähige Router-Software unter [firmware.ffmuc.net](https://firmware.ffmuc.net)
 - **Wiki:** Anleitungen und Hintergrund unter [ffmuc.net/wiki](https://ffmuc.net/wiki/)
 
@@ -85,6 +84,14 @@ Raum öffnen, Link teilen, fertig.
 - **Speedtest:** [speed.ffmuc.net](https://speed.ffmuc.net) · OOKLA-Server-ID `69406`
 - **Tickets / Hilfe:** [tickets.ffmuc.net](https://tickets.ffmuc.net)
 - **Richtfunk-Webcam:** [silo.ffmuc.net](https://silo.ffmuc.net)
+
+## Für Mitglieder
+
+Eine Mitgliedschaft bedeutet nicht automatisch, dass du Zugang zu diesen Diensten bekommst. Außerdem können wir die Dienste jederzeit ändern, einschränken oder einstellen.
+
+- **VPN:** [vpn.ffmuc.net](https://vpn.ffmuc.net/)
+- **Passwort-Manager:** [vault.ffmuc.net](https://vault.ffmuc.net/)
+- **Virtuelle Maschinen:** [vms.ffmuc.net](https://vms.ffmuc.net/)
 
 ## Unterstützen
 
