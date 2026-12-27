@@ -162,12 +162,7 @@
   color: var(--ff-text-muted);
 }
 
-[class^="btn--"][class*="facebook"],
-[class^="btn--"][class*="linkedin"],
-[class^="btn--"][class*="bluesky"],
-[class^="btn--"][class*="twitter"],
-.btn--x,
-.btn--mastodon {
+.page__share .btn {
   margin: 0 var(--ff-space-2) var(--ff-space-2) 0;
   background: var(--ff-bg-subtle);
   border-color: var(--ff-border-ui);

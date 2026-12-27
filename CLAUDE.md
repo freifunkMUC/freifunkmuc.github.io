@@ -129,11 +129,18 @@ Reflect more than mesh Wi‑Fi: free network, DNS (`dns-setup.ffmuc.net`, listed
 
 ## Layout width
 
-Content pages should use `classes: wide`. Prose gets a reading measure
-automatically, but **only when it has no class**: `.page__content > :is(p, ul,
-…):not([class])`. Anything with a class is treated as a component that sets its
-own width. If a grid of yours is being squeezed into a narrow column, that rule
-is why.
+Posts and content pages are one centred column, `--ff-column` in
+`_tokens.scss`. Text, headings, tables and boxes all fill it and share both
+edges. Do not cap prose at a narrower `max-width` inside it: that is how
+paragraphs once ended up in the left half of a 1268px page while the tables and
+translated posts ran the full width.
+
+The homepage and the taxonomy archives use `--ff-shell-wide`. `classes: wide`
+only affects the archives now; on a content page it does nothing.
+
+Links between posts say „Älterer Beitrag“ and „Neuerer Beitrag“
+(`_includes/post-nav.html`). Not „Vorherige“/„Nächste“: readers took those for
+swapped.
 
 ## Local dev
 

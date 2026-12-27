@@ -337,6 +337,11 @@ a.ff-card {
   @include ff-surface;
   overflow: hidden;
 
+  // The grid gap spaces these; the prose margin on <figure> would add to it.
+  .page__content & {
+    margin: 0;
+  }
+
   > figcaption {
     padding: var(--ff-space-3) var(--ff-space-4) var(--ff-space-4);
   }

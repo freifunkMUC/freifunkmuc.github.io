@@ -1,0 +1,24 @@
+{%- comment -%}
+  Links to the neighbouring posts.
+
+  "Vorherige" and "Nächste" are ambiguous: on the old homepage "Nächste" led to
+  older posts, below a post it led to newer ones, and readers took the buttons
+  for swapped. So the label says older or newer. Jekyll's `page.previous` is
+  the older post.
+{%- endcomment -%}
+{%- if page.previous or page.next -%}
+<nav class="ff-postnav" aria-label="Weitere Beiträge">
+  {%- if page.previous %}
+    <a class="ff-postnav__link" href="{{ page.previous.url | relative_url }}" rel="prev">
+      <span class="ff-postnav__label">Älterer Beitrag<span class="visually-hidden">: </span></span>
+      {{ page.previous.title | markdownify | strip_html | strip }}
+    </a>
+  {%- endif %}
+  {%- if page.next %}
+    <a class="ff-postnav__link ff-postnav__link--newer" href="{{ page.next.url | relative_url }}" rel="next">
+      <span class="ff-postnav__label">Neuerer Beitrag<span class="visually-hidden">: </span></span>
+      {{ page.next.title | markdownify | strip_html | strip }}
+    </a>
+  {%- endif %}
+</nav>
+{%- endif -%}

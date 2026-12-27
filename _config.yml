@@ -65,6 +65,7 @@ incremental: false
 permalink: pretty
 timezone: Europe/Berlin
 words_per_minute: 200
+date_format: "%d.%m.%Y"
 
 include:
   - .htaccess

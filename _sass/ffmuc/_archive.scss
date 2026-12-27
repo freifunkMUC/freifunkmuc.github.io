@@ -198,8 +198,6 @@ a.translation-lang-inline {
 .page__related {
   margin-top: var(--ff-space-7);
   padding-top: var(--ff-space-5);
-  border-top: 1px solid var(--ff-border);
-  max-width: none;
 }
 
 .page__related-title {
@@ -212,9 +210,12 @@ a.translation-lang-inline {
   @include ff-grid(16rem, var(--ff-space-4));
 }
 
+// The card is the `.archive__item` inside; the wrapper only holds the grid cell.
 .grid__item {
-  @include ff-surface;
-  padding: var(--ff-space-4);
+  .archive__item {
+    height: 100%;
+    padding: var(--ff-space-4);
+  }
 
   .archive__item-title {
     font-size: 1.02rem;
@@ -226,6 +227,40 @@ a.translation-lang-inline {
 }
 
 // --- Post navigation ------------------------------------------------------
-.pagination--pager + .pagination--pager {
-  margin: 0;
+// Older on the left, newer on the right, each with the title it leads to.
+.ff-postnav {
+  display: grid;
+  gap: var(--ff-space-3);
+  margin-top: var(--ff-space-6);
+
+  @media (min-width: 40em) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.ff-postnav__link {
+  padding: var(--ff-space-3) var(--ff-space-4);
+  border: 1px solid var(--ff-border-ui);
+  border-radius: var(--ff-radius);
+  color: var(--ff-link);
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    background: var(--ff-bg-tint);
+    text-decoration: underline;
+  }
+}
+
+.ff-postnav__link--newer {
+  @media (min-width: 40em) {
+    grid-column: 2;
+    text-align: right;
+  }
+}
+
+.ff-postnav__label {
+  display: block;
+  color: var(--ff-text-muted);
+  font-size: 0.9rem;
 }

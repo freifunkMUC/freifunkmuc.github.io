@@ -339,7 +339,7 @@ pre {
 }
 
 .page__lead {
-  margin-top: var(--ff-space-3);
+  margin-block: var(--ff-space-3) var(--ff-space-5);
   font-size: 1.1rem;
   line-height: 1.5;
 }
@@ -365,6 +365,11 @@ pre {
 
 .page__meta-sep {
   display: none;
+}
+
+.page__meta-label {
+  margin-bottom: var(--ff-space-3);
+  font-size: 1rem;
 }
 
 footer.page__meta {

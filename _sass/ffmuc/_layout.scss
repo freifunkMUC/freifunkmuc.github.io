@@ -1,10 +1,9 @@
 // ==========================================================================
 //  Page shell
 //
-//  One container, one measure. Prose is capped at a readable line length;
-//  anything that genuinely needs width (tables, card grids, the logo wall)
-//  opts out explicitly instead of the whole page being widened with
-//  `!important` the way the old stylesheet did.
+//  Posts and content pages are one centred column. Text, headings, tables
+//  and boxes all fill it, so they share both edges. The homepage lays out its
+//  own sections and gets the wide shell instead.
 // ==========================================================================
 
 .ff-shell,
@@ -44,21 +43,24 @@
   width: 100%;
 }
 
-.page__inner-wrap {
+.page__inner-wrap,
+.page__related {
   width: 100%;
-  max-width: var(--ff-shell);
+  max-width: calc(var(--ff-column) + 2 * var(--ff-gutter));
   margin-inline: auto;
   padding-inline: var(--ff-gutter);
+}
+
+.page__inner-wrap {
   padding-block: var(--ff-space-5) var(--ff-space-7);
+}
+
+.layout--home .page__inner-wrap {
+  max-width: var(--ff-shell-wide);
 
   @media (min-width: 48em) {
     padding-inline: var(--ff-space-6);
   }
-}
-
-.wide .page__inner-wrap,
-.layout--home .page__inner-wrap {
-  max-width: var(--ff-shell-wide);
 }
 
 // The archive layout has no inner wrap of its own.
@@ -76,25 +78,6 @@
 .layout--home .archive,
 .wide .archive {
   max-width: var(--ff-shell-wide);
-}
-
-// --- Measure --------------------------------------------------------------
-// Readable prose, without boxing in layout components.
-//
-// `:not([class])` is what separates the two: text written in markdown carries
-// no class and gets the measure, while anything with a class is a component
-// that manages its own width. Listing the elements alone was not enough — a
-// `.page__content > ul` selector outranks a `.ff-asset-grid { max-width: none }`
-// on specificity, so the press kit's logo grid was being squeezed into a
-// reading column.
-.page__content {
-  > :is(p, ul, ol, dl, blockquote, h2, h3, h4, h5, h6):not([class]) {
-    max-width: var(--ff-measure);
-  }
-
-  > h1:not([class]) {
-    max-width: 24ch;
-  }
 }
 
 // --- Utilities ------------------------------------------------------------
@@ -128,6 +111,11 @@
 .ff-section__intro {
   color: var(--ff-text-muted);
   max-width: var(--ff-measure);
+}
+
+// On a content page the column is the measure already.
+.layout--single .ff-section__intro {
+  max-width: none;
 }
 
 .ff-lede {

@@ -100,8 +100,9 @@
 
   // --- measure / widths -------------------------------------------------
   --ff-measure: 68ch; // comfortable reading length for prose
-  --ff-shell: 1200px; // default page shell
-  --ff-shell-wide: 1340px; // `classes: wide` pages (tables need room)
+  --ff-column: 42rem; // the one text column of posts and content pages
+  --ff-shell: 1200px; // masthead, footer
+  --ff-shell-wide: 1340px; // homepage and the taxonomy archives
   --ff-gutter: var(--ff-space-4);
 
   // --- motion -----------------------------------------------------------

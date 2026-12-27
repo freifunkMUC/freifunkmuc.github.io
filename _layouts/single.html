@@ -90,6 +90,10 @@ layout: default
       {%- endif %}
 
       {%- if page.share %}{% include social-share.html locale=locale %}{% endif %}
+
+      {%- if page.collection == "posts" %}
+        {% include post-nav.html %}
+      {%- endif %}
     </div>
   </article>
 
