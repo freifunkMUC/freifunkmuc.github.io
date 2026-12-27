@@ -1,6 +1,6 @@
 ---
 layout: posts
-title: "Jahresrückblick 2026: Ein Jahr Innovation und Fortschritt"
+title: "Jahresrückblick 2026"
 date: 2026-12-31 14:00:00 +0100
 categories: freifunk community
 translations: [en, fr, es, ua]
@@ -8,9 +8,11 @@ translations: [en, fr, es, ua]
 
 <section data-lang="de" class="language-content active" markdown="1">
 
-# Freifunk München 2026: Ein Jahr Innovation und Fortschritt
+# Freifunk München - Jahresrückblick 2026
 
-2026 war für Freifunk München ein Jahr des Aufbruchs. Wir haben ein neues Netzdesign gebaut, unsere Dienste stark erweitert und uns klar für digitale Grundrechte eingesetzt. Alles ehrenamtlich und durch Spenden finanziert.
+Liebe Freifunkerinnen und Freifunker,
+
+dieses Jahr fing mit hängengebliebenen Routern an und endet damit, dass die meisten unserer Knoten auf einer neuen Technik laufen. Dazwischen gab es einiges an Meet und DNS zu tun, zwei Stellungnahmen und ein paar Spielereien mit Pings. All das passiert ehrenamtlich und wird durch Spenden und Mitgliedsbeiträge bezahlt.
 
 <div class="support-banner">
   <h3 class="support-banner__title">❤️ Unterstütze freies Netz und freie Dienste!</h3>
@@ -21,139 +23,80 @@ translations: [en, fr, es, ua]
   </div>
 </div>
 
-**Die Highlights in Kürze:**
+## Das Update, das hängen blieb
 
-- **Firmware:** Update-Hänger vom Januar gefunden und behoben, der Fix ist im offiziellen Linux-Kernel
-- **Parker:** ein neues, IPv6-basiertes Netzdesign. Ende Dezember laufen fast 90 % unserer Knoten damit
-- **Meet:** Live-Untertitel, Zuschauermodus, reservierte Räume ohne Konto und eine neue Desktop-App
-- **DNS:** automatisch verschlüsselt, bei European Alternatives gelistet und nativ in CachyOS
-- **Neue Werkzeuge:** föderierte Freifunk-Karte, DNS-Einrichtungshilfe und IP Lookup
-- **Sicherheit:** Website und Firmware sind besser gegen Manipulation geschützt
-- **Pixelpings:** unsere Ping-Leinwand ist eine Kunstinstallation auf dem 40C3
-- **Politik:** Stellungnahmen gegen IP-Adressspeicherung und Chatkontrolle
+Im Januar haben wir eine neue Firmware verteilt, also das Betriebssystem auf den Freifunk-Routern. Ungefähr jeder zehnte Knoten [kam davon nicht zurück]({% post_url 2026-01-06-auffaelligkeiten-stable-firmware-rollout %}). Viele von euch haben Logs geschickt und mitgesucht, und am Ende war es ein Fehler in batman-adv, der Software, mit der sich die Router per Funk untereinander vernetzen.
 
----
+Die Korrektur ist inzwischen im offiziellen Linux-Kernel. Damit war die Sache aber noch nicht erledigt, denn beim Update läuft ja noch die alte Firmware mit dem Fehler. Deshalb haben wir vor dem Rollout im August eine [Anleitung zum Update von Hand]({% post_url 2026-07-02-firmware-update-haenger-vermeiden %}) veröffentlicht. Danke an alle, die getestet und Fehler gemeldet haben.
 
-## Firmware: Probleme gefunden und behoben
+## Parker
 
-- **Januar:** Beim Stable-Rollout blieben rund 10 % der Knoten beim Update hängen. Mit [Logs aus der Community]({% post_url 2026-01-06-auffaelligkeiten-stable-firmware-rollout %}) fanden wir die Ursache: einen Fehler in batman-adv.
-- Der Fix ist jetzt **im offiziellen Linux-Kernel**. Die Firmware v2025.12.3 enthält ihn. Wir haben dazu eine [Anleitung für ein sicheres manuelles Update]({% post_url 2026-07-02-firmware-update-haenger-vermeiden %}) veröffentlicht.
+Die meiste Arbeit steckte in Parker. Die Idee ist alt: Schon 2021 haben wir über ein geroutetes Netz nachgedacht und erfahren, dass Freifunk Braunschweig genau so etwas bereits baut. Bisher hängen bei uns viele Knoten in einem großen gemeinsamen Netz, und jeder bekommt das Hintergrundrauschen aller anderen mit. Mit Parker hat jeder Knoten sein eigenes kleines Netz mit eigenen IPv6-Adressen. Ältere Geräte, die nur das alte Internetprotokoll IPv4 können, funktionieren trotzdem.
 
-Danke an alle, die Logs geschickt, getestet und Fehler gemeldet haben!
+Am 18. November kam [die erste experimentelle Version]({% post_url 2026-11-18-parker-experimentelle-tests %}), und dann ging es sehr schnell. Nach ein paar Tagen waren [die großen Fehler behoben]({% post_url 2026-11-21-parker-stabiler %}). Am selben Wochenende sprangen Knoten in Wien ständig zwischen zwei Servern hin und her, was wir abstellen mussten. Im Labor hielt [ein einzelner Knoten etwa 4000 Geräte aus]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). Ende November [wurde der Testkreis größer]({% post_url 2026-11-29-parker-testkreis-waechst %}), und München hat seinen alten WLAN-Namen `muenchen.freifunk.net` wieder. Zehn Tage nach der ersten Testversion war Parker reif für ein Release.
 
----
+Danach haben uns viele gefragt, [warum ihr Handy nur noch eine IPv6-Adresse anzeigt]({% post_url 2026-12-02-parker-einfach-erklaert %}) (kurz: das ist richtig so). Beim [Umzug der ersten 1000 Knoten]({% post_url 2026-12-05-parker-migration-jool-bug %}) stellte sich heraus, dass manche VPN-Verbindungen hängen. Schuld war ein Fehler in Jool, einer Software, die auf unseren Servern zwischen IPv4 und IPv6 übersetzt. Wir haben ihn korrigiert und die Korrektur an das Projekt geschickt.
 
-## Das Netz: Parker, die nächste Generation
+Seit dem 12. Dezember ist Parker die normale, stabile Firmware. Kurz vor dem Jahresende laufen rund 1400 Knoten damit, fast 90 % aller Gluon-Knoten, die online sind. Parker nutzen auch Donau-Ries, Wertingen, Dillingen und Bachtal. Die Technik kommt aus Braunschweig, und was wir daran verbessert haben, geht nach und nach an die Gluon-Community zurück. Ein Teil ist schon übernommen, anderes wartet noch auf Review. Danke auch an Lukas Stockner, dank dessen Korrektur IPv4 unter Parker auch auf PowerPC-Routern funktioniert, und an alle, die ein Testrelease nach dem anderen installiert haben.
 
-Unser größtes Projekt 2026 ist **Parker**. Die Technik kommt von Freifunk Braunschweig. Wir haben sie gemeinsam weiterentwickelt.
+## Meet
 
-Heute bilden alle Knoten ein großes gemeinsames Netz. Jeder Knoten hört den Hintergrundverkehr aller anderen. Mit Parker bekommt **jeder Knoten sein eigenes kleines Netz** mit eigenen IPv6-Adressen. Das Netz wird stabiler und kann weiter wachsen.
+[meet.ffmuc.net](https://meet.ffmuc.net) kann jetzt [mitschreiben und große Runden verkraften]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}). Die Live-Untertitel entstehen auf unseren eigenen Servern, es geht kein Ton an fremde Dienste. Ab 50 Personen kommen weitere als Zuschauer dazu, so sind auch Veranstaltungen mit Hunderten möglich.
 
-- **November:** [erste experimentelle Firmware]({% post_url 2026-11-18-parker-experimentelle-tests %}) und Aufruf an Tester
-- Wenige Tage später: [die großen Fehler sind behoben]({% post_url 2026-11-21-parker-stabiler %}), erste große Installationen laufen
-- [Kurs auf Stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}): zwei Standorte (München und Wien) mit automatischem Umschalten, IPv4 über IPv6, verschlüsseltes WLAN (OWE), bis zu 1021 Clients pro Knoten und ein **Event-Modus** für große Veranstaltungen
-- Im Labor: **etwa 4000 Clients auf einem Knoten**, kein Client ging verloren
-- Ende November: [der Testkreis wächst]({% post_url 2026-11-29-parker-testkreis-waechst %}). Erste Knoten bekommen Parker automatisch, München bekommt seine alte SSID `muenchen.freifunk.net` zurück
-- **Dezember:** [Parker einfach erklärt]({% post_url 2026-12-02-parker-einfach-erklaert %}): warum Handys oft nur IPv6 zeigen und IPv4 trotzdem funktioniert
-- [1000 Knoten mit Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}). Dabei haben wir einen **Fehler in Jool** gefunden, der Software für NAT64 auf unseren Gateways. Unsere Korrektur haben wir an das Projekt geschickt. Auch andere Communities nutzen Parker jetzt, zum Beispiel Donau-Ries, Wertingen, Dillingen und Bachtal.
-- **12. Dezember:** Parker ist die Standard-Firmware im Stable-Zweig
-- **Ende Dezember:** Fast geschafft! **Rund 1400 Knoten** laufen mit Parker, das sind fast **90 % aller Gluon-Knoten** online
+Lange gewünscht waren [reservierte Räume]({% post_url 2026-10-17-meet-zuschauer-raeume %}). Die gibt es jetzt unter [meet.ffmuc.net/reserve](https://meet.ffmuc.net/reserve/), mit eigenen Links für Moderation, Sprecher und Zuschauer und weiterhin ohne Konto und ohne E-Mail-Adresse. Sie sind auch in der [Desktop-App]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}) und [auf der Startseite]({% post_url 2026-11-14-meet-reservierte-raeume-startseite %}) angekommen. Wer neu ist, findet eine [Anleitung](https://ffmuc.net/wiki/knb:meet) in sechs Sprachen.
 
----
+Im März mussten wir [das Einbetten von Meet in fremde Webseiten einschränken]({% post_url 2026-03-19-iframe-embedding-einschraenkungen %}), weil dort unsere Logos und Spendenlinks entfernt wurden. Befreundete Projekte schalten wir gerne frei.
 
-## Meet: Videokonferenzen ohne Konto
+## DNS
 
-[meet.ffmuc.net](https://meet.ffmuc.net) hat 2026 so viele neue Funktionen bekommen wie nie zuvor:
+DNS ist das Telefonbuch des Internets, und unseres darf jede und jeder benutzen, ohne Anmeldung und ohne Filter. Seit Januar können Geräte [selbst herausfinden, dass wir auch verschlüsselt antworten]({% post_url 2026-01-09-rfc9462-rfc9463-support %}), und seit November [stehen unsere IP-Adressen im Zertifikat]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}), sodass viele ohne jede Einstellung umschalten.
 
-- **[Live-Untertitel]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %})**: Die Spracherkennung läuft auf unseren eigenen Servern. Keine Audiodaten gehen an externe Dienste.
-- **Zuschauermodus**: Meetings mit Hunderten Teilnehmenden sind jetzt möglich.
-- **[Reservierte Räume]({% post_url 2026-10-17-meet-zuschauer-raeume %})** unter [meet.ffmuc.net/reserve](https://meet.ffmuc.net/reserve/): eigener Raum mit Moderation, Sprecher- und Zuschauerlinks. **Ohne Konto, ohne E-Mail-Adresse.**
-- **[Desktop-App v2026.10.100]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %})** für Windows, macOS und Linux: neues Design, Dark Mode und „Meine Räume“
-- **[Reservierte Räume auf der Startseite]({% post_url 2026-11-14-meet-reservierte-raeume-startseite %})**, schärfere Bildschirmfreigabe und stabilere Verbindungen
-- Neue, einsteigerfreundliche [Meet-Anleitung](https://ffmuc.net/wiki/knb:meet) in sechs Sprachen
+Außerdem wurden wir bei [European Alternatives gelistet]({% post_url 2026-01-13-european-alternatives-listing %}), haben eine [Einrichtungshilfe und eine Seite, die eure IP-Adresse anzeigt]({% post_url 2026-02-16-dns-setup-guide-und-ip-lookup %}), gebaut und sind in der Linux-Distribution [CachyOS direkt auswählbar]({% post_url 2026-03-09-ffmuc-dns-nativ-in-cachyos %}).
 
----
+Am Abend des 5. Mai waren wegen einer [Störung bei der DENIC]({% post_url 2026-05-05-denic-dnssec-stoerung %}) viele `.de`-Seiten nicht erreichbar. Wir haben die Signaturprüfung für `.de` vorübergehend ausgesetzt, damit sie bei uns erreichbar bleiben, und sie [nach dem Ende der Störung wieder eingeschaltet]({% post_url 2026-05-06-denic-dnssec-stoerung-behoben %}).
 
-## DNS: Privat und automatisch verschlüsselt
+Und wir haben unsere Meinung geändert. Im Januar hatten wir [angekündigt, DNSCrypt abzuschalten]({% post_url 2026-01-03-dnscrypt-abschaltung %}), weil wir die Fehlermeldungen nicht in den Griff bekamen. Inzwischen ist die Ursache gefunden, [DNSCrypt bleibt]({% post_url 2026-12-10-dnscrypt-bleibt-dns64 %}), und für reine IPv6-Netze gibt es zusätzlich `dns64.ffmuc.net`.
 
-Unsere öffentlichen DNS-Resolver stehen in der EU, loggen keine personenbezogenen Daten und blockieren keine Inhalte.
+## Neues aus der Werkstatt
 
-- **Januar:** Support für [RFC 9462 und RFC 9463]({% post_url 2026-01-09-rfc9462-rfc9463-support %}). Geräte finden unsere verschlüsselten Protokolle jetzt selbst.
-- **Januar:** [Listung bei European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %})
-- **Februar:** [dns-setup.ffmuc.net]({% post_url 2026-02-16-dns-setup-guide-und-ip-lookup %}): Einrichtung in wenigen Minuten, für Handy, Laptop und Router
-- **März:** FFMUC DNS ist [nativ in CachyOS]({% post_url 2026-03-09-ffmuc-dns-nativ-in-cachyos %}) wählbar.
-- **Mai:** Bei der [DENIC-DNSSEC-Störung]({% post_url 2026-05-05-denic-dnssec-stoerung %}) blieben `.de`-Domains über unsere Resolver erreichbar. Nach der Störung war die volle Validierung [sofort wieder aktiv]({% post_url 2026-05-06-denic-dnssec-stoerung-behoben %}).
-- **November:** [Neues Zertifikat mit IP-Adressen]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}). Viele Geräte schalten jetzt **ohne Einstellung** auf verschlüsseltes DNS um.
-- **Dezember:** [DNSCrypt bleibt]({% post_url 2026-12-10-dnscrypt-bleibt-dns64 %}), der Fehler mit den Timeouts ist behoben. Neu ist **DNS64** unter `dns64.ffmuc.net` für IPv6-only-Netze.
+- Die [föderierte Freifunk-Karte]({% post_url 2026-02-24-neue-federated-knotenkarte %}) zeigt unter [federated-map.ffmuc.net](https://federated-map.ffmuc.net/) die Communities auf einer gemeinsamen Karte.
+- Der [Knotenalarm](https://knotenalarm.ffmuc.net) sagt euch per E-Mail, Messenger oder Webhook Bescheid, wenn euer Knoten offline ist. Er funktioniert auch für viele andere Communities.
+- [wg-access-server](https://github.com/freifunkMUC/wg-access-server), eine VPN-Verwaltung, die wir seit 2019 pflegen, hat Version 1.0 erreicht und später unter anderem Zwei-Faktor-Anmeldung und Passkeys bekommen.
+- Ganz frisch ist [firmware-signer](https://github.com/freifunkMUC/firmware-signer). Damit können Gluon-Communities ihre Firmware unterschreiben, ohne dass der private Schlüssel das eigene Gerät verlässt.
 
----
+Einiges von unserer Arbeit landet auch bei anderen: Verschlüsseltes DNS im Einrichtungswerkzeug von CachyOS, eine Korrektur in der DNS-Software dnsdist und Unterstützung für weitere Router in OpenWrt und Gluon.
 
-## Neue Werkzeuge und Open Source
+Unsere Website und die Karte werden seit Dezember als signiertes Paket direkt aus GitHub ausgeliefert. Und als im Oktober mit „PHP2Shell“ eine kritische Lücke in PHP angekündigt war, haben wir [unsere PHP-Dienste vorsorglich abgeschaltet]({% post_url 2026-10-21-php2shell-dienste-offline %}), darunter Wiki und Cloud, bis Updates da waren.
 
-- **[Föderierte Freifunk-Karte]({% post_url 2026-02-24-neue-federated-knotenkarte %})** unter [federated-map.ffmuc.net](https://federated-map.ffmuc.net/): alle Freifunk-Communities auf einer Karte, mit Live-Daten
-- **[IP Lookup]({% post_url 2026-02-16-dns-setup-guide-und-ip-lookup %})** unter [ip.ffmuc.net](https://ip.ffmuc.net): eigene IP-Adresse anzeigen, ohne Tracking
-- Neue Open-Source-Projekte auf [GitHub](https://github.com/freifunkMUC), zum Beispiel [freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) und [uradvd](https://github.com/freifunkMUC/uradvd)
-- **Advent:** [zwei Weihnachtsspiele per IPv6-Ping]({% post_url 2026-12-09-ipv6-weihnachtsspiele %}): Schnee auf der Webcam mit [Schneepings](https://christmas.ffmuc.net) und ein gemeinsames [Weihnachts-Puzzle](https://puzzle.ffmuc.net)
+## Pings, die Bilder malen
 
----
+Zum Advent haben wir [zwei Spiele gebaut, die man per IPv6-Ping steuert]({% post_url 2026-12-09-ipv6-weihnachtsspiele %}). Bei den [Schneepings](https://christmas.ffmuc.net) schneit es auf dem Bild einer Webcam, und beim [Weihnachts-Puzzle](https://puzzle.ffmuc.net) wird gemeinsam geschoben.
 
-## Pixelpings auf dem 40C3
-
-Auf [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/) malen alle gemeinsam auf einer Leinwand mit 2560 × 1440 Pixeln. **Jeder IPv6-Ping setzt einen Pixel.** Die Position und die Farbe stehen in der Zieladresse. Du brauchst kein Konto und keine spezielle Software.
-
-- Pro Tag kommen **Milliarden Pings** aus der ganzen Welt.
-- Auf dem **40. Chaos Communication Congress (40C3)** in Hamburg ist Pixelpings eine Kunstinstallation. Die Leinwand läuft auch auf den Bildschirmen des Congress.
-
-Probier es aus:
+Die große Variante davon ist [Pixelpings](https://pixelpings.ffmuc.net/), eine Leinwand mit 2560 × 1440 Pixeln, die wir als Kunstinstallation zum 40. Chaos Communication Congress (40C3) in Hamburg mitgebracht haben. Jeder Ping setzt einen Pixel, Position und Farbe stehen in der Zieladresse. Allein am ersten Congresstag waren es bis zum frühen Abend über 40 Milliarden Pixel. Zum Ausprobieren:
 
 ```
 ping -6 -c 1 2001:678:ed0:1225:1280:720:ff00:0000
 ```
 
----
+## Politik
 
-## Sicherheit und Fairness
+Wir haben uns zweimal zu Wort gemeldet. Im Februar zum [Entwurf für eine Speicherpflicht von IP-Adressen]({% post_url 2026-02-11-stellungnahme-referentenentwurf-ip-adressspeicherung %}), die ein offenes, ehrenamtliches Netz nicht leisten kann, und im Juli [gegen die Chatkontrolle]({% post_url 2026-07-12-stellungnahme-chatkontrolle %}), also das Durchsuchen privater Nachrichten ohne Verdacht.
 
-- **März:** Dritte haben Meet in fremde Webseiten eingebettet und dabei Logos und Spendenlinks entfernt. Wir haben das [Iframe-Embedding eingeschränkt]({% post_url 2026-03-19-iframe-embedding-einschraenkungen %}). Für befreundete Projekte schalten wir es gerne frei.
-- **Oktober:** Bei der kritischen PHP-Lücke „PHP2Shell“ haben wir [alle PHP-Dienste vorsorglich offline genommen]({% post_url 2026-10-21-php2shell-dienste-offline %}), bis Patches da waren. Das Netz und alle anderen Dienste liefen normal weiter.
-- **Dezember:** Neue Sicherheitskette für Website und Firmware:
-  - Die Website und die Karte kommen jetzt als **signierter Build** (Build-Attestation) direkt aus GitHub. Die Server installieren nur Builds aus `main`. Der SSH-Schlüssel für das Deployment ist weg.
-  - Neues Werkzeug [firmware-signer](https://github.com/freifunkMUC/firmware-signer): Firmware sicher signieren, der private Schlüssel bleibt auf dem eigenen Gerät. Für alle Gluon-Communities.
-  - Ein Alarm meldet sofort, wenn sich Signierer oder Update-Server der Firmware ändern.
-  - Container-Images sind fest gepinnt. Updates übernehmen wir erst nach einer Wartezeit.
+## Unterwegs
 
----
+Im Mai standen wir beim [Augsburger Linux-Infotag]({% post_url 2026-04-22-linux-info-tag-augsburg-26 %}), im [Juni]({% post_url 2026-06-20-corsoleopold %}) und im [September]({% post_url 2026-09-12-corso-leopold %}) auf dem Corso Leopold in München. Im September konnte man dort alte Router mit wenig Speicher gegen neuere Geräte tauschen. Wer lieber zu Hause etwas tun möchte, kann am ersten Sonntag im Monat beim [Digital Independence Day]({% post_url 2026-11-01-digital-independence-day %}) einen Dienst gegen eine freie Alternative tauschen.
 
-## Politisches Engagement
+## 2027
 
-- **Februar:** [Stellungnahme zum Referentenentwurf zur IP-Adressspeicherung]({% post_url 2026-02-11-stellungnahme-referentenentwurf-ip-adressspeicherung %}). Eine dreimonatige Speicherpflicht ist mit offenen, gemeinnützigen Netzen nicht vereinbar.
-- **Juli:** [Stellungnahme zur Chatkontrolle]({% post_url 2026-07-12-stellungnahme-chatkontrolle %}). Wir lehnen das anlasslose Scannen privater Kommunikation ab.
-- **Digital Independence Day:** Jeden ersten Sonntag im Monat zeigen wir, wie [der Wechsel zu freien Diensten]({% post_url 2026-11-01-digital-independence-day %}) gelingt.
+Zuerst sollen die restlichen Knoten auf Parker umziehen, und unsere Änderungen sollen vollständig bei Gluon und Jool ankommen. Dafür und für alles andere brauchen wir euch. Kommt zum Online-Treffen am letzten Mittwoch im Monat um 19:30 Uhr auf [meet.ffmuc.net/ffmuctreffen](https://meet.ffmuc.net/ffmuctreffen) oder in den [Chat](https://chat.ffmuc.net).
 
----
+Unsere Dienste sind kostenlos, aber nicht umsonst.
 
-## Community und Events
+- Spenden: [spende.ffmuc.net](https://spende.ffmuc.net)
+- Mitglied werden: [mitglieder.ffmuc.net](https://mitglieder.ffmuc.net)
+- Mitmachen: [ffmuc.net/mitmachen](https://ffmuc.net/mitmachen/)
 
-- **Mai:** Stand auf dem [22. Augsburger Linux-Infotag]({% post_url 2026-04-22-linux-info-tag-augsburg-26 %})
-- **Juni und September:** zweimal Stand auf dem [Corso Leopold]({% post_url 2026-09-12-corso-leopold %}), mit Tausch alter 4/32-Router gegen Aruba AP-325
-- **Monatliches Online-Treffen** auf [meet.ffmuc.net/ffmuctreffen](https://meet.ffmuc.net/ffmuctreffen) und Austausch im [Chat](https://chat.ffmuc.net)
-- Enge Zusammenarbeit mit anderen Communities, besonders Freifunk Braunschweig bei Parker
-
----
-
-## Ausblick auf 2027
-
-- **Die letzten Knoten auf Parker** bringen und die alte Firmware abschalten
-- Mehr Unterkünfte, Vereine und Events mit freiem WLAN versorgen
-- Meet und DNS weiter ausbauen
-
-**Das alles geht nur mit euch.** Unsere Dienste sind kostenlos, aber nicht umsonst.
-
-- **Spenden:** [spende.ffmuc.net](https://spende.ffmuc.net)
-- **Mitglied werden:** [mitglieder.ffmuc.net](https://mitglieder.ffmuc.net)
-- **Mitmachen:** [ffmuc.net/mitmachen](https://ffmuc.net/mitmachen/)
-
-Danke an alle Knotenbetreiber:innen, Tester:innen, Spender:innen, Mitglieder, Sponsoren und Partner-Communities. Auf ein gutes 2027!
+Danke an alle, die einen Knoten betreiben, testen, spenden, Mitglied sind oder uns anderweitig unterstützen. Wir wünschen euch ein gutes neues Jahr!
 
 <p><a class="btn btn--primary btn--large" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Jetzt spenden</a></p>
 
@@ -161,9 +104,11 @@ Danke an alle Knotenbetreiber:innen, Tester:innen, Spender:innen, Mitglieder, Sp
 
 <section data-lang="en" class="language-content" markdown="1">
 
-# Freifunk Munich 2026: A Year of Innovation and Progress
+# Freifunk Munich - Looking back at 2026
 
-2026 was a year of new beginnings for Freifunk Munich. We built a new network design, greatly extended our services and stood up for digital rights. All of it is run by volunteers and funded by donations.
+Dear Freifunk friends,
+
+this year began with routers getting stuck and ends with most of our nodes running new technology. In between there was plenty to do on Meet and DNS, two public statements and some fun with pings. All of it is volunteer work, paid for by donations and membership fees.
 
 <div class="support-banner">
   <h3 class="support-banner__title">❤️ Support a free network and free services!</h3>
@@ -174,139 +119,80 @@ Danke an alle Knotenbetreiber:innen, Tester:innen, Spender:innen, Mitglieder, Sp
   </div>
 </div>
 
-**Highlights:**
+## The update that got stuck
 
-- **Firmware:** the update hangs from January found and fixed, the fix is in the official Linux kernel
-- **Parker:** a new IPv6-based network design. At the end of December, almost 90 % of our nodes run it
-- **Meet:** live captions, visitor mode, reserved rooms without an account and a new desktop app
-- **DNS:** automatically encrypted, listed on European Alternatives and built into CachyOS
-- **New tools:** federated Freifunk map, DNS setup guide and IP lookup
-- **Security:** the website and the firmware are better protected against tampering
-- **Pixelpings:** our ping canvas is an art installation at 40C3
-- **Policy:** statements against IP address retention and chat control
+In January we rolled out new firmware, which is the operating system on Freifunk routers. About one node in ten [never came back]({% post_url 2026-01-06-auffaelligkeiten-stable-firmware-rollout %}). Many of you sent logs and helped with the search. The culprit was a bug in batman-adv, the software routers use to connect to each other over Wi-Fi.
 
----
+The fix is now part of the official Linux kernel. That did not quite settle it, because the old firmware with the bug is still running while a router updates. So before the August rollout we published [instructions for updating by hand]({% post_url 2026-07-02-firmware-update-haenger-vermeiden %}). Thank you to everyone who tested and reported problems.
 
-## Firmware: problems found and fixed
+## Parker
 
-- **January:** During the stable rollout, about 10 % of nodes hung during the update. With [logs from the community]({% post_url 2026-01-06-auffaelligkeiten-stable-firmware-rollout %}) we found the cause: a bug in batman-adv.
-- The fix is now **in the official Linux kernel**. Firmware v2025.12.3 contains it. We published a [guide for a safe manual update]({% post_url 2026-07-02-firmware-update-haenger-vermeiden %}).
+Most of the work went into Parker. The idea is an old one: back in 2021 we were thinking about a routed network and learned that Freifunk Braunschweig was already building exactly that. Until now many of our nodes have shared one large network, where each of them picks up the background noise of all the others. With Parker every node has its own small network with its own IPv6 addresses. Older devices that only speak IPv4, the previous internet protocol, still work.
 
-Thank you to everyone who sent logs, tested and reported bugs!
+The [first experimental version]({% post_url 2026-11-18-parker-experimentelle-tests %}) came out on 18 November, and things moved fast. A few days later [the big bugs were fixed]({% post_url 2026-11-21-parker-stabiler %}). That same weekend, nodes in Vienna kept jumping back and forth between two servers, which we had to stop. In the lab [a single node handled about 4000 devices]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). At the end of November [we widened the test group]({% post_url 2026-11-29-parker-testkreis-waechst %}), and Munich got its old Wi-Fi name `muenchen.freifunk.net` back. Ten days after the first test version, Parker was ready for a release.
 
----
+After that many people asked us [why their phone only shows an IPv6 address now]({% post_url 2026-12-02-parker-einfach-erklaert %}) (short answer: that is how it should be). While [moving the first 1000 nodes]({% post_url 2026-12-05-parker-migration-jool-bug %}) we noticed that some VPN connections would hang. The cause was a bug in Jool, a program on our servers that translates between IPv4 and IPv6. We fixed it and sent the fix to the project.
 
-## The network: Parker, the next generation
+Parker has been our regular stable firmware since 12 December. Just before the end of the year about 1400 nodes run it, almost 90 % of all Gluon nodes that are online. Donau-Ries, Wertingen, Dillingen and Bachtal use Parker too. The technology comes from Braunschweig, and our improvements are gradually going back to the Gluon community. Some have been accepted, others are still waiting for review. Thanks also to Lukas Stockner, whose fix made IPv4 work with Parker on PowerPC routers too, and to everyone who installed one test release after another.
 
-Our largest project in 2026 is **Parker**. The technology comes from Freifunk Braunschweig. We developed it further together.
+## Meet
 
-Today, all nodes form one large shared network. Each node hears the background traffic of all others. With Parker, **each node gets its own small network** with its own IPv6 addresses. The network becomes more stable and can grow.
+[meet.ffmuc.net](https://meet.ffmuc.net) can now [write along and cope with big crowds]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}). Live captions are generated on our own servers, so no audio goes to outside services. Once there are 50 people, everyone else joins as a viewer, which makes events with hundreds of people possible.
 
-- **November:** [first experimental firmware]({% post_url 2026-11-18-parker-experimentelle-tests %}) and call for testers
-- A few days later: [the large bugs are fixed]({% post_url 2026-11-21-parker-stabiler %}), first large sites run Parker
-- [On the way to stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}): two sites (Munich and Vienna) with automatic failover, IPv4 over IPv6, encrypted Wi-Fi (OWE), up to 1021 clients per node and an **event mode** for large events
-- In the lab: **about 4000 clients on one node**, no client lost
-- End of November: [the test group grows]({% post_url 2026-11-29-parker-testkreis-waechst %}). First nodes get Parker automatically, and Munich gets its old SSID `muenchen.freifunk.net` back
-- **December:** [Parker explained simply]({% post_url 2026-12-02-parker-einfach-erklaert %}): why phones often show only IPv6 and IPv4 still works
-- [1000 nodes on Parker]({% post_url 2026-12-05-parker-migration-jool-bug %}). On the way we found a **bug in Jool**, the NAT64 software on our gateways. We sent our fix to the project. Other communities now use Parker too, for example Donau-Ries, Wertingen, Dillingen and Bachtal.
-- **12 December:** Parker is the default firmware in the stable branch
-- **End of December:** Almost done! **About 1400 nodes** run Parker. That is almost **90 % of all online Gluon nodes**
+[Reserved rooms]({% post_url 2026-10-17-meet-zuschauer-raeume %}) had been on many wish lists. You can now get one at [meet.ffmuc.net/reserve](https://meet.ffmuc.net/reserve/), with separate links for moderators, speakers and viewers, and still without an account or email address. They have also made it into the [desktop app]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}) and [onto the start page]({% post_url 2026-11-14-meet-reservierte-raeume-startseite %}). If you are new, there is a [guide](https://ffmuc.net/wiki/knb:meet) in six languages.
 
----
+In March we had to [restrict embedding Meet in other websites]({% post_url 2026-03-19-iframe-embedding-einschraenkungen %}), because our logos and donation links were being removed there. We are happy to allow it for friendly projects.
 
-## Meet: video conferences without an account
+## DNS
 
-[meet.ffmuc.net](https://meet.ffmuc.net) got more new features in 2026 than ever before:
+DNS is the internet's phone book, and anyone may use ours, with no sign-up and no filtering. Since January devices can [find out by themselves that we also answer encrypted]({% post_url 2026-01-09-rfc9462-rfc9463-support %}), and since November [our IP addresses are part of the certificate]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}), so many devices switch over without any setting.
 
-- **[Live captions]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %})**: speech recognition runs on our own servers. No audio goes to external services.
-- **Visitor mode**: meetings with hundreds of participants are now possible.
-- **[Reserved rooms]({% post_url 2026-10-17-meet-zuschauer-raeume %})** at [meet.ffmuc.net/reserve](https://meet.ffmuc.net/reserve/): your own room with moderator, speaker and visitor links. **No account, no email address.**
-- **[Desktop app v2026.10.100]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %})** for Windows, macOS and Linux: new design, dark mode and "My rooms"
-- **[Reserved rooms on the start page]({% post_url 2026-11-14-meet-reservierte-raeume-startseite %})**, sharper screen sharing and more stable connections
-- New beginner-friendly [Meet guide](https://ffmuc.net/wiki/knb:meet) in six languages
+We were also [listed on European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), built a [setup guide and a page that shows your IP address]({% post_url 2026-02-16-dns-setup-guide-und-ip-lookup %}), and can now be [picked directly in the CachyOS Linux distribution]({% post_url 2026-03-09-ffmuc-dns-nativ-in-cachyos %}).
 
----
+On the evening of 5 May an [outage at DENIC]({% post_url 2026-05-05-denic-dnssec-stoerung %}), which runs the `.de` domain, made many `.de` sites unreachable. We suspended signature checking for `.de` so that they stayed reachable through our resolvers, and [switched it back on once the outage was over]({% post_url 2026-05-06-denic-dnssec-stoerung-behoben %}).
 
-## DNS: private and automatically encrypted
+And we changed our minds. In January we had [announced that we would switch off DNSCrypt]({% post_url 2026-01-03-dnscrypt-abschaltung %}), because we could not get to the bottom of the error reports. We have since found the cause, so [DNSCrypt stays]({% post_url 2026-12-10-dnscrypt-bleibt-dns64 %}), and IPv6-only networks now have `dns64.ffmuc.net` as well.
 
-Our public DNS resolvers are in the EU, do not log personal data and do not block content.
+## From the workshop
 
-- **January:** support for [RFC 9462 and RFC 9463]({% post_url 2026-01-09-rfc9462-rfc9463-support %}). Devices now find our encrypted protocols on their own.
-- **January:** [listed on European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %})
-- **February:** [dns-setup.ffmuc.net]({% post_url 2026-02-16-dns-setup-guide-und-ip-lookup %}): setup in a few minutes for phone, laptop and router
-- **March:** FFMUC DNS is [built into CachyOS]({% post_url 2026-03-09-ffmuc-dns-nativ-in-cachyos %}).
-- **May:** During the [DENIC DNSSEC outage]({% post_url 2026-05-05-denic-dnssec-stoerung %}), `.de` domains stayed reachable through our resolvers. After the outage, full validation was [active again at once]({% post_url 2026-05-06-denic-dnssec-stoerung-behoben %}).
-- **November:** [new certificate with IP addresses]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}). Many devices now switch to encrypted DNS **without any setting**.
-- **December:** [DNSCrypt stays]({% post_url 2026-12-10-dnscrypt-bleibt-dns64 %}), the timeout problem is fixed. New: **DNS64** at `dns64.ffmuc.net` for IPv6-only networks.
+- The [federated Freifunk map]({% post_url 2026-02-24-neue-federated-knotenkarte %}) at [federated-map.ffmuc.net](https://federated-map.ffmuc.net/) shows the communities on one shared map.
+- [Knotenalarm](https://knotenalarm.ffmuc.net) lets you know by email, messenger or webhook when your node goes offline. It works for many other communities too.
+- [wg-access-server](https://github.com/freifunkMUC/wg-access-server), a VPN management tool we have maintained since 2019, reached version 1.0 and later gained two-factor login and passkeys, among other things.
+- Brand new is [firmware-signer](https://github.com/freifunkMUC/firmware-signer). It lets Gluon communities sign their firmware while the private key stays on their own device.
 
----
+Some of our work ends up elsewhere too: encrypted DNS in the CachyOS setup tool, a fix in the DNS software dnsdist, and support for more routers in OpenWrt and Gluon.
 
-## New tools and open source
+Since December our website and map have been delivered as a signed package straight from GitHub. And when a critical hole in PHP was announced in October under the name "PHP2Shell", we [took our PHP services offline as a precaution]({% post_url 2026-10-21-php2shell-dienste-offline %}), wiki and cloud among them, until updates were available.
 
-- **[Federated Freifunk map]({% post_url 2026-02-24-neue-federated-knotenkarte %})** at [federated-map.ffmuc.net](https://federated-map.ffmuc.net/): all Freifunk communities on one map, with live data
-- **[IP lookup]({% post_url 2026-02-16-dns-setup-guide-und-ip-lookup %})** at [ip.ffmuc.net](https://ip.ffmuc.net): show your IP address, no tracking
-- New open-source projects on [GitHub](https://github.com/freifunkMUC), for example [freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) and [uradvd](https://github.com/freifunkMUC/uradvd)
-- **Advent:** [two Christmas games with IPv6 pings]({% post_url 2026-12-09-ipv6-weihnachtsspiele %}): snow on the webcam with [Schneepings](https://christmas.ffmuc.net) and a shared [Christmas puzzle](https://puzzle.ffmuc.net)
+## Pings that paint pictures
 
----
+For Advent we built [two games you control with IPv6 pings]({% post_url 2026-12-09-ipv6-weihnachtsspiele %}). With [Schneepings](https://christmas.ffmuc.net) you make it snow on a webcam picture, and in the [Christmas puzzle](https://puzzle.ffmuc.net) everyone slides the tiles together.
 
-## Pixelpings at 40C3
-
-On [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/), everybody paints together on a canvas with 2560 × 1440 pixels. **Each IPv6 ping sets one pixel.** The position and the colour are in the destination address. You need no account and no special software.
-
-- **Billions of pings** come in every day, from all over the world.
-- At the **40th Chaos Communication Congress (40C3)** in Hamburg, Pixelpings is an art installation. The canvas also shows on the screens of the congress.
-
-Try it:
+The big version is [Pixelpings](https://pixelpings.ffmuc.net/), a canvas of 2560 × 1440 pixels that we brought to the 40th Chaos Communication Congress (40C3) in Hamburg as an art installation. Each ping sets one pixel, and position and colour are part of the destination address. On the first day of the congress alone, there were more than 40 billion pixels by early evening. Try it:
 
 ```
 ping -6 -c 1 2001:678:ed0:1225:1280:720:ff00:0000
 ```
 
----
+## Policy
 
-## Security and fairness
+We spoke up twice: in February on a [draft law requiring providers to store IP addresses]({% post_url 2026-02-11-stellungnahme-referentenentwurf-ip-adressspeicherung %}), which an open, volunteer-run network cannot do, and in July [against chat control]({% post_url 2026-07-12-stellungnahme-chatkontrolle %}), meaning the scanning of private messages without any suspicion.
 
-- **March:** Third parties embedded Meet in their websites and removed our logos and donation links. We [restricted iframe embedding]({% post_url 2026-03-19-iframe-embedding-einschraenkungen %}). We gladly allow it for friendly projects.
-- **October:** For the critical PHP vulnerability "PHP2Shell", we [took all PHP services offline]({% post_url 2026-10-21-php2shell-dienste-offline %}) until patches were available. The network and all other services kept running.
-- **December:** a new security chain for the website and the firmware:
-  - The website and the map now come as a **signed build** (build attestation) directly from GitHub. The servers install only builds from `main`. The SSH key for the deployment is gone.
-  - New tool [firmware-signer](https://github.com/freifunkMUC/firmware-signer): sign firmware safely, the private key stays on your own device. For all Gluon communities.
-  - An alert tells us at once when the signers or the update servers of the firmware change.
-  - Container images are pinned. We take updates only after a waiting time.
+## Out and about
 
----
+In May we had a stand at the [Augsburg Linux Info Day]({% post_url 2026-04-22-linux-info-tag-augsburg-26 %}), and in [June]({% post_url 2026-06-20-corsoleopold %}) and [September]({% post_url 2026-09-12-corso-leopold %}) at the Corso Leopold street festival in Munich. In September you could swap old routers with little memory for newer devices there. If you would rather do something from home, use [Digital Independence Day]({% post_url 2026-11-01-digital-independence-day %}), the first Sunday of each month, to swap one service for a free alternative.
 
-## Policy work
+## 2027
 
-- **February:** [statement on the draft law for IP address retention]({% post_url 2026-02-11-stellungnahme-referentenentwurf-ip-adressspeicherung %}). A three-month retention duty does not work for open, non-profit networks.
-- **July:** [statement on chat control]({% post_url 2026-07-12-stellungnahme-chatkontrolle %}). We reject the untargeted scanning of private communication.
-- **Digital Independence Day:** every first Sunday of the month, we show how [to switch to free services]({% post_url 2026-11-01-digital-independence-day %}).
+First we want to move the remaining nodes to Parker and get all of our changes into Gluon and Jool. For that and everything else we need you. Join the online meeting on the last Wednesday of the month at 19:30 on [meet.ffmuc.net/ffmuctreffen](https://meet.ffmuc.net/ffmuctreffen), or drop into the [chat](https://chat.ffmuc.net).
 
----
+Our services are free to use, but they are not free to run.
 
-## Community and events
+- Donate: [spende.ffmuc.net](https://spende.ffmuc.net)
+- Become a member: [mitglieder.ffmuc.net](https://mitglieder.ffmuc.net)
+- Get involved: [ffmuc.net/mitmachen](https://ffmuc.net/mitmachen/)
 
-- **May:** booth at the [22nd Augsburg Linux Info Day]({% post_url 2026-04-22-linux-info-tag-augsburg-26 %})
-- **June and September:** two booths at [Corso Leopold]({% post_url 2026-09-12-corso-leopold %}), with a swap of old 4/32 routers for Aruba AP-325
-- **Monthly online meeting** at [meet.ffmuc.net/ffmuctreffen](https://meet.ffmuc.net/ffmuctreffen) and talks in our [chat](https://chat.ffmuc.net)
-- Close work with other communities, especially Freifunk Braunschweig on Parker
-
----
-
-## Outlook for 2027
-
-- **Move the last nodes to Parker** and switch off the old firmware
-- Free Wi-Fi for more shelters, clubs and events
-- More features for Meet and DNS
-
-**We can only do this with you.** Our services are free of charge, but they are not free to run.
-
-- **Donate:** [spende.ffmuc.net](https://spende.ffmuc.net)
-- **Become a member:** [mitglieder.ffmuc.net](https://mitglieder.ffmuc.net)
-- **Get involved:** [ffmuc.net/mitmachen](https://ffmuc.net/mitmachen/)
-
-Thank you to all node operators, testers, donors, members, sponsors and partner communities. Here is to a good 2027!
+Thank you to everyone who runs a node, tests, donates, is a member or supports us in some other way. Happy new year!
 
 <p><a class="btn btn--primary btn--large" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Donate now</a></p>
 
@@ -314,9 +200,9 @@ Thank you to all node operators, testers, donors, members, sponsors and partner 
 
 <section data-lang="fr" class="language-content" markdown="1">
 
-# Freifunk Munich 2026 : une année d'innovation et de progrès
+# Freifunk Munich - Retour sur 2026
 
-2026 a été une année de renouveau pour Freifunk Munich. Nous avons construit une nouvelle architecture réseau, beaucoup étendu nos services et défendu les droits numériques. Tout cela est géré par des bénévoles et financé par des dons.
+L'année a commencé avec des routeurs bloqués et se termine avec la plupart de nos nœuds sur une nouvelle technique. Tout cela est fait par des bénévoles et payé par des dons et des cotisations.
 
 <div class="support-banner">
   <h3 class="support-banner__title">❤️ Soutenez un réseau libre et des services libres !</h3>
@@ -327,17 +213,15 @@ Thank you to all node operators, testers, donors, members, sponsors and partner 
   </div>
 </div>
 
-- **Firmware :** la cause des blocages lors de la mise à jour de janvier (un bug dans batman-adv) a été trouvée grâce à la communauté. Le correctif est maintenant dans le noyau Linux officiel.
-- **Parker :** une nouvelle architecture réseau basée sur IPv6, plus stable et plus évolutive. Première firmware expérimentale en novembre, [en route vers la version stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En laboratoire : environ 4000 clients sur un seul nœud. Depuis le 12 décembre, Parker est la firmware par défaut. Fin décembre, [près de 90 % des nœuds Gluon]({% post_url 2026-12-05-parker-migration-jool-bug %}) en ligne utilisent Parker. Fin novembre, [le groupe de test s'agrandit]({% post_url 2026-11-29-parker-testkreis-waechst %}) et Munich retrouve son ancien SSID `muenchen.freifunk.net`.
-- **Meet :** [sous-titres en direct et mode spectateur]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [salles réservées sans compte]({% post_url 2026-10-17-meet-zuschauer-raeume %}), nouvelle [application de bureau]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}) et salles réservées sur la page d'accueil.
-- **DNS :** support de RFC 9462/9463, [référencé sur European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), [dns-setup.ffmuc.net](https://dns-setup.ffmuc.net), intégré à CachyOS et [chiffrement automatique]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}) grâce à un certificat avec adresses IP.
-- **Nouveaux outils :** [carte Freifunk fédérée](https://federated-map.ffmuc.net/) et [ip.ffmuc.net](https://ip.ffmuc.net).
-- **Sécurité :** limitation de l'intégration par iframe et mise hors ligne préventive des services PHP lors de « PHP2Shell ». En décembre : builds signés pour le site web, nouvel outil [firmware-signer](https://github.com/freifunkMUC/firmware-signer) et alerte en cas de changement des signataires de la firmware.
-- **Pixelpings :** chaque ping IPv6 peint un pixel sur [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/). Installation artistique au **40C3** à Hambourg.
-- **Politique :** prises de position contre la conservation des adresses IP et contre le contrôle des conversations (Chatkontrolle).
-- **Communauté :** stands au Linux-Infotag d'Augsbourg et deux fois au Corso Leopold, travail commun avec Freifunk Braunschweig.
+- **Firmware :** en janvier, environ un nœud sur dix est resté bloqué pendant la mise à jour. Avec l'aide de la communauté, nous avons trouvé le bug dans batman-adv, et le correctif est dans le noyau Linux officiel.
+- **Parker :** chaque nœud a maintenant son propre petit réseau IPv6. La technique vient de Freifunk Braunschweig. Première version expérimentale en novembre, [version stable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}) depuis le 12 décembre, aujourd'hui [près de 90 % des nœuds Gluon]({% post_url 2026-12-05-parker-migration-jool-bug %}) en ligne.
+- **Meet :** [sous-titres en direct et spectateurs]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [salles réservées sans compte]({% post_url 2026-10-17-meet-zuschauer-raeume %}), aussi dans l'[application de bureau]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}).
+- **DNS :** [chiffrement automatique sur de nombreux appareils]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}), [référencement sur European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), choix direct dans CachyOS. DNSCrypt [reste finalement]({% post_url 2026-12-10-dnscrypt-bleibt-dns64 %}).
+- **Nouveautés :** [carte Freifunk fédérée](https://federated-map.ffmuc.net/), [alerte quand un nœud est hors ligne](https://knotenalarm.ffmuc.net), [wg-access-server](https://github.com/freifunkMUC/wg-access-server) 1.0 et [firmware-signer](https://github.com/freifunkMUC/firmware-signer).
+- **Pixelpings :** chaque ping IPv6 peint un pixel sur [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/), installation artistique pour le 40C3 à Hambourg.
+- **Politique et rencontres :** prises de position contre la conservation des adresses IP et contre le contrôle des conversations, stands à Augsbourg et au Corso Leopold.
 
-**Perspectives 2027 :** passer les derniers nœuds à Parker, plus de Wi-Fi gratuit pour les foyers, associations et événements.
+En 2027, nous voulons passer les derniers nœuds à Parker.
 
 Soutenez-nous : [spende.ffmuc.net](https://spende.ffmuc.net) · [mitglieder.ffmuc.net](https://mitglieder.ffmuc.net) · [ffmuc.net/mitmachen](https://ffmuc.net/mitmachen/)
 
@@ -347,9 +231,9 @@ Merci à toutes et à tous !
 
 <section data-lang="es" class="language-content" markdown="1">
 
-# Freifunk Múnich 2026: un año de innovación y progreso
+# Freifunk Múnich - Resumen de 2026
 
-2026 fue un año de nuevos comienzos para Freifunk Múnich. Construimos un nuevo diseño de red, ampliamos mucho nuestros servicios y defendimos los derechos digitales. Todo lo hacen voluntarios y se financia con donaciones.
+El año empezó con routers atascados y termina con la mayoría de nuestros nodos usando una técnica nueva. Todo lo hacen voluntarios y se paga con donaciones y cuotas de socios.
 
 <div class="support-banner">
   <h3 class="support-banner__title">❤️ ¡Apoya una red libre y servicios libres!</h3>
@@ -360,17 +244,15 @@ Merci à toutes et à tous !
   </div>
 </div>
 
-- **Firmware:** gracias a la comunidad encontramos la causa de los bloqueos en la actualización de enero (un error en batman-adv). La corrección ya está en el kernel oficial de Linux.
-- **Parker:** un nuevo diseño de red basado en IPv6, más estable y escalable. Primera firmware experimental en noviembre, [en camino a la versión estable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). En el laboratorio: unos 4000 clientes en un solo nodo. Desde el 12 de diciembre, Parker es la firmware por defecto. A finales de diciembre, [casi el 90 % de los nodos Gluon]({% post_url 2026-12-05-parker-migration-jool-bug %}) en línea usan Parker. A finales de noviembre, [el grupo de prueba crece]({% post_url 2026-11-29-parker-testkreis-waechst %}) y Múnich recupera su antiguo SSID `muenchen.freifunk.net`.
-- **Meet:** [subtítulos en vivo y modo espectador]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [salas reservadas sin cuenta]({% post_url 2026-10-17-meet-zuschauer-raeume %}), nueva [aplicación de escritorio]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}) y salas reservadas en la página de inicio.
-- **DNS:** soporte de RFC 9462/9463, [listado en European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), [dns-setup.ffmuc.net](https://dns-setup.ffmuc.net), integrado en CachyOS y [cifrado automático]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}) con un certificado con direcciones IP.
-- **Nuevas herramientas:** [mapa Freifunk federado](https://federated-map.ffmuc.net/) e [ip.ffmuc.net](https://ip.ffmuc.net).
-- **Seguridad:** restricción de la inserción por iframe y desconexión preventiva de los servicios PHP durante «PHP2Shell». En diciembre: builds firmados para la web, nueva herramienta [firmware-signer](https://github.com/freifunkMUC/firmware-signer) y alerta si cambian los firmantes de la firmware.
-- **Pixelpings:** cada ping IPv6 pinta un píxel en [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/). Instalación artística en el **40C3** en Hamburgo.
-- **Política:** posicionamientos contra la retención de direcciones IP y contra el control de chats (Chatkontrolle).
-- **Comunidad:** stands en el Linux-Infotag de Augsburgo y dos veces en el Corso Leopold, trabajo conjunto con Freifunk Braunschweig.
+- **Firmware:** en enero, más o menos uno de cada diez nodos se quedó colgado al actualizar. Con ayuda de la comunidad encontramos el error en batman-adv, y la corrección ya está en el kernel oficial de Linux.
+- **Parker:** cada nodo tiene ahora su propia pequeña red IPv6. La técnica viene de Freifunk Braunschweig. Primera versión experimental en noviembre, [versión estable]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}) desde el 12 de diciembre, hoy [casi el 90 % de los nodos Gluon]({% post_url 2026-12-05-parker-migration-jool-bug %}) en línea.
+- **Meet:** [subtítulos en vivo y espectadores]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [salas reservadas sin cuenta]({% post_url 2026-10-17-meet-zuschauer-raeume %}), también en la [aplicación de escritorio]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}).
+- **DNS:** [cifrado automático en muchos dispositivos]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}), [inclusión en European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), selección directa en CachyOS. DNSCrypt [al final se queda]({% post_url 2026-12-10-dnscrypt-bleibt-dns64 %}).
+- **Novedades:** [mapa Freifunk federado](https://federated-map.ffmuc.net/), [aviso cuando un nodo está caído](https://knotenalarm.ffmuc.net), [wg-access-server](https://github.com/freifunkMUC/wg-access-server) 1.0 y [firmware-signer](https://github.com/freifunkMUC/firmware-signer).
+- **Pixelpings:** cada ping IPv6 pinta un píxel en [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/), instalación artística para el 40C3 en Hamburgo.
+- **Política y encuentros:** posicionamientos contra la retención de direcciones IP y contra el control de chats, stands en Augsburgo y en el Corso Leopold.
 
-**Perspectivas 2027:** pasar los últimos nodos a Parker, más Wi-Fi libre para albergues, asociaciones y eventos.
+En 2027 queremos pasar los últimos nodos a Parker.
 
 Apóyanos: [spende.ffmuc.net](https://spende.ffmuc.net) · [mitglieder.ffmuc.net](https://mitglieder.ffmuc.net) · [ffmuc.net/mitmachen](https://ffmuc.net/mitmachen/)
 
@@ -380,9 +262,9 @@ Apóyanos: [spende.ffmuc.net](https://spende.ffmuc.net) · [mitglieder.ffmuc.net
 
 <section data-lang="ua" class="language-content" markdown="1">
 
-# Freifunk Мюнхен 2026: рік інновацій і прогресу
+# Freifunk Мюнхен - підсумки 2026 року
 
-2026 рік став для Freifunk Мюнхен роком нових починань. Ми створили новий дизайн мережі, значно розширили наші сервіси та захищали цифрові права. Усе це роблять волонтери, а фінансування надходить від пожертв.
+Рік почався з роутерів, що зависали, а закінчується тим, що більшість наших вузлів працює на новій технології. Усе це роблять волонтери, а оплачується з пожертв і членських внесків.
 
 <div class="support-banner">
   <h3 class="support-banner__title">❤️ Підтримайте вільну мережу та вільні сервіси!</h3>
@@ -393,17 +275,15 @@ Apóyanos: [spende.ffmuc.net](https://spende.ffmuc.net) · [mitglieder.ffmuc.net
   </div>
 </div>
 
-- **Прошивка:** завдяки спільноті ми знайшли причину зависань під час оновлення в січні (помилка в batman-adv). Виправлення вже є в офіційному ядрі Linux.
-- **Parker:** новий дизайн мережі на основі IPv6 — стабільніший і масштабованіший. Перша експериментальна прошивка в листопаді, [на шляху до стабільної версії]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}). У лабораторії: близько 4000 клієнтів на одному вузлі. З 12 грудня Parker — стандартна прошивка. Наприкінці грудня [майже 90 % вузлів Gluon]({% post_url 2026-12-05-parker-migration-jool-bug %}) онлайн працюють на Parker. Наприкінці листопада [тестова група зростає]({% post_url 2026-11-29-parker-testkreis-waechst %}), а Мюнхен повертає свій старий SSID `muenchen.freifunk.net`.
-- **Meet:** [живі субтитри та режим глядача]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [зарезервовані кімнати без облікового запису]({% post_url 2026-10-17-meet-zuschauer-raeume %}), новий [настільний застосунок]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}) і зарезервовані кімнати на стартовій сторінці.
-- **DNS:** підтримка RFC 9462/9463, [у списку European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), [dns-setup.ffmuc.net](https://dns-setup.ffmuc.net), вбудовано в CachyOS і [автоматичне шифрування]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}) завдяки сертифікату з IP-адресами.
-- **Нові інструменти:** [федеративна карта Freifunk](https://federated-map.ffmuc.net/) та [ip.ffmuc.net](https://ip.ffmuc.net).
-- **Безпека:** обмеження вбудовування через iframe і превентивне вимкнення PHP-сервісів під час «PHP2Shell». У грудні: підписані збірки сайту, новий інструмент [firmware-signer](https://github.com/freifunkMUC/firmware-signer) і сповіщення про зміну підписантів прошивки.
-- **Pixelpings:** кожен IPv6-пінг малює піксель на [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/). Арт-інсталяція на **40C3** в Гамбурзі.
-- **Політика:** позиції проти зберігання IP-адрес і проти контролю чатів (Chatkontrolle).
-- **Спільнота:** стенди на Linux-Infotag в Аугсбурзі та двічі на Corso Leopold, спільна робота з Freifunk Braunschweig.
+- **Прошивка:** у січні приблизно кожен десятий вузол завис під час оновлення. Завдяки спільноті ми знайшли помилку в batman-adv, виправлення вже є в офіційному ядрі Linux.
+- **Parker:** кожен вузол тепер має власну невелику IPv6-мережу. Технологія походить від Freifunk Braunschweig. Перша експериментальна версія в листопаді, [стабільна]({% post_url 2026-11-23-parker-auf-dem-weg-zu-stable %}) з 12 грудня, зараз [майже 90 % вузлів Gluon]({% post_url 2026-12-05-parker-migration-jool-bug %}) онлайн.
+- **Meet:** [живі субтитри та глядачі]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [зарезервовані кімнати без облікового запису]({% post_url 2026-10-17-meet-zuschauer-raeume %}), також у [настільному застосунку]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}).
+- **DNS:** [автоматичне шифрування на багатьох пристроях]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}), [у списку European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), прямий вибір у CachyOS. DNSCrypt [таки залишається]({% post_url 2026-12-10-dnscrypt-bleibt-dns64 %}).
+- **Нове:** [федеративна карта Freifunk](https://federated-map.ffmuc.net/), [сповіщення, коли вузол офлайн](https://knotenalarm.ffmuc.net), [wg-access-server](https://github.com/freifunkMUC/wg-access-server) 1.0 і [firmware-signer](https://github.com/freifunkMUC/firmware-signer).
+- **Pixelpings:** кожен IPv6-пінг малює піксель на [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/), арт-інсталяція для 40C3 в Гамбурзі.
+- **Політика та зустрічі:** позиції проти зберігання IP-адрес і проти контролю чатів, стенди в Аугсбурзі та на Corso Leopold.
 
-**Плани на 2027:** перевести останні вузли на Parker, більше вільного Wi-Fi для притулків, об'єднань і заходів.
+У 2027 році ми хочемо перевести на Parker решту вузлів.
 
 Підтримайте нас: [spende.ffmuc.net](https://spende.ffmuc.net) · [mitglieder.ffmuc.net](https://mitglieder.ffmuc.net) · [ffmuc.net/mitmachen](https://ffmuc.net/mitmachen/)
 
