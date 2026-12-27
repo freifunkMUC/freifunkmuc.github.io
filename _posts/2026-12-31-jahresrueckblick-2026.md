@@ -72,7 +72,7 @@ Unsere Website und die Karte werden seit Dezember als signiertes Paket direkt au
 
 Zum Advent haben wir [zwei Spiele gebaut, die man per IPv6-Ping steuert]({% post_url 2026-12-09-ipv6-weihnachtsspiele %}). Bei den [Schneepings](https://christmas.ffmuc.net) schneit es auf dem Bild einer Webcam, und beim [Weihnachts-Puzzle](https://puzzle.ffmuc.net) wird gemeinsam geschoben.
 
-Die große Variante davon ist [Pixelpings](https://pixelpings.ffmuc.net/), eine Leinwand mit 2560 × 1440 Pixeln, die wir als Kunstinstallation zum 40. Chaos Communication Congress (40C3) in Hamburg mitgebracht haben. Jeder Ping setzt einen Pixel, Position und Farbe stehen in der Zieladresse. Allein am ersten Congresstag waren es bis zum frühen Abend über 40 Milliarden Pixel. Zum Ausprobieren:
+Die große Variante davon ist [Pixelpings](https://pixelpings.ffmuc.net/), eine Leinwand mit 2560 × 1440 Pixeln, die wir parallel zum 40. Chaos Communication Congress (40C3) aufgesetzt haben. Das ist unser eigenes Projekt und kein offizieller Teil des Congress. Jeder Ping setzt einen Pixel, Position und Farbe stehen in der Zieladresse. Allein am ersten Congresstag waren es bis zum frühen Abend über 40 Milliarden Pixel. Zum Ausprobieren:
 
 ```
 ping -6 -c 1 2001:678:ed0:1225:1280:720:ff00:0000
@@ -168,7 +168,7 @@ Since December our website and map have been delivered as a signed package strai
 
 For Advent we built [two games you control with IPv6 pings]({% post_url 2026-12-09-ipv6-weihnachtsspiele %}). With [Schneepings](https://christmas.ffmuc.net) you make it snow on a webcam picture, and in the [Christmas puzzle](https://puzzle.ffmuc.net) everyone slides the tiles together.
 
-The big version is [Pixelpings](https://pixelpings.ffmuc.net/), a canvas of 2560 × 1440 pixels that we brought to the 40th Chaos Communication Congress (40C3) in Hamburg as an art installation. Each ping sets one pixel, and position and colour are part of the destination address. On the first day of the congress alone, there were more than 40 billion pixels by early evening. Try it:
+The big version is [Pixelpings](https://pixelpings.ffmuc.net/), a canvas of 2560 × 1440 pixels that we set up in parallel to the 40th Chaos Communication Congress (40C3). It is our own project and not an official part of the congress. Each ping sets one pixel, and position and colour are part of the destination address. On the first day of the congress alone, there were more than 40 billion pixels by early evening. Try it:
 
 ```
 ping -6 -c 1 2001:678:ed0:1225:1280:720:ff00:0000
@@ -218,7 +218,7 @@ L'année a commencé avec des routeurs bloqués et se termine avec la plupart de
 - **Meet :** [sous-titres en direct et spectateurs]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [salles réservées sans compte]({% post_url 2026-10-17-meet-zuschauer-raeume %}), aussi dans l'[application de bureau]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}).
 - **DNS :** [chiffrement automatique sur de nombreux appareils]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}), [référencement sur European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), choix direct dans CachyOS. DNSCrypt [reste finalement]({% post_url 2026-12-10-dnscrypt-bleibt-dns64 %}).
 - **Nouveautés :** [carte Freifunk fédérée](https://federated-map.ffmuc.net/), [alerte quand un nœud est hors ligne](https://knotenalarm.ffmuc.net), [wg-access-server](https://github.com/freifunkMUC/wg-access-server) 1.0 et [firmware-signer](https://github.com/freifunkMUC/firmware-signer).
-- **Pixelpings :** chaque ping IPv6 peint un pixel sur [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/), installation artistique pour le 40C3 à Hambourg.
+- **Pixelpings :** chaque ping IPv6 peint un pixel sur [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/), notre propre projet, lancé en parallèle du 40C3.
 - **Politique et rencontres :** prises de position contre la conservation des adresses IP et contre le contrôle des conversations, stands à Augsbourg et au Corso Leopold.
 
 En 2027, nous voulons passer les derniers nœuds à Parker.
@@ -249,7 +249,7 @@ El año empezó con routers atascados y termina con la mayoría de nuestros nodo
 - **Meet:** [subtítulos en vivo y espectadores]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [salas reservadas sin cuenta]({% post_url 2026-10-17-meet-zuschauer-raeume %}), también en la [aplicación de escritorio]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}).
 - **DNS:** [cifrado automático en muchos dispositivos]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}), [inclusión en European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), selección directa en CachyOS. DNSCrypt [al final se queda]({% post_url 2026-12-10-dnscrypt-bleibt-dns64 %}).
 - **Novedades:** [mapa Freifunk federado](https://federated-map.ffmuc.net/), [aviso cuando un nodo está caído](https://knotenalarm.ffmuc.net), [wg-access-server](https://github.com/freifunkMUC/wg-access-server) 1.0 y [firmware-signer](https://github.com/freifunkMUC/firmware-signer).
-- **Pixelpings:** cada ping IPv6 pinta un píxel en [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/), instalación artística para el 40C3 en Hamburgo.
+- **Pixelpings:** cada ping IPv6 pinta un píxel en [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/), un proyecto propio, puesto en marcha en paralelo al 40C3.
 - **Política y encuentros:** posicionamientos contra la retención de direcciones IP y contra el control de chats, stands en Augsburgo y en el Corso Leopold.
 
 En 2027 queremos pasar los últimos nodos a Parker.
@@ -280,7 +280,7 @@ Apóyanos: [spende.ffmuc.net](https://spende.ffmuc.net) · [mitglieder.ffmuc.net
 - **Meet:** [живі субтитри та глядачі]({% post_url 2026-10-17-meet-untertitel-und-zuschauermodus %}), [зарезервовані кімнати без облікового запису]({% post_url 2026-10-17-meet-zuschauer-raeume %}), також у [настільному застосунку]({% post_url 2026-11-01-meet-desktop-app-v2026-10-100 %}).
 - **DNS:** [автоматичне шифрування на багатьох пристроях]({% post_url 2026-11-10-verschluesseltes-dns-ip-zertifikat %}), [у списку European Alternatives]({% post_url 2026-01-13-european-alternatives-listing %}), прямий вибір у CachyOS. DNSCrypt [таки залишається]({% post_url 2026-12-10-dnscrypt-bleibt-dns64 %}).
 - **Нове:** [федеративна карта Freifunk](https://federated-map.ffmuc.net/), [сповіщення, коли вузол офлайн](https://knotenalarm.ffmuc.net), [wg-access-server](https://github.com/freifunkMUC/wg-access-server) 1.0 і [firmware-signer](https://github.com/freifunkMUC/firmware-signer).
-- **Pixelpings:** кожен IPv6-пінг малює піксель на [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/), арт-інсталяція для 40C3 в Гамбурзі.
+- **Pixelpings:** кожен IPv6-пінг малює піксель на [pixelpings.ffmuc.net](https://pixelpings.ffmuc.net/), наш власний проєкт, запущений паралельно з 40C3.
 - **Політика та зустрічі:** позиції проти зберігання IP-адрес і проти контролю чатів, стенди в Аугсбурзі та на Corso Leopold.
 
 У 2027 році ми хочемо перевести на Parker решту вузлів.
