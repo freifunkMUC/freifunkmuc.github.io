@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Kontakt
+description: "Kontakt zu Freifunk München: Treffen, Chat, Mastodon, Presse, Hilfe und Ticketsystem sowie Abuse-Kontakt und Anlaufstelle für Auskunftsersuchen."
 permalink: /kontakt/
 classes: wide
 author_profile: false
@@ -22,7 +23,7 @@ E-Mail: [presse@ffmuc.net](mailto:presse@ffmuc.net)
 
 ### Kontakt / Hilfe / Ticketsystem
 
-E-Mail: [hilfe@ffmuc.bayern](mailto:hilfe@ffmuc.bayern) / Web: [tickets.ffmuc.net](https://tickets.ffmuc.net)
+E-Mail: [hilfe@ffmuc.net](mailto:hilfe@ffmuc.net) / Web: [tickets.ffmuc.net](https://tickets.ffmuc.net)
 
 ### Abuse Kontakt / Anlaufstelle für Auskunftsersuchen
 

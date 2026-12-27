@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Was ist Freifunk?
+description: "Freifunk ist ein freies, gemeinschaftlich betriebenes WLAN ohne Login und Tracking. Erfahre, wie Freifunk München funktioniert und warum es das Netz gibt."
 permalink: /wasistfreifunk/
 video: true
 classes: wide

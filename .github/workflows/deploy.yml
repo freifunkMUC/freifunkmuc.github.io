@@ -6,22 +6,18 @@ on:
     branches:
       - main
 
-# Set minimal permissions at workflow level
+# The web frontends fetch the build themselves: they look every two minutes for a new latest.json in the
+# release "web-build" and only install archives that this workflow attested on main. Merging is all it takes.
+# Re-running an older run publishes that build again (rollback).
 permissions:
   contents: read
-  deployments: write
+
+concurrency:
+  group: web-build-${{ github.ref }}
 
 jobs:
-  deploy:
+  build:
     if: github.repository_owner == 'freifunkMUC'
-    # Job-specific permissions (inherits and extends workflow permissions)
-    permissions:
-      contents: read
-
-    strategy:
-      fail-fast: false
-      matrix:
-        target: [webfrontend03, webfrontend04, webfrontend05, webfrontend06]
     runs-on: ubuntu-latest
     timeout-minutes: 15
 
@@ -40,7 +36,7 @@ jobs:
             ${{ runner.os }}-gems-
 
       - name: Set up Ruby environment
-        uses: ruby/setup-ruby@7f797815d8adceb1c412e7abefdd1ab4abc47a5f # v1.335.0
+        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
         with:
           ruby-version: "3.4"
           bundler-cache: true
@@ -59,13 +55,56 @@ jobs:
           [ -d "_site" ] || exit 1
           ls -al _site
 
-      - name: Deploy via rsync
-        uses: burnett01/rsync-deployments@2cbb5ed94b73d111d07a40b071b1c7d3c0272435 # v9
+      - name: Pack the site
+        run: |
+          mkdir site
+          mv _site site/ffmuc.net
+          tar --create --zstd --file build.tar.zst --directory site .
+
+      - name: Keep the build for the publish job
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          switches: -avzr --delete --stats
-          path: _site/
-          remote_path: /srv/www/ffmuc.net/_site
-          remote_host: ${{ matrix.target }}.ext.ffmuc.net
-          remote_user: deploy-ffmuc
-          rsh: -o HostKeyAlgorithms=+ssh-rsa -o PubkeyAcceptedKeyTypes=+ssh-rsa -o StrictHostKeyChecking=no
-          remote_key: ${{ secrets.DEPLOY_KEY }}
+          name: web-build
+          path: build.tar.zst
+          compression-level: 0
+          retention-days: 7
+
+  publish:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # release assets
+      id-token: write # sign the attestation
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: web-build
+      - name: Name the archive after this run
+        run: mv build.tar.zst "build-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.tar.zst"
+      - name: Attest that this workflow built the archive
+        id: attest
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: build-*.tar.zst
+      - name: Publish the build in the release "web-build"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BUNDLE: ${{ steps.attest.outputs.bundle-path }}
+        run: |
+          asset="build-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.tar.zst"
+          cp "$BUNDLE" "$asset.sigstore.json"
+          jq -n --arg asset "$asset" --arg sha256 "$(sha256sum "$asset" | cut -d' ' -f1)" --arg commit "$GITHUB_SHA" \
+            '{asset: $asset, sha256: $sha256, commit: $commit}' | tee latest.json
+          gh release view web-build > /dev/null 2>&1 ||
+            gh release create web-build --target "$GITHUB_SHA" --prerelease --latest=false --title "Web build" \
+              --notes "Builds of the main branch, fetched by the web servers. latest.json names the current one."
+          # The archive goes first, so that latest.json never names a missing file.
+          gh release upload web-build "$asset" "$asset.sigstore.json"
+          gh release upload web-build latest.json --clobber
+          gh release view web-build --json assets \
+            --jq '[.assets[] | select(.name | startswith("build-"))] | sort_by(.createdAt) | .[:-6][].name' |
+            xargs -r -I{} gh release delete-asset web-build {} --yes

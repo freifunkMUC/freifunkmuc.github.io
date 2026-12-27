@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Wie mache ich mit?
+description: "In vier Schritten zum eigenen Freifunk-Knoten: Karte prüfen, empfohlenes Gerät kaufen, Firmware aufspielen und aufstellen. Mit Kaufberatung für Einsteiger."
 permalink: /mitmachen/
 classes: wide
 author_profile: false

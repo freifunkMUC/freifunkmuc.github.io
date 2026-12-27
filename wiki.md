@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Wiki
+sitemap: false
 ---
 
 <head>

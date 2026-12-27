@@ -115,7 +115,7 @@ Unser Kern ist das freie WLAN „muenchen.freifunk.net". Du kannst selbst einen 
 
 ## Hilfe und Kontakt
 
-- Du kommst nicht weiter? Schreib uns: **hilfe@ffmuc.bayern** oder über die [Kontaktseite](/kontakt/).
+- Du kommst nicht weiter? Schreib uns: **hilfe@ffmuc.net** oder über die [Kontaktseite](/kontakt/).
 - Komm zu unserem Online-Treffen: jeden letzten Mittwoch im Monat um 19:30 Uhr auf [meet.ffmuc.net/ffmuctreffen](https://meet.ffmuc.net/ffmuctreffen).
 - Alle Dienste auf einen Blick: [ffmuc.net/dienste](/dienste/)
 - Mehr Wechsel-Anleitungen von anderen Projekten: [Wechselrezepte auf di.day](https://di.day/de/wechselrezepte)
@@ -239,7 +239,7 @@ Our core is the free Wi-Fi network "muenchen.freifunk.net". You can set up your 
 
 ## Help and contact
 
-- Are you stuck? Write to us: **hilfe@ffmuc.bayern** or use the [contact page](/kontakt/).
+- Are you stuck? Write to us: **hilfe@ffmuc.net** or use the [contact page](/kontakt/).
 - Join our online meeting: every last Wednesday of the month at 7:30 PM on [meet.ffmuc.net/ffmuctreffen](https://meet.ffmuc.net/ffmuctreffen).
 - All services at a glance: [ffmuc.net/dienste](/dienste/)
 - More switching guides from other projects: [Switching recipes on di.day](https://di.day/en)
@@ -363,7 +363,7 @@ Notre cœur est le réseau Wi-Fi libre « muenchen.freifunk.net ». Tu peux inst
 
 ## Aide et contact
 
-- Tu es bloqué·e ? Écris-nous : **hilfe@ffmuc.bayern** ou utilise la [page de contact](/kontakt/).
+- Tu es bloqué·e ? Écris-nous : **hilfe@ffmuc.net** ou utilise la [page de contact](/kontakt/).
 - Rejoins notre rencontre en ligne : chaque dernier mercredi du mois à 19h30 sur [meet.ffmuc.net/ffmuctreffen](https://meet.ffmuc.net/ffmuctreffen).
 - Tous les services en un coup d'œil : [ffmuc.net/dienste](/dienste/)
 - Plus de guides de migration d'autres projets : [Recettes de migration sur di.day](https://di.day/en)
@@ -487,7 +487,7 @@ Nuestro núcleo es la red Wi-Fi libre «muenchen.freifunk.net». Puedes instalar
 
 ## Ayuda y contacto
 
-- ¿No avanzas? Escríbenos: **hilfe@ffmuc.bayern** o usa la [página de contacto](/kontakt/).
+- ¿No avanzas? Escríbenos: **hilfe@ffmuc.net** o usa la [página de contacto](/kontakt/).
 - Ven a nuestro encuentro en línea: cada último miércoles del mes a las 19:30 en [meet.ffmuc.net/ffmuctreffen](https://meet.ffmuc.net/ffmuctreffen).
 - Todos los servicios de un vistazo: [ffmuc.net/dienste](/dienste/)
 - Más guías de cambio de otros proyectos: [Recetas de cambio en di.day](https://di.day/en)
@@ -611,7 +611,7 @@ DI.DAY — це міжнародний рух за більшу цифрову �
 
 ## Допомога та контакт
 
-- Щось не виходить? Напиши нам: **hilfe@ffmuc.bayern** або скористайся [сторінкою контактів](/kontakt/).
+- Щось не виходить? Напиши нам: **hilfe@ffmuc.net** або скористайся [сторінкою контактів](/kontakt/).
 - Приходь на нашу онлайн-зустріч: щоостанньої середи місяця о 19:30 на [meet.ffmuc.net/ffmuctreffen](https://meet.ffmuc.net/ffmuctreffen).
 - Усі сервіси на одній сторінці: [ffmuc.net/dienste](/dienste/)
 - Більше посібників для переходу від інших проєктів: [Рецепти переходу на di.day](https://di.day/en)

@@ -71,7 +71,7 @@ Warum unser DNS?
 - **Datenschutzfreundlich:** Wir speichern keine Protokolle darüber, wer welche Seite aufruft, und verkaufen oder teilen keine DNS-Daten.
 - **Keine Zensur:** Wir filtern keine Inhalte.
 - **Verschlüsselt** mit DoH, DoT und DoQ.
-- **Gemeinnützig:** betrieben vom Verein Freie Netze München e.V., gelistet auf [European Alternatives](https://european-alternatives.eu/de/produkt/ffmuc-dns).
+- **Nicht kommerziell:** betrieben vom Verein Freie Netze München e.V., gelistet auf [European Alternatives](https://european-alternatives.eu/de/produkt/ffmuc-dns).
 
 **👉 [Jetzt einrichten auf dns-setup.ffmuc.net](https://dns-setup.ffmuc.net)**: mit einfachen Anleitungen für Windows, macOS, iPhone, Android, Linux, Browser und Router.
 

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Parker: path of your data</title>
+  <desc id="d">Clients connect to the Freifunk node. The node translates IPv4 to IPv6 (CLAT) and sends all traffic as IPv6 through a WireGuard tunnel to the gateway. The gateway translates back to IPv4 (NAT64), answers DNS (DNS64) and connects to the Internet.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#605e5c"/>
+    </marker>
+  </defs>
+  <rect width="960" height="360" fill="#ffffff"/>
+
+  <!-- Panel: Clients -->
+  <rect x="20" y="40" width="220" height="280" rx="6" fill="#f3f6fb" stroke="#c8d1dc"/>
+  <text x="36" y="66" font-size="15" font-weight="600" fill="#323130">Your devices</text>
+  <rect x="36" y="84" width="188" height="96" rx="4" fill="#fff" stroke="#c8d1dc"/>
+  <rect x="36" y="84" width="4" height="96" fill="#0078d4"/>
+  <text x="52" y="110" font-size="14" font-weight="600" fill="#323130">Phone / laptop</text>
+  <text x="52" y="132" font-size="13" fill="#605e5c">IPv6 only</text>
+  <text x="52" y="152" font-size="13" fill="#605e5c">own CLAT for IPv4 apps</text>
+  <text x="52" y="170" font-size="12" fill="#8a8886">(option 108)</text>
+  <rect x="36" y="200" width="188" height="96" rx="4" fill="#fff" stroke="#c8d1dc"/>
+  <rect x="36" y="200" width="4" height="96" fill="#8764b8"/>
+  <text x="52" y="226" font-size="14" font-weight="600" fill="#323130">Older device</text>
+  <text x="52" y="248" font-size="13" fill="#605e5c">IPv6 and</text>
+  <text x="52" y="268" font-size="13" fill="#605e5c">IPv4 10.80.96.x</text>
+
+  <!-- Panel: Node -->
+  <rect x="290" y="40" width="200" height="280" rx="6" fill="#f3f6fb" stroke="#c8d1dc"/>
+  <text x="306" y="66" font-size="15" font-weight="600" fill="#323130">Freifunk node</text>
+  <rect x="306" y="84" width="168" height="212" rx="4" fill="#fff" stroke="#c8d1dc"/>
+  <rect x="306" y="84" width="4" height="212" fill="#0078d4"/>
+  <text x="322" y="112" font-size="14" font-weight="600" fill="#323130">Small router</text>
+  <text x="322" y="136" font-size="13" fill="#605e5c">own IPv6 prefix</text>
+  <text x="322" y="156" font-size="13" fill="#605e5c">gives addresses</text>
+  <line x1="322" y1="176" x2="458" y2="176" stroke="#edebe9"/>
+  <text x="322" y="202" font-size="14" font-weight="600" fill="#323130">CLAT</text>
+  <text x="322" y="224" font-size="13" fill="#605e5c">IPv4 → IPv6</text>
+
+  <!-- Panel: Gateway -->
+  <rect x="560" y="40" width="190" height="280" rx="6" fill="#f3f6fb" stroke="#c8d1dc"/>
+  <text x="576" y="66" font-size="15" font-weight="600" fill="#323130">Freifunk gateway</text>
+  <rect x="576" y="84" width="158" height="96" rx="4" fill="#fff" stroke="#c8d1dc"/>
+  <rect x="576" y="84" width="4" height="96" fill="#107c10"/>
+  <text x="592" y="112" font-size="14" font-weight="600" fill="#323130">IPv6 routing</text>
+  <text x="592" y="136" font-size="13" fill="#605e5c">no change</text>
+  <rect x="576" y="200" width="158" height="96" rx="4" fill="#fff" stroke="#c8d1dc"/>
+  <rect x="576" y="200" width="4" height="96" fill="#107c10"/>
+  <text x="592" y="228" font-size="14" font-weight="600" fill="#323130">NAT64 · DNS64</text>
+  <text x="592" y="252" font-size="13" fill="#605e5c">IPv6 → IPv4</text>
+
+  <!-- Panel: Internet -->
+  <rect x="800" y="40" width="140" height="280" rx="6" fill="#f3f6fb" stroke="#c8d1dc"/>
+  <text x="816" y="66" font-size="15" font-weight="600" fill="#323130">Internet</text>
+  <rect x="816" y="84" width="108" height="96" rx="4" fill="#fff" stroke="#c8d1dc"/>
+  <text x="830" y="138" font-size="14" fill="#323130">IPv6 sites</text>
+  <rect x="816" y="200" width="108" height="96" rx="4" fill="#fff" stroke="#c8d1dc"/>
+  <text x="830" y="254" font-size="14" fill="#323130">IPv4 sites</text>
+
+  <!-- Arrows -->
+  <line x1="226" y1="132" x2="302" y2="150" stroke="#605e5c" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="226" y1="248" x2="302" y2="220" stroke="#605e5c" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="476" y1="190" x2="570" y2="190" stroke="#0078d4" stroke-width="3" marker-end="url(#a)"/>
+  <text x="523" y="345" font-size="12" fill="#0078d4" text-anchor="middle">WireGuard tunnel: IPv6 only</text>
+  <line x1="523" y1="196" x2="523" y2="330" stroke="#0078d4" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="736" y1="132" x2="812" y2="132" stroke="#605e5c" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="736" y1="248" x2="812" y2="248" stroke="#605e5c" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="480" y="24" font-size="13" fill="#605e5c" text-anchor="middle">IPv6 goes through unchanged. IPv4 travels as IPv6 (464XLAT).</text>
+</svg>

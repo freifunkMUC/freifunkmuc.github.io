@@ -2,6 +2,7 @@
 layout: single
 title: Spenden
 permalink: /spenden/
+sitemap: false
 ---
 
 <head>

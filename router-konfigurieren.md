@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Router konfigurieren
+description: "Freifunk-Router einrichten: Schritt-für-Schritt-Anleitung zur Konfiguration im Browser mit Expert Mode, Auto-Update und Zugangsdaten, ohne Vorkenntnisse."
 permalink: /router-konfigurieren/
 ---
 
