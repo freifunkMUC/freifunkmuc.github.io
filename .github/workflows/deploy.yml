@@ -13,7 +13,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: web-build
+  group: web-build-${{ github.ref }}
 
 jobs:
   build:
