@@ -12,5 +12,5 @@ die neue Version automatisch selbst installieren.
 Für alle anderen gibt aus auf der [Firmware](/firmware/) Seite die Download Links
 zur manuellen bzw. zur Erstinstallation.
 
-Zudem gibt aus auf unserer [Knotenkarte](/knotenkarte/) nun erweiterte Statistiken
+Zudem gibt aus auf unserer [Knotenkarte](https://map.ffmuc.net/) nun erweiterte Statistiken
 für einzelne Router. Einfach auf jeweiligen Namen in der Knotenliste klicken!
