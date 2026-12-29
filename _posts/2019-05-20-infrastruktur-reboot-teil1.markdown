@@ -21,7 +21,7 @@ Ihr koennt die neuen Segmente bequem im Setup des Knotens auswaehlen:
 
 ![Segmente Auswahl](/assets/posts/2019-05-20-new_segments.png)
 
-Eine Anleitung wie man das Segment per SSH wechselt findet ihr im [Wiki](https://ffmuc.net/wiki/p/Routerkonfiguration_via_SSH#site.conf.2FSegment_.C3.A4ndern).
+Eine Anleitung wie man das Segment per SSH wechselt findet ihr im [Wiki](https://ffmuc.net/wiki/knb:ssh#aendern_der_domain_des_segments).
 
 Die Segmentierung wurde vor Allem wegen dem viel zu hohen Management Traffic angegangen. Welche signifikante Änderung im Management Traffic diese Segmentierung hat, seht ihr im folgenden Screenshot.
 

@@ -12,6 +12,6 @@ Wir sind vierstellig! Nach nur 5 Monaten wurde die Knotenanzahl verdoppelt; heut
 
 Gratulation, wir dürfen uns gegenseitig auf die Schultern klopfen. Weiter so! An der Stelle auch ein großer Dank an alle, die sich für Freifunk engagieren.
 
-Freifunk München ist mittlerweile die zweitgrößte Community in Deutschland. Einhergehend mit dem Wachstum, möchten wir erneut auf unser [LiquidFeedback][lqfb] hinweisen, um technische und nicht-technische Entscheidungen innerhalb der Community zu treffen und transparent zu dokumentieren.
+Freifunk München ist mittlerweile die zweitgrößte Community in Deutschland. Einhergehend mit dem Wachstum, möchten wir erneut auf unser LiquidFeedback hinweisen, um technische und nicht-technische Entscheidungen innerhalb der Community zu treffen und transparent zu dokumentieren.
 
-[lqfb]: https://ffmuc.net/wiki/p/Liquid-Feedback
+

@@ -11,7 +11,7 @@ Für die Einrichtung des Routers werden keine technischen Kenntnisse benötigt. 
 
 Dein Router sollte das Freifunk-Betriebssystem (die “Firmware”) bereits installiert haben. Falls dein Router noch keine Freifunk-Firmware installiert hat, findest du [hier](/router-flashen/) eine Schritt-für-Schritt-Anleitung. Alternativ helfen wir Dir natürlich auch gerne auf einem [Freifunk-Treffen](/kontakt/).
 
-Wenn du noch nicht im [Konfigurationsmodus](https://ffmuc.net/wiki/p/Routerkonfiguration_via_UI) bist, drücke die Reset-Taste am Router solange bis alle Lampen am Router kurz aufleuchten. Der Router startet dann neu in den Konfigurationsmodus.
+Wenn du noch nicht im [Konfigurationsmodus](https://ffmuc.net/wiki/knb:gui) bist, drücke die Reset-Taste am Router solange bis alle Lampen am Router kurz aufleuchten. Der Router startet dann neu in den Konfigurationsmodus.
 
 ## Router einrichten
 
@@ -21,7 +21,7 @@ Deinem Router liegen ein Steckernetzteil (1) und ein LAN-Kabel (2) bei.
 
 ![Ueberblick](/assets/router-flashen/guide-17.jpg)
 
-Schließe zuerst den Router mit dem Steckernetzteil (1) an eine Steckdose an. [Verbinde](https://ffmuc.net/wiki/p/Routerkonfiguration_via_UI#Verkabeln) dann den Router mit dem beiliegenden LAN-Kabel (2) mit Deinem Computer. Stecke es dabei am Router in eine gelbe Buchse.
+Schließe zuerst den Router mit dem Steckernetzteil (1) an eine Steckdose an. [Verbinde](https://ffmuc.net/wiki/knb:gui#verkabelung) dann den Router mit dem beiliegenden LAN-Kabel (2) mit Deinem Computer. Stecke es dabei am Router in eine gelbe Buchse.
 
 ![LAN-Buchsen](/assets/router-flashen/guide-15.jpg)
 
@@ -115,7 +115,7 @@ Solltest du Fragen oder Probleme haben oder Einträge deines Knoten ändern woll
 
 ## Noch ein wichtiger Hinweis zum Schluss
 
-Das Freifunk-Netz wird getunnelt. Wo Deine Pakete wieder ins Internet entlassen werden können wir nicht beeinflussen und wird von unseren VPN-Providern bestimmt. Möglicherweise liegt der VPN-Endpunkt im Ausland (z.B. Niederlande oder Schweden). Das kann bedeuten, dass dich Facebook, Googlemail, etc. warnen, du seist im Ausland. Erschrick nicht, obwohl in manchen Warnungen von „Hackerangriffen“ etc. die Rede ist. Das ist ganz normal und es soll auch so sein. Diese Maßnahme schützt Freifunk vor ungerechtfertigten Abmahnungen wegen der [Störerhaftung](https://ffmuc.net/wiki/p/Argumentationshilfe_Freifunk#St.C3.B6rerhaftung). Es gibt auch VPN-Endpunkte in Deutschland. Auch da nicht erschrecken, da die Gerichtsbarkeit des VPN-Betreibers zählt, nicht der Ort wo er seine Router aufstellt.
+Das Freifunk-Netz wird getunnelt. Wo Deine Pakete wieder ins Internet entlassen werden können wir nicht beeinflussen und wird von unseren VPN-Providern bestimmt. Möglicherweise liegt der VPN-Endpunkt im Ausland (z.B. Niederlande oder Schweden). Das kann bedeuten, dass dich Facebook, Googlemail, etc. warnen, du seist im Ausland. Erschrick nicht, obwohl in manchen Warnungen von „Hackerangriffen“ etc. die Rede ist. Das ist ganz normal und es soll auch so sein. Diese Maßnahme schützt Freifunk vor ungerechtfertigten Abmahnungen wegen der Störerhaftung. Es gibt auch VPN-Endpunkte in Deutschland. Auch da nicht erschrecken, da die Gerichtsbarkeit des VPN-Betreibers zählt, nicht der Ort wo er seine Router aufstellt.
 
 Weitere Informationen dazu findest du in der [FAQ](/faq/).
 
