@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Infomaterial
+description: "Infomaterial von Freifunk München zum Herunterladen: Logo, Druckvorlagen für Flyer, Sticker und Nachbarschaftsbriefe."
 permalink: /verbreiten/
 classes: wide
 author_profile: false

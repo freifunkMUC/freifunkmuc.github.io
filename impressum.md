@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Impressum
+description: "Impressum der Freie Netze München e. V.: Anschrift, Registereintrag, Kontakt, Haftungsausschluss und zentrale Kontaktstelle nach dem Digital Services Act."
 permalink: /impressum/
 ---
 

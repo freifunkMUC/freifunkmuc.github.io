@@ -1,6 +1,7 @@
 ---
 layout: single
 title: DNS-Privacy
+description: "Datenschutz und Nutzungsbedingungen der öffentlichen DNS-Resolver von Freifunk München: Protokolle, Logging, Speicherdauer, Filterung und DNSSEC."
 permalink: /dns-privacy/
 ---
 

@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Router flashen
+description: "Router flashen: Anleitung mit Bildern, um die Freifunk-Firmware herunterzuladen und über die Weboberfläche des Routers zu installieren."
 permalink: /router-flashen/
 ---
 

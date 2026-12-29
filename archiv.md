@@ -1,6 +1,7 @@
 ---
 layout: single
 title: Archiv
+description: "Alle Neuigkeiten von Freifunk München, nach Jahren sortiert."
 permalink: /archiv/
 author_profile: false
 classes: wide
