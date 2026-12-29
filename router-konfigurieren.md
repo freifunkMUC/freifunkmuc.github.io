@@ -66,9 +66,7 @@ Auf Grund der Größe von Freifunk München ist das Netz in mehrere Segmente unt
 
 In der Mitte befindet sich `München Stadt` und außen rum die jeweiligen Himmelsrichtungen, danach folgt das Umland mit seinen Himmelsrichtungen. Auf Grund der hohen Knotendichte in `Gauting` und `Freising` haben diese beiden Kreise jeweils extra Segmente erhalten. Die Unterteilungen halten sich nicht strikt an Stadtgrenzen, sondern sind so gewählt dass eine möglichst gute Verteilung der Knoten stattfindet.
 
-Für alle Knoten die in keines der aufgezeigten Segmente passen gibt es das Segment `Welt`.
-
-![Segment Übersicht](/assets/segmente_map.png)
+Für alle Knoten die in keines der genannten Segmente passen gibt es das Segment `Welt`.
 
 ##### Mesh-VPN aktivieren (empfohlen)
 
