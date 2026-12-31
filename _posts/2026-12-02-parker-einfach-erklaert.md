@@ -4,9 +4,10 @@ title: "Parker einfach erklärt: Warum hat mein Handy nur IPv6?"
 date: 2026-12-02 08:00:00 +0100
 categories: freifunkmuc firmware
 translations: [en, fr, es, ua]
+description: "Kurz gesagt: Viele Knoten nutzen jetzt die neue Firmware Parker (aktuell v2026.11.3-parker15). Parker baut das Netz anders auf als die klassische Firmware…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 **Kurz gesagt:** Viele Knoten nutzen jetzt die neue Firmware **Parker** (aktuell **v2026.11.3-parker15**). Parker baut das Netz anders auf als die klassische Firmware: Jeder Knoten routet selbst, IPv6 kommt zuerst, und IPv4 läuft über IPv6. Das merkt ihr auf euren Geräten. Darum fragt ihr uns oft: „Warum hat mein Handy nur IPv6?“ oder „Geht IPv4 noch?“. Hier zeigen wir, was sich geändert hat, warum wir es so gebaut haben und was ihr bei Problemen prüfen könnt.
 
@@ -51,7 +52,7 @@ Eine App geht trotzdem nicht? Sag uns den Namen der App und dein Gerät (siehe u
 
 ## Was ist anders als mit der alten Firmware?
 
-| | Alte Firmware | Parker |
+| Merkmal | Alte Firmware | Parker |
 |---|---|---|
 | Netz | Ein großes gemeinsames Netz für alle Knoten einer Domäne | Jeder Knoten hat ein eigenes Netz und routet |
 | IPv4 für Clients | Vom Gateway, über das ganze Netz | Vom eigenen Knoten, unterwegs als IPv6 |
@@ -102,7 +103,7 @@ Eine App geht trotzdem nicht? Sag uns den Namen der App und dein Gerät (siehe u
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 **In short:** Many nodes now use the new firmware **Parker** (currently **v2026.11.3-parker15**). Parker builds the network differently from the classic firmware: each node routes by itself, IPv6 comes first, and IPv4 travels over IPv6. You see this on your devices. So you often ask us: "Why does my phone only have IPv6?" or "Does IPv4 still work?". This post shows what changed, why we built it this way and what you can check when something does not work.
 
@@ -147,7 +148,7 @@ An app still does not work? Tell us the name of the app and your device (see bel
 
 ## What is different from the old firmware?
 
-| | Old firmware | Parker |
+| Feature | Old firmware | Parker |
 |---|---|---|
 | Network | One large shared network for all nodes of a domain | Each node has its own network and routes |
 | IPv4 for clients | From the gateway, over the full network | From your own node, sent as IPv6 |
@@ -198,7 +199,7 @@ An app still does not work? Tell us the name of the app and your device (see bel
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 **En bref :** Beaucoup de nœuds utilisent maintenant le nouveau firmware **Parker** (version actuelle **v2026.11.3-parker15**). Parker construit le réseau autrement que le firmware classique : chaque nœud fait lui-même le routage, l'IPv6 passe en premier et l'IPv4 passe par l'IPv6. Vous le voyez sur vos appareils. C'est pourquoi vous nous demandez souvent : « Pourquoi mon téléphone n'a que de l'IPv6 ? » ou « Est-ce que l'IPv4 fonctionne encore ? ». Cet article montre ce qui a changé, pourquoi nous l'avons construit ainsi et ce que vous pouvez vérifier en cas de problème.
 
@@ -243,7 +244,7 @@ Une application ne fonctionne toujours pas ? Donnez-nous le nom de l'application
 
 ## Qu'est-ce qui change par rapport à l'ancien firmware ?
 
-| | Ancien firmware | Parker |
+| Caractéristique | Ancien firmware | Parker |
 |---|---|---|
 | Réseau | Un grand réseau partagé pour tous les nœuds d'un domaine | Chaque nœud a son propre réseau et route |
 | IPv4 pour les clients | De la passerelle, à travers tout le réseau | De votre propre nœud, transporté en IPv6 |
@@ -294,7 +295,7 @@ Une application ne fonctionne toujours pas ? Donnez-nous le nom de l'application
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 **En resumen:** Muchos nodos usan ahora el nuevo firmware **Parker** (versión actual **v2026.11.3-parker15**). Parker construye la red de otra forma que el firmware clásico: cada nodo hace su propio enrutamiento, IPv6 va primero e IPv4 viaja sobre IPv6. Lo notáis en vuestros dispositivos. Por eso nos preguntáis a menudo: «¿Por qué mi móvil solo tiene IPv6?» o «¿Funciona todavía IPv4?». Este artículo muestra qué ha cambiado, por qué lo hemos construido así y qué podéis comprobar si algo falla.
 
@@ -339,7 +340,7 @@ Nuestras direcciones IPv6 empiezan por **`2001:678:ed0:`** (Múnich) o **`2001:6
 
 ## ¿Qué cambia respecto al firmware antiguo?
 
-| | Firmware antiguo | Parker |
+| Característica | Firmware antiguo | Parker |
 |---|---|---|
 | Red | Una gran red compartida para todos los nodos de un dominio | Cada nodo tiene su propia red y enruta |
 | IPv4 para clientes | Del gateway, a través de toda la red | De tu propio nodo, transportado como IPv6 |
@@ -390,7 +391,7 @@ Nuestras direcciones IPv6 empiezan por **`2001:678:ed0:`** (Múnich) o **`2001:6
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 **Коротко:** Багато вузлів тепер використовують нову прошивку **Parker** (поточна версія **v2026.11.3-parker15**). Parker будує мережу інакше, ніж класична прошивка: кожен вузол сам виконує маршрутизацію, IPv6 іде першим, а IPv4 передається через IPv6. Ви бачите це на своїх пристроях. Тому ви часто питаєте нас: «Чому мій телефон має лише IPv6?» або «Чи працює ще IPv4?». Ця стаття показує, що змінилося, чому ми так це побудували і що ви можете перевірити, якщо щось не працює.
 
@@ -435,7 +436,7 @@ Nuestras direcciones IPv6 empiezan por **`2001:678:ed0:`** (Múnich) o **`2001:6
 
 ## Що змінилося порівняно зі старою прошивкою?
 
-| | Стара прошивка | Parker |
+| Параметр | Стара прошивка | Parker |
 |---|---|---|
 | Мережа | Одна велика спільна мережа для всіх вузлів домену | Кожен вузол має власну мережу і маршрутизує |
 | IPv4 для клієнтів | Від шлюзу, через усю мережу | Від власного вузла, передається як IPv6 |

@@ -4,9 +4,10 @@ title: "Firmware-Update am 1. August: Bekannter Fehler im Update-Prozess - manue
 date: 2026-07-02 12:00:00
 categories: freifunkmuc firmware
 translations: [en]
+description: "Am 1. August 2026 verteilen wir per automatischem Update die Firmware v2025.12.3 an alle Knoten. Es handelt sich um ein kleines Wartungsupdate mit einer…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 **Liebe Freifunkerinnen und Freifunker,**
 
@@ -89,7 +90,7 @@ Euer Freifunk München Team
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 On **August 1, 2026** we will roll out firmware **v2025.12.3** to all nodes via **automatic update**. This is a small maintenance release with one important fix: it addresses a bug that can affect the update process itself.
 

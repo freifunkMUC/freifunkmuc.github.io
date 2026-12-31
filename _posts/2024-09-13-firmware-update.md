@@ -3,6 +3,7 @@ layout: posts
 title: "Firmware Rollout auf v2024.9.1"
 date: 2024-09-13 10:00:00
 categories: freifunkmuc
+description: "Momentan befindet sich die Version v2024.9.1 für stable/testing/experimental sowie v2024.9.1-next für den next Branch im Rollout. Hier werden die Geräte alle…"
 ---
 
 Momentan befindet sich die Version **v2024.9.1** für stable/testing/experimental sowie **v2024.9.1-next** für den next Branch im Rollout.  

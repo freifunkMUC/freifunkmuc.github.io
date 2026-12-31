@@ -4,9 +4,10 @@ title: "DID Digital Independence Day"
 date: 2026-01-02 10:00:00
 categories: freifunkmuc
 translations: [en, fr, es, ua]
+description: "Diesen Sonntag am 04.01.2026 startet der erste Digital Independence Day. Beim 39. Chaos Communication Congress hatte der Autor Marc-Uwe Kling dazu…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## Digital Independence Day - immer am 1. Sonntag im Monat
 
@@ -47,7 +48,7 @@ Wenn ihr unsere Arbeit unterstützen möchtet, würden wir uns über eine [Spend
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Digital Independence Day - every first Sunday of the month
 
@@ -88,7 +89,7 @@ If you would like to support our work, we would appreciate a [donation](https://
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Digital Independence Day - chaque premier dimanche du mois
 
@@ -129,7 +130,7 @@ Si vous souhaitez soutenir notre travail, nous apprécierions un [don](https://s
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Digital Independence Day - cada primer domingo del mes
 
@@ -170,7 +171,7 @@ Si desea apoyar nuestro trabajo, agradeceríamos una [donación](https://spende.
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## День цифрової незалежності - щопершої неділі місяця
 

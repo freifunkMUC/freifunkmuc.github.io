@@ -3,6 +3,7 @@ layout: posts
 title: "Freifunk bringt freies WLAN in das Ankunftszentrum im Euro-Industriepark"
 date: 2016-07-01 12:00:00
 categories: freifunkmuc
+description: "München, 01.07.2016 (lm). Endstation der Flucht ist in Bayern oft das Ankunftszentrum im Euro-Industriepark. Hier haben die Geflüchteten das erste Mal die…"
 ---
 
 **München, 01.07.2016 (lm). Endstation der Flucht ist in Bayern oft das Ankunftszentrum im Euro-Industriepark. Hier haben die Geflüchteten das erste Mal die Gelegenheit etwas zur Ruhe zu kommen. Sie werden mit Essen versorgt, medizinisch untersucht und behördlich registriert. In den Wartezeiten können die Geflüchteten jetzt über Freifunk-WLAN-Hotspots online gehen. Die Freifunker haben ehrenamtlich freies WLAN aufgebaut und so die Möglichkeit geschaffen, dass Geflüchtete einfach und kostenlos mit ihrer Familie Kontakt aufnehmen und ein Lebenszeichen senden können.**

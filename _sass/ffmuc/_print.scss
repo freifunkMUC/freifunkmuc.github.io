@@ -1,0 +1,74 @@
+// ==========================================================================
+//  Print
+// ==========================================================================
+
+@media print {
+  :root {
+    --ff-bg: #ffffff;
+    --ff-bg-subtle: #ffffff;
+    --ff-bg-sunken: #ffffff;
+    --ff-bg-tint: #ffffff;
+    --ff-text: #000000;
+    --ff-text-muted: #333333;
+    --ff-link: #000000;
+    --ff-border: #999999;
+    --ff-border-ui: #666666;
+    --ff-shadow-sm: none;
+    --ff-shadow-md: none;
+    --ff-shadow-lg: none;
+  }
+
+  .ff-masthead,
+  .ff-footer,
+  .ff-skip-links,
+  .ff-langbar,
+  .page__share,
+  .page__related,
+  .pagination,
+  .ff-pager,
+  .ff-postnav,
+  .ff-theme-toggle,
+  .ff-nav-toggle,
+  .ff-embed {
+    display: none !important;
+  }
+
+  body {
+    font-size: 11pt;
+  }
+
+  .page__inner-wrap,
+  .archive,
+  .ff-shell {
+    max-width: none;
+    padding: 0;
+  }
+
+  // Print the destination of content links; navigation chrome is gone, so
+  // these are the ones a reader may want to follow.
+  .page__content a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    word-break: break-all;
+  }
+
+  .ff-card,
+  .ff-panel,
+  .archive__item,
+  .ff-banner {
+    border: 1px solid #999999;
+    break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  pre,
+  blockquote,
+  table {
+    break-inside: avoid;
+  }
+}

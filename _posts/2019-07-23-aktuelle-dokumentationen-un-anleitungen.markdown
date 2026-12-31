@@ -3,6 +3,7 @@ layout: posts
 title: "Aktuelle Anleitungen und Dokumentationen im WIKI"
 date: 2019-07-23 16:00:00
 categories: freifunkmuc
+description: "Einige werden es schon mitbekommen haben: Auf unserer Homepage wird die Erstinstallation und -konfiguration eines neuen Freifunkrouters an Hand eines…"
 ---
 
 Einige werden es schon mitbekommen haben: Auf unserer Homepage wird die Erstinstallation und -konfiguration eines neuen Freifunkrouters an Hand eines TL-WR841ND beschrieben. Diese Routergeneration ist jedoch [in die Jahre gekommen](https://ffmuc.net/freifunkmuc/2019/07/11/austausch-aelterer-geraete/) und ist hardwaretechnisch auf lange Sicht nicht mehr zu empfehlen.

@@ -1,0 +1,103 @@
+# Publishes the site to GitHub Pages (www.freie-netze.org).
+#
+# This has to be an Actions workflow, not Pages' own branch build. That build
+# uses the `github-pages` gem, which is Jekyll 3 with the old Ruby Sass, and
+# this site is Jekyll 4.4 with dart-sass. Ruby Sass does not know `@use`, so
+# `assets/css/main.scss` came out as its own 13 bytes of source text and every
+# page was served unstyled.
+#
+# Needs the repository setting Pages -> Build and deployment -> Source set to
+# "GitHub Actions". While it is on "Deploy from a branch", this workflow is
+# ignored and the broken legacy build keeps running.
+#
+# Testing a branch live stays possible, and does not need the Pages source to
+# be repointed any more: run this workflow by hand (Actions -> Pages -> Run
+# workflow) and pick the branch. What it publishes is that branch, built the
+# same way main is. Pushing to main publishes main again.
+
+name: Pages
+
+on:
+  push:
+    # redesign/accessible-token-styles steht hier, weil www.freie-netze.org
+    # bewusst diesen Branch ausliefert, solange er getestet wird. Nach dem
+    # Merge faellt die Zeile weg und nur noch main veroeffentlicht.
+    branches: [main, redesign/accessible-token-styles]
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: "Warum dieser Branch live geht (erscheint im Lauf-Protokoll)"
+        required: false
+        default: "Livetest eines Branches"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Say what is being published
+        run: |
+          echo "Branch: ${{ github.ref_name }}"
+          echo "Grund:  ${{ inputs.reason || 'Push auf main' }}"
+
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # Full history: _plugins/post_modified.rb reads the commit dates of
+          # the posts. On a shallow checkout it sets no date rather than a
+          # wrong one, so the field would silently disappear.
+          fetch-depth: 0
+
+      - name: Set up Ruby environment
+        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+
+      - name: Configure Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - name: Build Jekyll site
+        run: bundle exec jekyll build --trace
+        env:
+          JEKYLL_ENV: production
+
+      - name: Fail if the stylesheet did not compile
+        # The failure this workflow exists for was silent: a 13-byte CSS file
+        # and 161 pages that still built fine. Check the output, not the exit
+        # code.
+        run: |
+          css=_site/assets/css/main.css
+          [ -f "$css" ] || { echo "$css fehlt"; exit 1; }
+          size=$(wc -c < "$css")
+          echo "main.css: $size bytes"
+          [ "$size" -ge 10000 ] || { echo "main.css ist zu klein, Sass hat nicht kompiliert"; exit 1; }
+          grep -q '@use' "$css" && { echo "main.css enthaelt noch @use, also unkompiliertes Sass"; exit 1; }
+          exit 0
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -3,6 +3,7 @@ layout: posts
 title: "Bitte abstimmen fürs Gewinnspiel 2020"
 date: 2020-07-09 10:00:00
 categories: freifunkmuc
+description: "Nachdem wir durch #Corona und unseren dafür eingerichteten Konferenzserver meet.ffmuc.net etwas abgelenkt waren, kommt jetzt endlich die Abstimmung zu den…"
 ---
 
 Nachdem wir durch #Corona und unseren dafür eingerichteten Konferenzserver [meet.ffmuc.net](/freifunkmuc/2020/03/21/meet/) etwas abgelenkt waren, kommt jetzt endlich die Abstimmung zu den Projekten! [Wie angekündigt](/freifunkmuc/2020/02/28/gewinnspiel/) verlosen wir einen Unifi AC-Mesh für den ersten und einen GL.iNET B1300 für den zweiten Platz.

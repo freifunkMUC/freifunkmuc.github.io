@@ -4,9 +4,10 @@ title: "Freifunk Meet: Reservierte Räume auf der Startseite und bessere Bildsch
 date: 2026-11-14 08:00:00 +0100
 categories: freifunkmuc meet
 translations: [en, fr, es, ua]
+description: "Deine reservierten Räume findest du jetzt direkt auf der Startseite von meet.ffmuc.net. In der Desktop-App gibt es das schon unter Meine Räume. Jetzt kann…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 **Hallo zusammen,**
 
@@ -75,7 +76,7 @@ Wir freuen uns über euer Feedback!
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 **Hello everyone,**
 
@@ -144,7 +145,7 @@ We look forward to your feedback!
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 **Bonjour à toutes et à tous !**
 
@@ -213,7 +214,7 @@ Vos retours sont les bienvenus !
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 **¡Hola a todos!**
 
@@ -282,7 +283,7 @@ Todos los cambios están en [ffmuc-salt-public](https://github.com/freifunkMUC/f
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 **Привіт усім!**
 

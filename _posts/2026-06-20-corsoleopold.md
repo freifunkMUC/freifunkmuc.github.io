@@ -4,9 +4,10 @@ title: "Besucht uns auf dem Corso Leopold am 20-21.06.2026"
 date: 2026-06-20 08:00:00 +0200
 categories: events
 translations: [en, fr, es, ua]
+description: "Auch dieses Wochenende ist Freifunk Muenchen wieder auf dem Corso Leopold mit einem Stand vertreten."
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## Corso Leopold: Besucht uns dieses Wochenende
 
@@ -34,7 +35,7 @@ Wir freuen uns auf euch!
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Corso Leopold: Meet us this weekend
 
@@ -62,7 +63,7 @@ We are looking forward to seeing you!
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Corso Leopold : venez nous voir ce week-end
 
@@ -90,7 +91,7 @@ Au plaisir de vous rencontrer !
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Corso Leopold: ven a vernos este fin de semana
 
@@ -118,7 +119,7 @@ Te esperamos!
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Corso Leopold: zustrinemosya tsikh vykhidnykh
 

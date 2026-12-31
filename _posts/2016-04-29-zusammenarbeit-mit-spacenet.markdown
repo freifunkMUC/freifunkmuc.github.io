@@ -3,6 +3,7 @@ layout: posts
 title: "SpaceNet unterstützt eine der größten deutschen Freifunk-Communities"
 date: 2016-04-29 14:00:00
 categories: freifunkmuc
+description: "München, 29. April 2016. Die Freifunk-Initiative für den Aufbau freier Funk-Netzwerke will Flüchtlingen per WLAN einen kostenlosen Internetzugang zur…"
 ---
 
 **München, 29. April 2016. Die Freifunk-Initiative für den Aufbau freier Funk-Netzwerke will Flüchtlingen per WLAN einen kostenlosen Internetzugang zur Verfügung stellen. Der Münchener Internetprovider SpaceNet unterstützt die Freifunker, um den Bedarf nach WLAN-Kapazitäten zu bewältigen.**
@@ -31,4 +32,4 @@ Freifunk-Netze sind „Selbstmach”-Netze. Für den Aufbau nutzen Teilnehmer au
 
 Weitere Infos über die Community und Technik unter: [https://ffmuc.net](https://ffmuc.net) und deutschlandweit [https://www.freifunk.net](https://www.freifunk.net)
 
-**Quelle: [Pressemitteilung der SpaceNet AG vom 29. April 2016](https://www.space.net/it-expertenwissen/aktuelles/unternehmen/detail-unternehmensnews/titel/spacenet-unterstuetzt-eine-der-groessten-deutschen-freifunk-communities/News/detail/index.html?actbackPid=1247&cHash=1dcaab9cec56b4b76ee0d95002793cb3)**
+**Quelle: [Pressemitteilung der SpaceNet AG vom 29. April 2016](https://web.archive.org/web/20190722012208/https://www.space.net/it-expertenwissen/netzheimer-news/unternehmens-news/detail-unternehmensnews/titel/spacenet-unterstuetzt-eine-der-groessten-deutschen-freifunk-communities/News/detail/index.html?actbackPid=1247&cHash=067c6bb7b8c4e220cd2dc95922c6cc88)**

@@ -3,6 +3,7 @@ layout: posts
 title: "Upgrade Uplink auf 2 Gbit/s"
 date: 2019-02-27 12:31:18
 categories: freifunkmuc
+description: "Auf Grund der fleissigen Arbeiten des neuen Infrastruktur Teams wurde festgestellt, dass unsere Bandbreite zwar zwischen 600-800 Mbit/s in den Peaks liegt…"
 ---
 
 Auf Grund der fleissigen Arbeiten des neuen Infrastruktur Teams wurde festgestellt, dass unsere Bandbreite zwar zwischen 600-800 Mbit/s in den Peaks liegt. Jedoch zwischenzeitlich in kurzen Bursts das Limit von 1 Gbit/s erreichten, was zu massivem Packetloss geführt hat.

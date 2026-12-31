@@ -3,13 +3,14 @@ layout: posts
 title: "Viele Neuigkeiten und 1500 Knoten online"
 date: 2016-03-13 14:00:00
 categories: freifunkmuc
+description: "In dieser Woche waren 1500 Knoten online!"
 ---
 
 In dieser Woche waren 1500 Knoten online!
 
 ![1500 Knoten](/assets/posts/2016-03-11-1500-knoten.png)
 
-Kleine Historie: [Am 12.05.2015](https://ffmuc.net/freifunkmuc/2015/05/12/500-Knoten-im-Netz/) hatten wir gerade 502 Knoten online mit 505 Clients, somit haben wir in 10 Monaten mehr als 1000 Freifunk-Hotspots dazugewonnen.
+Kleine Historie: [Am 12.05.2015]({% post_url 2015-05-12-500-Knoten-im-Netz %}) hatten wir gerade 502 Knoten online mit 505 Clients, somit haben wir in 10 Monaten mehr als 1000 Freifunk-Hotspots dazugewonnen.
 
 Das freut uns sehr. Freifunk trifft klar einen Nerv. Das Konzept kommt an. An der Stelle auch ein großer Dank an alle, die sich für Freifunk engagieren.
 
@@ -18,7 +19,7 @@ Mehr dazu in einem detaillierten Beitrag in der nächsten Woche.
 
 Auch sonst gibt es viele Neuigkeiten:
 
-- Der Stadtrat der Landeshauptstadt München hat [am 09.12.2015 entschieden](http://www.ris-muenchen.de/RII/RII/ris_vorlagen_dokumente.jsp?risid=3849882): Freifunk soll in alle Flüchtlingseinrichtungen kommen, die nicht mit M-WLAN ausgestattet werden.
+- Der Stadtrat der Landeshauptstadt München hat [am 09.12.2015 entschieden](https://web.archive.org/web/20210919061056/http://www.ris-muenchen.de/RII/RII/ris_vorlagen_dokumente.jsp?risid=3849882): Freifunk soll in alle Flüchtlingseinrichtungen kommen, die nicht mit M-WLAN ausgestattet werden.
 
 - Die Stadt München und Freifunk München arbeiten deshalb gerade an einer Vereinbarung, um den Aufbau dieser Versorgung zu regeln.
 
@@ -34,13 +35,13 @@ Auch sonst gibt es viele Neuigkeiten:
 
 - In Vorbereitung auf all' diese Herausforderungen und Chancen haben wir dank vieler Spender neue Server und Systeme aufgebaut und diese bei unserem Unterstützer, der Münchner [SpaceNet AG][spacenet], untergebracht.
 
-- Mit unserer Firmware für die Router sind wir nahe am Puls der Gluon-Entwicklung, aktuell derzeit [v2016.1.2](http://gluon.readthedocs.org/en/v2016.1.2/releases/v2016.1.2.html).
+- Mit unserer Firmware für die Router sind wir nahe am Puls der Gluon-Entwicklung, aktuell derzeit [v2016.1.2](https://gluon.readthedocs.org/en/v2016.1.2/releases/v2016.1.2.html).
 
 Es bleibt spannend!
 
 Kommende Termine bitte schon vormerken:
 
 - Am **30.03.2016** ist unser allmonatliches Treffen.
-- Wir sind -wie letztes Jahr- am **11./12.06.2016** mit einem Stand auf dem [Corso Leopold](http://corso-leopold.de/) vertreten.
+- Wir sind -wie letztes Jahr- am **11./12.06.2016** mit einem Stand auf dem [Corso Leopold](https://corso-leopold.de/) vertreten.
 
 [spacenet]: https://www.space.net/

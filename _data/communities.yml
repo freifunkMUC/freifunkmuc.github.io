@@ -1,0 +1,57 @@
+# Freifunk-Gruppen in der Region
+#
+# Quelle: Abschnitt "GRUPPEN VOR ORT" im Freifunk-München-Wiki,
+# https://ffmuc.net/wiki/doku.php?id=start
+#
+# Alle hier gelisteten Gruppen funken über unsere Infrastruktur: unsere
+# Firmware, unsere Gateways, unser Transit. Organisatorisch sind sie
+# unterschiedlich aufgestellt, und genau das beschreibt `org_type`:
+#
+#   verein   eigener eingetragener Verein
+#   traeger  getragen von einem anderen Verein; `org` nennt ihn
+#   gruppe   Ehrenamtliche vor Ort ohne eigene Rechtsform
+#
+# `org` bitte nur für Organisationen setzen, nie für Privatpersonen: die
+# Namen in den Impressen der Gruppen gehören uns nicht und haben auf
+# unserer Seite nichts verloren.
+#
+# Stand: Dezember 2026. Wenn sich bei einer Gruppe die Rechtsform ändert,
+# gehört das hier aktualisiert, nicht in der Tabelle im Include.
+
+- name: "Freifunk Augsburg"
+  region: "Augsburg"
+  org_type: gruppe
+  url: "https://chat.ffmuc.net/freifunk/channels/freifunk-augsburg"
+  url_label: "Chat-Kanal"
+
+- name: "Freifunk Dillingen-Donau"
+  region: "Dillingen a.d. Donau und Stadtteile"
+  org_type: gruppe
+  url: "https://freifunk-dillingen-donau.de/"
+
+- name: "Freifunk Donau-Ries"
+  region: "Landkreis Donau-Ries"
+  org_type: verein
+  org: "Freifunk Donau-Ries e.&nbsp;V."
+  url: "https://www.freifunk-donau-ries.de/"
+
+- name: "Freifunk Ebersberg"
+  region: "Landkreis Ebersberg"
+  org_type: gruppe
+
+- name: "Freifunk Freising"
+  region: "Freising"
+  org_type: traeger
+  org: "Aktive City Freising e.&nbsp;V."
+  url: "https://www.freisingfunkt.de/start.html"
+  url_label: "freising funkt"
+
+- name: "Freifunk Ulm"
+  region: "Ulm und Neu-Ulm"
+  org_type: gruppe
+  url: "https://www.freifunk-ulm.de/doku.php?id=start"
+
+- name: "Freifunk Wertingen"
+  region: "Wertingen und Umgebung"
+  org_type: gruppe
+  url: "https://ideenschmiede-wertingen.de/freifunk.html"

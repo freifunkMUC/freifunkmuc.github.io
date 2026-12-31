@@ -1,0 +1,849 @@
+@use "mixins" as *;
+
+// ==========================================================================
+//  Components
+// ==========================================================================
+
+// --- Cards ----------------------------------------------------------------
+.ff-cards {
+  @include ff-grid(17rem);
+  max-width: none;
+}
+
+.ff-cards--two {
+  @include ff-grid(22rem);
+}
+
+.ff-cards--wide {
+  @include ff-grid(26rem);
+}
+
+.ff-card {
+  @include ff-surface;
+  display: flex;
+  flex-direction: column;
+  padding: var(--ff-space-5);
+  box-shadow: var(--ff-shadow-sm);
+  transition: box-shadow var(--ff-speed) var(--ff-ease),
+    border-color var(--ff-speed) var(--ff-ease),
+    transform var(--ff-speed) var(--ff-ease);
+
+  > * + * {
+    margin-top: var(--ff-space-3);
+  }
+}
+
+// A whole card as one link. The entire block is the target, which is kinder
+// to a shaky hand than a 90px "read more" at the bottom.
+a.ff-card {
+  color: inherit;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    background: var(--ff-bg-tint);
+    border-color: var(--ff-text);
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+.ff-card__title {
+  font-size: 1.15rem;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      color: var(--ff-link);
+      text-decoration: underline;
+    }
+  }
+}
+
+.ff-card__text {
+  color: var(--ff-text-muted);
+  font-size: 0.97rem;
+  flex: 1 1 auto;
+}
+
+.ff-card__cta {
+  margin-top: auto;
+  padding-top: var(--ff-space-2);
+  color: var(--ff-link);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: underline;
+}
+
+.ff-card--accent {
+  border-top: 4px solid var(--ff-accent);
+}
+
+.ff-card__badge {
+  display: inline-block;
+  padding: 0.1em 0.5em;
+  border: 1px solid var(--ff-border-ui);
+  background: var(--ff-bg-tint);
+  color: var(--ff-link);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+// --- Chips ----------------------------------------------------------------
+// An even grid, not a wrapping flex row. Flex sized each chip to its own
+// label, so the rows broke at different places and the right edge came out
+// ragged: two items on one line, three on the next. Equal columns line the
+// icons up and leave a straight edge.
+.ff-chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: var(--ff-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-width: none;
+
+  @media (min-width: 40em) {
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  }
+}
+
+.ff-chip {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  // Fixed line box. Glyphs differ in height between icons, and the taller
+  // ones (the map pin, for one) were stretching their chip a few pixels
+  // past its neighbours.
+  line-height: 1.5;
+  min-height: 2.75rem;
+  padding: var(--ff-space-2) var(--ff-space-3);
+  border: 1px solid var(--ff-border-ui);
+  border-radius: var(--ff-radius-sm);
+  background: var(--ff-bg);
+  color: var(--ff-text);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background-color var(--ff-speed) var(--ff-ease),
+    border-color var(--ff-speed) var(--ff-ease);
+
+  &:hover,
+  &:focus-visible {
+    background: var(--ff-bg-tint);
+    border-color: var(--ff-accent);
+    color: var(--ff-link);
+    text-decoration: none;
+  }
+}
+
+// --- Call-to-action banner ------------------------------------------------
+.ff-banner {
+  padding: var(--ff-space-5);
+  border: 2px solid var(--ff-text);
+  background: var(--ff-bg-tint);
+  max-width: none;
+
+  @media (min-width: 48em) {
+    padding: var(--ff-space-6);
+  }
+}
+
+.ff-banner__title {
+  margin-bottom: var(--ff-space-3);
+}
+
+.ff-banner__text {
+  margin-bottom: var(--ff-space-5);
+  max-width: 62ch;
+  color: var(--ff-text);
+}
+
+// --- Bank details block ---------------------------------------------------
+.ff-bank {
+  font-size: 0.93rem;
+  color: var(--ff-text-muted);
+
+  dt {
+    font-weight: 700;
+    color: var(--ff-text);
+  }
+
+  dd {
+    margin: 0 0 var(--ff-space-2);
+    font-variant-numeric: tabular-nums;
+    word-break: break-word;
+  }
+
+  @media (min-width: 36em) {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: var(--ff-space-1) var(--ff-space-4);
+
+    dd {
+      margin-bottom: 0;
+    }
+  }
+}
+
+// --- Fact / status panels -------------------------------------------------
+.ff-panels {
+  @include ff-grid(19rem);
+  max-width: none;
+}
+
+.ff-panel {
+  @include ff-surface(var(--ff-bg-subtle), var(--ff-radius-lg));
+  padding: var(--ff-space-5);
+
+  > * + * {
+    margin-top: var(--ff-space-3);
+  }
+}
+
+.ff-panel__title {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 1.1rem;
+
+  .ff-panel__icon {
+    color: var(--ff-link);
+  }
+}
+
+.ff-panel__meta {
+  color: var(--ff-text-muted);
+  font-size: 0.93rem;
+}
+
+// --- Supporter / sponsor wall ---------------------------------------------
+// Partner artwork is mostly dark-on-transparent. In dark mode each logo is
+// set on a light plate (see --ff-logo-plate) instead of disappearing into
+// the background, and the organisation's name is always rendered as text so
+// the wall still works for a screen reader and when images are blocked.
+.ff-supporters {
+  max-width: none;
+}
+
+.ff-supporters__grid {
+  display: grid;
+  gap: var(--ff-space-4);
+  grid-template-columns: repeat(auto-fill, minmax(min(13rem, 100%), 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ff-supporter {
+  @include ff-surface;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ff-space-3);
+  padding: var(--ff-space-4);
+  text-align: center;
+  text-decoration: none;
+  color: var(--ff-text);
+  transition: border-color var(--ff-speed) var(--ff-ease),
+    box-shadow var(--ff-speed) var(--ff-ease);
+
+  &:hover,
+  &:focus-visible {
+    border-color: var(--ff-text);
+    background: var(--ff-bg-subtle);
+    color: var(--ff-text);
+    text-decoration: none;
+  }
+
+  &:hover .ff-supporter__name,
+  &:focus-visible .ff-supporter__name {
+    color: var(--ff-link);
+    text-decoration: underline;
+  }
+}
+
+// The plate was a fixed 4.5rem, which made height the binding constraint for
+// every logo. That suits a wide wordmark and starves a square one: these
+// range from 9:1 to 1.18:1, so at 72px the squarest marks rendered about
+// 85px across in a 220px tile while the wide ones filled it. Taller plate,
+// so a square mark is limited by the tile width like everything else.
+.ff-supporter__logo-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 6rem;
+  padding: var(--ff-logo-plate-pad);
+  border-radius: var(--ff-radius-sm);
+  background: var(--ff-logo-plate);
+}
+
+// `width: auto` let an image render at its intrinsic size and only shrink it
+// if it overflowed, so an SVG authored at 128px wide stayed 128px wide inside
+// a 194px plate and never scaled up. Filling the box and letting `contain`
+// keep the ratio treats vector and raster logos the same.
+.ff-supporter__logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 0;
+}
+
+.ff-supporter__name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.ff-supporter__role {
+  font-size: 0.82rem;
+  color: var(--ff-text-muted);
+}
+
+// Compact strip for the homepage.
+.ff-supporters--strip {
+  .ff-supporters__grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(10.5rem, 45%), 1fr));
+    gap: var(--ff-space-3);
+  }
+
+  .ff-supporter {
+    padding: var(--ff-space-3);
+    gap: var(--ff-space-2);
+  }
+
+  .ff-supporter__logo-wrap {
+    height: 4.25rem;
+  }
+
+  .ff-supporter__name {
+    font-size: 0.82rem;
+  }
+}
+
+// --- Press kit ------------------------------------------------------------
+.ff-asset-grid {
+  @include ff-grid(15rem);
+  max-width: none;
+  list-style: none;
+  padding-left: 0;
+}
+
+.ff-asset {
+  @include ff-surface;
+  overflow: hidden;
+
+  // The grid gap spaces these; the prose margin on <figure> would add to it.
+  .page__content & {
+    margin: 0;
+  }
+
+  > figcaption {
+    padding: var(--ff-space-3) var(--ff-space-4) var(--ff-space-4);
+  }
+}
+
+.ff-asset__preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 8rem;
+  padding: var(--ff-space-4);
+  border-bottom: 1px solid var(--ff-border);
+
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    border-radius: 0;
+    object-fit: contain;
+  }
+}
+
+// Logo previews need a known backdrop; the CI has a light and a dark variant,
+// so each preview declares which one it is for.
+.ff-asset__preview--light {
+  background: #ffffff;
+}
+
+.ff-asset__preview--dark {
+  background: #15181d;
+}
+
+.ff-asset__preview--brand {
+  background: var(--ff-magenta);
+}
+
+.ff-asset__name {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: var(--ff-space-1);
+}
+
+.ff-asset__files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ff-space-2);
+  margin-top: var(--ff-space-2);
+  list-style: none;
+  padding-left: 0;
+
+  a {
+    padding: 0.15em 0.55em;
+    border: 1px solid var(--ff-border-ui);
+    border-radius: var(--ff-radius-sm);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    &:hover {
+      background: var(--ff-bg-tint);
+      text-decoration: none;
+    }
+  }
+}
+
+// --- Colour swatches (press kit) ------------------------------------------
+.ff-swatches {
+  @include ff-grid(11rem);
+  max-width: none;
+  list-style: none;
+  padding-left: 0;
+}
+
+.ff-swatch {
+  @include ff-surface;
+  overflow: hidden;
+}
+
+.ff-swatch__chip {
+  height: 4.5rem;
+  border-bottom: 1px solid var(--ff-border);
+}
+
+.ff-swatch__body {
+  padding: var(--ff-space-3) var(--ff-space-4);
+  font-size: 0.9rem;
+
+  b {
+    display: block;
+  }
+
+  code {
+    font-size: 0.88em;
+  }
+}
+
+// --- Quick link list ------------------------------------------------------
+.ff-linklist {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  max-width: var(--ff-measure);
+
+  li + li {
+    border-top: 1px solid var(--ff-border);
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    gap: var(--ff-space-3);
+    padding: var(--ff-space-3) var(--ff-space-2);
+    text-decoration: none;
+    font-weight: 600;
+
+    &:hover {
+      background: var(--ff-bg-subtle);
+      text-decoration: underline;
+    }
+  }
+}
+
+// --- Hardware guide (Mitmachen) -------------------------------------------
+.hw-guide {
+  margin-block: var(--ff-space-5);
+  max-width: none;
+}
+
+.hw-pick {
+  @include ff-surface(var(--ff-bg-subtle), var(--ff-radius-lg));
+  padding: var(--ff-space-5);
+  margin-block: var(--ff-space-4);
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  h4 {
+    margin-top: 0;
+    margin-bottom: var(--ff-space-2);
+    color: var(--ff-link);
+  }
+
+  ul:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.hw-pick--primary {
+  background: var(--ff-bg-tint);
+  border-color: var(--ff-accent);
+  border-left-width: 4px;
+}
+
+.hw-details {
+  @include ff-surface(var(--ff-bg), var(--ff-radius));
+  padding: var(--ff-space-3) var(--ff-space-4);
+  margin-block: var(--ff-space-3);
+
+  summary {
+    cursor: pointer;
+    font-weight: 700;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::before {
+      content: "\25B8";
+      display: inline-block;
+      width: 1em;
+      color: var(--ff-link);
+    }
+  }
+
+  &[open] summary::before {
+    content: "\25BE";
+  }
+}
+
+// --- Embeds ---------------------------------------------------------------
+.ff-embed {
+  position: relative;
+  border-radius: var(--ff-radius);
+  overflow: hidden;
+  border: 1px solid var(--ff-border);
+  background: var(--ff-bg-sunken);
+  aspect-ratio: 16 / 9;
+
+  iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
+
+// --- Language switcher ----------------------------------------------------
+.ff-langbar {
+  background: var(--ff-bg-subtle);
+  border-bottom: 1px solid var(--ff-border);
+  font-size: 0.9rem;
+}
+
+.ff-langbar__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ff-space-2) var(--ff-space-3);
+  padding-block: var(--ff-space-2);
+}
+
+.ff-langbar__label {
+  color: var(--ff-text-muted);
+  font-weight: 600;
+}
+
+.ff-langbar__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ff-space-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ff-langbar__link {
+  padding: 0.1em 0.6em;
+  border: 1px solid var(--ff-border-ui);
+  border-radius: var(--ff-radius-pill);
+  text-decoration: none;
+  font-weight: 600;
+
+  &[aria-current="true"] {
+    background: var(--ff-fill);
+    border-color: var(--ff-fill);
+    color: var(--ff-text-on-accent);
+  }
+
+  &:hover:not([aria-current="true"]) {
+    background: var(--ff-bg);
+    text-decoration: none;
+  }
+}
+
+// --- Icons used as markers ------------------------------------------------
+// Beside a label, never stacked on top of a card. All are aria-hidden: the
+// label next to them already carries the meaning, so a screen reader has
+// nothing to gain by announcing them.
+.ff-chip__icon {
+  flex: 0 0 auto;
+  margin-right: 0.5em;
+  color: var(--ff-link);
+  font-size: 0.95em;
+  line-height: 1;
+  width: 1.1em;
+  text-align: center;
+}
+
+.ff-h-icon,
+.ff-dt-icon {
+  margin-right: 0.5em;
+  color: var(--ff-accent);
+  font-size: 0.85em;
+  width: 1em;
+  text-align: center;
+}
+
+// --- Featured services ----------------------------------------------------
+// The two services most people arrive for, each in its own box. They were a
+// definition list, which left them as two runs of text with nothing holding
+// them apart.
+//
+// Two boxes, not three: there are two of these, and padding a row out to
+// three with whatever came next is how a section ends up looking generated.
+.ff-services {
+  display: grid;
+  gap: var(--ff-space-4);
+  margin-block: var(--ff-space-4);
+  max-width: none;
+
+  @media (min-width: 46em) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.ff-service {
+  display: flex;
+  flex-direction: column;
+  padding: var(--ff-space-4);
+  border: 1px solid var(--ff-border-ui);
+  background: var(--ff-bg-subtle);
+
+  p {
+    margin-bottom: var(--ff-space-3);
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.ff-service__title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+  margin-top: 0;
+  margin-bottom: var(--ff-space-3);
+  font-size: 1.08rem;
+  word-break: break-word;
+}
+
+.ff-service__icon {
+  flex: 0 0 auto;
+  color: var(--ff-accent);
+  font-size: 0.9em;
+}
+
+.ff-service__note {
+  margin-top: auto;
+  padding-top: var(--ff-space-3);
+  border-top: 1px solid var(--ff-border);
+  font-size: 0.92rem;
+  color: var(--ff-text-muted);
+}
+
+// The entry route most people take. Same box as the featured services, with
+// the brand colour on the leading edge so it reads as the primary route
+// without needing a second heading level or a louder typeface.
+.ff-service--lead {
+  border-color: var(--ff-text);
+  background: var(--ff-bg-tint);
+
+  .ff-service__title {
+    font-size: 1.2rem;
+  }
+}
+
+.ff-service__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ff-space-2);
+  margin-top: auto;
+  padding-top: var(--ff-space-3);
+}
+
+// The aside stacks two of these, so they need space between them.
+.ff-split__aside .ff-service + .ff-service {
+  margin-top: var(--ff-space-4);
+}
+
+.ff-service--wall {
+  padding: var(--ff-space-5) var(--ff-space-4) var(--ff-space-4);
+}
+
+// --- News lead ------------------------------------------------------------
+// The newest post gets its summary shown and a larger headline. This is the
+// Verein's main channel, so it carries more weight than a line in a list.
+.ff-news-lead {
+  padding-bottom: var(--ff-space-4);
+  margin-bottom: var(--ff-space-3);
+  border-bottom: 2px solid var(--ff-text);
+}
+
+.ff-news-lead__date {
+  display: block;
+  color: var(--ff-text-muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.ff-news-lead__title {
+  margin: var(--ff-space-1) 0 var(--ff-space-2);
+  font-size: 1.35rem;
+  line-height: 1.25;
+
+  @media (min-width: 52em) {
+    font-size: 1.5rem;
+  }
+
+  a {
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+    }
+  }
+}
+
+.ff-news-lead__text {
+  margin: 0 0 var(--ff-space-2);
+  max-width: var(--ff-measure);
+  color: var(--ff-text-muted);
+}
+
+// The list under the lead. Slightly larger than the archive's, because this
+// is the section people come back to.
+.archive-posts--lead {
+  .archive-post__link {
+    font-size: 1.05rem;
+  }
+}
+
+// --- Mastodon feed --------------------------------------------------------
+.ff-mastodon__intro {
+  margin-top: 0;
+  color: var(--ff-text-muted);
+  font-size: 0.95rem;
+}
+
+.ff-toots {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+  font-size: 0.95rem;
+}
+
+.ff-toot {
+  padding-block: var(--ff-space-3);
+  border-top: 1px solid var(--ff-border);
+
+  &:first-child {
+    border-top: 0;
+    padding-top: var(--ff-space-2);
+  }
+}
+
+.ff-toot__date {
+  color: var(--ff-text-muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  margin-right: var(--ff-space-2);
+}
+
+// Marks a boost. Not a colour alone: the word is the cue (WCAG 1.4.1).
+.ff-toot__tag,
+.ff-toot__media {
+  display: inline-block;
+  margin-right: var(--ff-space-2);
+  padding: 0.05em 0.45em;
+  border: 1px solid var(--ff-border);
+  border-radius: var(--ff-radius-sm);
+  color: var(--ff-text-muted);
+  font-size: 0.78rem;
+}
+
+.ff-toot__media {
+  margin-right: 0;
+  margin-left: var(--ff-space-2);
+}
+
+.ff-toot__link {
+  display: inline;
+}
+
+// Preview image of a post. Capped in height so one tall screenshot cannot
+// push the rest of the feed off the screen; the intrinsic width/height set
+// in the markup keeps the space reserved while it loads.
+.ff-toot__thumb {
+  margin-top: var(--ff-space-2);
+  border: 1px solid var(--ff-border);
+  border-radius: var(--ff-radius-sm);
+  overflow: hidden;
+  background: var(--ff-bg-sunken);
+  line-height: 0;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 9rem;
+    object-fit: cover;
+  }
+}
+
+.ff-mastodon__status {
+  margin: var(--ff-space-3) 0 0;
+  color: var(--ff-text-muted);
+  font-size: 0.9rem;
+}
+
+// --- "Zuletzt geändert" on a post -----------------------------------------
+// Set apart from the text by a rule, not by a tint or a box: it is a footnote
+// about the page, not part of what the page says.
+.ff-revised {
+  margin-top: var(--ff-space-6);
+  padding-top: var(--ff-space-3);
+  border-top: 1px solid var(--ff-border);
+  font-size: 0.9rem;
+  color: var(--ff-text-muted);
+
+  time {
+    font-weight: 600;
+    color: var(--ff-text);
+  }
+}
+
+.ff-revised__note {
+  display: block;
+  margin-top: var(--ff-space-1);
+}

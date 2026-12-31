@@ -1,0 +1,397 @@
+@use "mixins" as *;
+
+// ==========================================================================
+//  Prose — the content pages themselves
+// ==========================================================================
+
+.page__content {
+  // Hyphenation only here: German compounds are long, but hyphenating
+  // navigation or buttons looks broken.
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  hyphenate-limit-chars: 8 4 4;
+
+  > * + * {
+    margin-top: var(--ff-space-4);
+  }
+
+  h2 {
+    margin-top: var(--ff-space-5);
+    padding-bottom: var(--ff-space-2);
+    border-bottom: 2px solid var(--ff-border);
+  }
+
+  h3 {
+    margin-top: var(--ff-space-6);
+  }
+
+  h4,
+  h5,
+  h6 {
+    margin-top: var(--ff-space-5);
+  }
+
+  :where(h1, h2, h3, h4, h5, h6):first-child {
+    margin-top: 0;
+  }
+
+  // Spacing for prose lists only. A component list lays itself out and
+  // supplies its own gap, and this margin sits INSIDE the grid area, so on
+  // the chip grid every item but the first lost 9px off the top of its track:
+  // the first chip filled its row and looked a size larger than the rest.
+  // `:not([class])` on the list is the same rule the reading measure uses.
+  :not([class]) > li + li {
+    margin-top: var(--ff-space-2);
+  }
+
+  :not([class]) > li > :is(ul, ol) {
+    margin-top: var(--ff-space-2);
+  }
+
+  img {
+    border-radius: var(--ff-radius);
+  }
+
+  figure {
+    margin-block: var(--ff-space-5);
+  }
+
+  figcaption {
+    margin-top: var(--ff-space-2);
+    color: var(--ff-text-muted);
+    font-size: 0.9rem;
+  }
+
+  // Links inside running text keep their underline: colour alone is not a
+  // sufficient cue (SC 1.4.1), and the brand magenta is the wrong hue for
+  // people with red-green deficiencies to tell apart from body text.
+  // `:not([class])` so this reaches markdown links only. Component links —
+  // cards, chips, buttons — carry a class and style their own affordance.
+  :is(p, li, td, dd) a:not([class]) {
+    text-decoration: underline;
+  }
+}
+
+// --- Heading anchors ------------------------------------------------------
+// The old stylesheet made the whole heading a pointer and hung a `#` off a
+// hover pseudo-element, which keyboard users never saw. This is a real link.
+.ff-anchor {
+  margin-left: 0.4em;
+  color: var(--ff-text-muted);
+  font-weight: 400;
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity var(--ff-speed) var(--ff-ease);
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+    color: var(--ff-link);
+  }
+}
+
+:where(h2, h3, h4, h5, h6):hover > .ff-anchor,
+.ff-anchor:focus-visible {
+  opacity: 1;
+}
+
+// Touch devices have no hover, so show them always rather than never.
+@media (hover: none) {
+  .ff-anchor {
+    opacity: 0.6;
+  }
+}
+
+// --- Quotes ---------------------------------------------------------------
+blockquote {
+  margin-block: var(--ff-space-5);
+  padding: var(--ff-space-3) var(--ff-space-5);
+  border-left: 4px solid var(--ff-accent);
+  background: var(--ff-bg-subtle);
+  border-radius: 0 var(--ff-radius) var(--ff-radius) 0;
+  color: var(--ff-text);
+
+  // Italic for a whole paragraph is harder to read, especially at small
+  // sizes; the rule and tint already mark the quote.
+  font-style: normal;
+
+  > * + * {
+    margin-top: var(--ff-space-3);
+  }
+
+  cite {
+    display: block;
+    color: var(--ff-text-muted);
+    font-size: 0.92rem;
+    font-style: normal;
+  }
+}
+
+// --- Code -----------------------------------------------------------------
+:not(pre) > code {
+  padding: 0.15em 0.4em;
+  border: 1px solid var(--ff-border);
+  border-radius: var(--ff-radius-sm);
+  background: var(--ff-bg-sunken);
+  color: var(--ff-text);
+  white-space: break-spaces;
+}
+
+pre {
+  padding: var(--ff-space-4);
+  border: 1px solid var(--ff-border);
+  border-radius: var(--ff-radius);
+  background: var(--ff-bg-sunken);
+  color: var(--ff-text);
+  overflow-x: auto;
+  // Scrollable regions must be keyboard reachable (SC 2.1.1); the tabindex
+  // is added by ffmuc.js, this gives it a ring.
+  &:focus-visible {
+    outline: 3px solid var(--ff-focus-ring);
+  }
+
+  code {
+    padding: 0;
+    border: 0;
+    background: none;
+    white-space: pre;
+  }
+}
+
+.highlight,
+.highlighter-rouge {
+  background: none;
+  color: var(--ff-text);
+}
+
+// Rouge spans inherit, so code blocks never end up light-on-light.
+.highlight {
+  .c, .c1, .cm, .cs { color: var(--ff-text-muted); }
+  .k, .kd, .kn, .kp, .kr, .kt { color: var(--ff-link); font-weight: 700; }
+  .s, .s1, .s2, .sb, .sc, .sd, .se, .sh, .si, .sx { color: var(--ff-success); }
+  .n, .na, .nb, .nc, .nf, .ni, .nl, .nn, .no, .nt, .nv { color: var(--ff-text); }
+  .m, .mf, .mh, .mi, .mo, .il { color: var(--ff-warning); }
+  .o, .ow, .p { color: var(--ff-text); }
+  .err { color: var(--ff-danger); }
+  .gd { color: var(--ff-danger); }
+  .gi { color: var(--ff-success); }
+}
+
+// --- Tables ---------------------------------------------------------------
+// Wrapped in a scroll container by ffmuc.js so the table itself keeps its
+// semantics; `display: block` on a <table> removes it from the accessibility
+// tree in several screen readers, which is what the old CSS did.
+.ff-table-scroll {
+  max-width: none;
+  overflow-x: auto;
+  margin-block: var(--ff-space-5);
+  border: 1px solid var(--ff-border);
+  border-radius: var(--ff-radius);
+
+  &:focus-visible {
+    outline: 3px solid var(--ff-focus-ring);
+  }
+}
+
+.page__content table {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  font-size: 0.95rem;
+
+  caption {
+    padding: var(--ff-space-3);
+    color: var(--ff-text-muted);
+    text-align: left;
+    font-size: 0.9rem;
+  }
+
+  th,
+  td {
+    padding: var(--ff-space-3);
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--ff-border);
+  }
+
+  thead th {
+    position: sticky;
+    top: 0;
+    background: var(--ff-bg-subtle);
+    border-bottom: 2px solid var(--ff-border-ui);
+    font-weight: 700;
+  }
+
+  tbody tr:last-child :where(th, td) {
+    border-bottom: 0;
+  }
+
+  tbody tr:nth-child(even) {
+    background: var(--ff-bg-subtle);
+  }
+}
+
+// --- Notices (theme class names) -----------------------------------------
+.notice,
+.notice--primary,
+.notice--info,
+.notice--success,
+.notice--warning,
+.notice--danger {
+  margin-block: var(--ff-space-5);
+  padding: var(--ff-space-4);
+  border: 1px solid var(--ff-border);
+  border-left: 4px solid var(--ff-accent);
+  border-radius: var(--ff-radius);
+  background: var(--ff-bg-subtle);
+  color: var(--ff-text);
+  font-size: 1rem;
+
+  > * + * {
+    margin-top: var(--ff-space-3);
+  }
+}
+
+.notice--info {
+  border-left-color: var(--ff-info);
+  background: var(--ff-info-bg);
+}
+
+.notice--success {
+  border-left-color: var(--ff-success);
+  background: var(--ff-success-bg);
+}
+
+.notice--warning {
+  border-left-color: var(--ff-warning);
+  background: var(--ff-warning-bg);
+}
+
+.notice--danger {
+  border-left-color: var(--ff-danger);
+  background: var(--ff-danger-bg);
+}
+
+// --- Details / summary ----------------------------------------------------
+.page__content details,
+.ff-details {
+  @include ff-surface(var(--ff-bg-subtle), var(--ff-radius));
+  padding: var(--ff-space-3) var(--ff-space-4);
+  margin-block: var(--ff-space-4);
+
+  > summary {
+    cursor: pointer;
+    font-weight: 700;
+    list-style: none;
+    padding: var(--ff-space-1) 0;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::before {
+      content: "\25B8";
+      display: inline-block;
+      width: 1em;
+      color: var(--ff-link);
+      transition: transform var(--ff-speed) var(--ff-ease);
+    }
+  }
+
+  &[open] > summary::before {
+    transform: rotate(90deg);
+  }
+
+  > * + * {
+    margin-top: var(--ff-space-3);
+  }
+}
+
+// --- Definition lists -----------------------------------------------------
+.page__content dl {
+  dt {
+    font-weight: 700;
+    margin-top: var(--ff-space-3);
+  }
+
+  dd {
+    margin-left: 0;
+    padding-left: var(--ff-space-4);
+    border-left: 2px solid var(--ff-border);
+    color: var(--ff-text-muted);
+  }
+}
+
+// --- Page header ----------------------------------------------------------
+.page__title {
+  margin-bottom: var(--ff-space-3);
+  color: var(--ff-text);
+
+  a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      color: inherit;
+      text-decoration: underline;
+    }
+  }
+}
+
+.page__lead {
+  margin-block: var(--ff-space-3) var(--ff-space-5);
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.page__meta,
+.page__date,
+.page__taxonomy {
+  color: var(--ff-text-muted);
+  font-size: 0.9rem;
+}
+
+.page__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ff-space-1) var(--ff-space-3);
+  margin-bottom: var(--ff-space-4);
+
+  p {
+    margin: 0;
+  }
+}
+
+.page__meta-sep {
+  display: none;
+}
+
+.page__meta-label {
+  margin-bottom: var(--ff-space-3);
+  font-size: 1rem;
+}
+
+footer.page__meta {
+  margin-top: var(--ff-space-6);
+  padding-top: var(--ff-space-4);
+  border-top: 1px solid var(--ff-border);
+  display: block;
+}
+
+.page__taxonomy-item {
+  display: inline-block;
+  margin: 0 var(--ff-space-1) var(--ff-space-1) 0;
+  padding: 0.1em 0.6em;
+  border: 1px solid var(--ff-border-ui);
+  border-radius: var(--ff-radius-pill);
+  color: var(--ff-text);
+  font-size: 0.85rem;
+  text-decoration: none;
+
+  &:hover {
+    background: var(--ff-bg-subtle);
+    color: var(--ff-link);
+    text-decoration: none;
+  }
+}

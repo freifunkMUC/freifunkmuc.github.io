@@ -3,6 +3,7 @@ layout: posts
 title: "Firmware-Update: Behebung von Wiederverbindungsproblemen"
 date: 2024-03-17 20:00:00
 categories: freifunkmuc
+description: "Während unserer Wartungsarbeiten ist uns ein Fehler aufgefallen, der vor allem beim Abschalten eines Gateways auftritt: Das Wiederverbinden eines Nodes…"
 ---
 
 ## Firmware-Update v2024.1.5: Behebung von Wiederverbindungsproblemen

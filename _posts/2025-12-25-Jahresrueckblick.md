@@ -4,11 +4,12 @@ title: "Jahresrückblick 2025"
 date: 2025-12-31 14:00:00 +0200
 categories: freifunk community
 translations: [en, fr, es, ua]
+description: "2025 war ein bedeutendes Jahr für Freifunk München. Als nichtkommerzielle Initiative für den Aufbau freier (Funk-)Netze konnten wir unsere Services weiter…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
-# Freifunk München - Jahresrückblick 2025
+## Freifunk München - Jahresrückblick 2025
 
 ## Einleitung
 
@@ -185,7 +186,7 @@ Die Stellungnahme fand Beachtung in der Fachpresse:
 - Auch andere Fachverbände wie die Bundesanwaltskammer (BRAK) und der eco-Verband der Internetwirtschaft übten Kritik
 
 ### Münchener Digitalrat
-Teilnahme und Weitergabe von Informationen zur Digital Strategie der [Stadt München](https://muenchen.digital/projekte/digitale-teilhabe/digitalrat.html).
+Teilnahme und Weitergabe von Informationen zur Digital Strategie der [Stadt München](https://web.archive.org/web/20260713132903/https://muenchen.digital/projekte/digitale-teilhabe/digitalrat.html).
 
 ### Chatkontrolle
 Kontinuierliche Aufklärungsarbeit und kritische Begleitung der EU-Gesetzgebung zur Chatkontrolle.
@@ -232,9 +233,9 @@ Die Services umfassen:
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
-# Freifunk München - 2025 Year in Review
+## Freifunk München - 2025 Year in Review
 
 ## Introduction
 
@@ -409,7 +410,7 @@ The statement received attention in the specialist press:
 - Other professional associations such as the Federal Bar Association (BRAK) and eco - Association of the Internet Industry also criticized
 
 ### Munich Digital Council
-Participation and sharing of information on the digital strategy of the [City of Munich](https://muenchen.digital/projekte/digitale-teilhabe/digitalrat.html).
+Participation and sharing of information on the digital strategy of the [City of Munich](https://web.archive.org/web/20260713132903/https://muenchen.digital/projekte/digitale-teilhabe/digitalrat.html).
 
 ### Chat Control
 Continuous education work and critical monitoring of EU legislation on chat control.
@@ -456,9 +457,9 @@ The services include:
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
-# Freifunk München - Rétrospective 2025
+## Freifunk München - Rétrospective 2025
 
 ## Introduction
 
@@ -549,9 +550,9 @@ Pour un résumé complet de toutes les activités de 2025, voir la version allem
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
-# Freifunk München - Retrospectiva 2025
+## Freifunk München - Retrospectiva 2025
 
 ## Introducción
 
@@ -642,9 +643,9 @@ Para un resumen completo de todas las actividades de 2025, consulte la versión 
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
-# Freifunk München - Підсумки року 2025
+## Freifunk München - Підсумки року 2025
 
 ## Вступ
 

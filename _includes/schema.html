@@ -1,0 +1,15 @@
+{%- comment -%}
+  Overrides the theme's _includes/schema.html, which its seo.html pulls in on
+  the homepage only.
+
+  The theme's version emits a bare "@type": "Organization" with no name, the
+  site's og_image as the logo, and nothing else — or, if site.social.type is
+  not set, "@type": "Person", which we are not. Either way it collided with
+  the full Organization/WebSite graph in _includes/head/custom.html: two Organization
+  nodes on one page, one of them nameless, with no @id to tie them together.
+
+  Deliberately empty. The real record lives in head/custom.html.
+
+  Do not delete this file to "clean up": without it the theme puts the Person
+  schema back on the homepage.
+{%- endcomment -%}

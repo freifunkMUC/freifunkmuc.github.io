@@ -1,0 +1,172 @@
+@use "mixins" as *;
+
+// ==========================================================================
+//  Footer
+//
+//  The theme ships the footer as one flat row of twelve icon links. That is
+//  a wall with no hierarchy, so the legally required links (Impressum,
+//  Datenschutz) sit between a shop and a social network. Here the links are
+//  grouped, and the donation details get a block of their own — the one
+//  thing a visitor who wants to help should always be able to find.
+// ==========================================================================
+
+.ff-footer {
+  margin-top: var(--ff-space-8);
+  padding-block: var(--ff-space-7) var(--ff-space-5);
+  background: var(--ff-bg-subtle);
+  border-top: 3px solid var(--ff-accent);
+  color: var(--ff-text);
+  font-size: 0.95rem;
+}
+
+.ff-footer__grid {
+  display: grid;
+  gap: var(--ff-space-5) var(--ff-space-6);
+  grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
+
+  @media (min-width: 60em) {
+    // The about column carries a paragraph; the rest carry five links each.
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  }
+}
+
+.ff-footer__col {
+  min-width: 0;
+}
+
+.ff-footer__heading {
+  margin-bottom: var(--ff-space-2);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ff-text);
+}
+
+.ff-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li + li {
+    margin-top: var(--ff-space-1);
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    padding-block: var(--ff-space-1);
+    color: var(--ff-text);
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--ff-link);
+      text-decoration: underline;
+    }
+  }
+}
+
+.ff-footer__about {
+  color: var(--ff-text-muted);
+  max-width: 40ch;
+
+  > * + * {
+    margin-top: var(--ff-space-3);
+  }
+}
+
+.ff-footer__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ff-space-3);
+  font-weight: 700;
+  color: var(--ff-text);
+  text-decoration: none;
+
+  img {
+    height: 2rem;
+    width: auto;
+    border-radius: 0;
+  }
+}
+
+// Full-width band above the link columns. In a 13rem column the IBAN wrapped
+// mid-number, which is exactly the thing somebody is trying to copy.
+.ff-footer__donate {
+  display: grid;
+  gap: var(--ff-space-4) var(--ff-space-7);
+  margin-bottom: var(--ff-space-6);
+  padding-bottom: var(--ff-space-5);
+  border-bottom: 1px solid var(--ff-border);
+
+  @media (min-width: 46em) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  p {
+    margin-bottom: var(--ff-space-3);
+  }
+
+  .btn {
+    margin-right: var(--ff-space-2);
+  }
+}
+
+.ff-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ff-space-3);
+  margin-top: var(--ff-space-6);
+  padding-top: var(--ff-space-4);
+  border-top: 1px solid var(--ff-border);
+  color: var(--ff-text-muted);
+  font-size: 0.88rem;
+}
+
+.ff-footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ff-space-2) var(--ff-space-4);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  a {
+    color: var(--ff-text-muted);
+    text-decoration: underline;
+
+    &:hover {
+      color: var(--ff-link);
+    }
+  }
+}
+
+// Social row: icon plus name, never an icon on its own.
+.ff-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ff-space-1) var(--ff-space-4);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    padding: var(--ff-space-1) 0;
+    color: var(--ff-text);
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--ff-link);
+      text-decoration: underline;
+    }
+  }
+}

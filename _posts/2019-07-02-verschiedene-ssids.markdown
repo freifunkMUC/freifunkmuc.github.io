@@ -3,6 +3,7 @@ layout: posts
 title: "Warum gibt es verschiedene SSIDs?"
 date: 2019-07-02 14:00:00
 categories: freifunkmuc
+description: "Nachdem uns nun öfter im Chat oder per Twitter die Frage gestellt wurde, warum wir keine einheitliche SSID wie 'muenchen.freifunk.net' wie in der…"
 ---
 
 Nachdem uns nun öfter im [Chat](https://chat.ffmuc.net) oder per [Twitter](https://twitter.com/FreifunkMUC) die Frage gestellt wurde, warum wir keine einheitliche SSID wie "muenchen.freifunk.net" wie in der Vergangenheit benutzen, hier die Erklärung:
@@ -11,7 +12,7 @@ Natürlich würden wir, um es möglichst einfach für die Benutzer zu halten, ge
 Mit dem aktuell gewählten und verfolgten Netzbetriebskonzept ist das aber nicht sinnvoll vereinbar.
 
 Entsprechend des WiFi-Protokolls gehen die Endgeräte bei einer einheitlichen SSID davon aus, dass es sich um ein und dasselbe Netz handelt.
-Dies ist aber nicht der Fall, da alleine das Freifunk München Netz in mehrere sogenannte [Segmente](http://umap.openstreetmap.fr/en/map/ffmuc-sites_319166#8/46.995/12.849) unterteilt ist.
+Dies ist aber nicht der Fall, da alleine das Freifunk München Netz in mehrere sogenannte [Segmente](https://umap.openstreetmap.fr/en/map/ffmuc-sites_319166#8/46.995/12.849) unterteilt ist.
 Auch diese Einteilung, die Einteilung in Segmente, ist eine Entscheidung und derzeit die technisch sinnvollste Lösung für einen möglichst performanten Betrieb gegeben die Größe unseres Gesamtnetzes.
 
 Jedes dieser Segmente stellt ein eigenes Netz mit eigenen IP-Adressen dar.

@@ -1,0 +1,226 @@
+// ==========================================================================
+//  Design tokens — Freifunk München
+//
+//  Single source of truth for colour, space, type and elevation.
+//  Everything else in this stylesheet consumes these custom properties, so
+//  light mode, dark mode and high-contrast mode are one token swap apart.
+//
+//  Brand colours come from the official CI:
+//  github.com/freifunkMUC/logo_merchandise_ci
+//    magenta  #de2c68      yellow  #ffcc33
+//
+//  Every text/background pair below is checked against WCAG 2.1 contrast.
+//  The ratio is noted after each token; "AAA" means >= 7:1 for body text,
+//  "AA" means >= 4.5:1. UI boundaries are kept at >= 3:1 (SC 1.4.11).
+//  Do not change a colour without re-running the check in
+//  `script/check-contrast.py`.
+// ==========================================================================
+
+:root {
+  // --- brand constants, identical in every mode ------------------------
+  --ff-magenta: #de2c68; // CI magenta — graphics, rules, logo
+  --ff-yellow: #ffcc33; // CI yellow — highlight, focus halo
+  --ff-magenta-dark: #a3004a;
+  --ff-magenta-light: #ff8fb0;
+
+  // --- surfaces ---------------------------------------------------------
+  --ff-bg: #ffffff;
+  --ff-bg-subtle: #f4f5f7; // cards, footer, table head
+  --ff-bg-sunken: #eceef1; // code, wells
+  --ff-bg-tint: #fdf2f6; // brand-tinted panel
+  --ff-bg-inverse: #15181d;
+
+  // --- text -------------------------------------------------------------
+  --ff-text: #15181d; // 17.79:1 on bg — AAA
+  --ff-text-muted: #4a5158; // 8.05:1 on bg — AAA
+  --ff-text-inverse: #ffffff;
+  --ff-text-on-accent: #ffffff;
+
+  // --- lines ------------------------------------------------------------
+  --ff-border: #d6dae0; // hairline separators (decorative)
+  --ff-border-ui: #6b7178; // 4.93:1 — control boundaries, SC 1.4.11
+  --ff-border-strong: #15181d;
+
+  // --- interactive ------------------------------------------------------
+  --ff-link: #a3004a; // 7.91:1 on bg — AAA
+  --ff-link-hover: #7d0039; // 10.87:1 — AAA
+  --ff-accent: #de2c68; // brand graphic accent
+  --ff-fill: #a8004c; // 7.58:1 with white label — AAA
+  --ff-fill-hover: #8c003f; // 9.60:1 — AAA
+
+  // --- status -----------------------------------------------------------
+  --ff-success: #1f6b2e;
+  --ff-success-bg: #eaf7ee;
+  --ff-warning: #8a5200;
+  --ff-warning-bg: #fdf4e3;
+  --ff-danger: #a3121c;
+  --ff-danger-bg: #fdeded;
+  --ff-info: #0b57d0;
+  --ff-info-bg: #eef3fd;
+
+  // --- focus ------------------------------------------------------------
+  // Two-tone ring (GOV.UK pattern): a dark ring inside a yellow halo stays
+  // visible on white, on brand magenta and on photographs alike.
+  --ff-focus-ring: #0b57d0;
+  --ff-focus-halo: #ffcc33;
+
+  // --- logo plate -------------------------------------------------------
+  // Partner logos are mostly dark artwork on transparency. In dark mode we
+  // set them on a light plate rather than letting them vanish.
+  --ff-logo-plate: transparent;
+  --ff-logo-plate-pad: 0rem;
+
+  // --- elevation --------------------------------------------------------
+  // Only two things float: the open navigation panel and the skip link.
+  // Everything else is flat.
+  --ff-shadow-sm: none;
+  --ff-shadow-md: none;
+  --ff-shadow-lg: 0 6px 20px rgba(21, 24, 29, 0.18);
+
+  // --- shape ------------------------------------------------------------
+  // Deliberately small. A 14-16px radius on every box, with a soft shadow
+  // under each one, is the house style of generated landing pages; it also
+  // flattens the hierarchy, because everything ends up looking like the same
+  // floating card. Boxes here are separated by a 1px rule, not by elevation.
+  --ff-radius-sm: 2px;
+  --ff-radius: 3px;
+  --ff-radius-lg: 4px;
+  --ff-radius-pill: 3px;
+
+  // --- spacing scale (4px base) -----------------------------------------
+  --ff-space-1: 0.25rem;
+  --ff-space-2: 0.5rem;
+  --ff-space-3: 0.75rem;
+  --ff-space-4: 1rem;
+  --ff-space-5: 1.5rem;
+  --ff-space-6: 2rem;
+  --ff-space-7: 3rem;
+  --ff-space-8: 4rem;
+  --ff-space-9: 6rem;
+
+  // --- measure / widths -------------------------------------------------
+  --ff-measure: 68ch; // comfortable reading length for prose
+  --ff-column: 42rem; // the one text column of posts and content pages
+  --ff-shell: 1200px; // masthead, footer
+  --ff-shell-wide: 1340px; // homepage and the taxonomy archives
+  --ff-gutter: var(--ff-space-4);
+
+  // --- motion -----------------------------------------------------------
+  --ff-ease: cubic-bezier(0.2, 0, 0.1, 1);
+  --ff-speed: 160ms;
+
+  // --- type -------------------------------------------------------------
+  --ff-font-sans: "Carlito", "Calibri", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ff-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
+
+  color-scheme: light;
+}
+
+// ==========================================================================
+//  Dark mode
+//
+//  `data-ff-theme` is set by the inline script in <head> from the saved
+//  preference; when the visitor has made no choice we follow the OS.
+//  Both paths assign the same block, so there is exactly one dark palette.
+// ==========================================================================
+
+@mixin ff-dark-tokens {
+  --ff-bg: #14161a;
+  --ff-bg-subtle: #1d2025;
+  --ff-bg-sunken: #0f1114;
+  --ff-bg-tint: #241a20;
+  --ff-bg-inverse: #f4f5f7;
+
+  --ff-text: #e9edf1; // 15.39:1 on bg — AAA
+  --ff-text-muted: #b2bcc6; // 9.40:1 on bg — AAA
+  --ff-text-inverse: #14161a;
+  --ff-text-on-accent: #14161a; // dark label on a bright pink fill
+
+  --ff-border: #343a42;
+  --ff-border-ui: #767f88; // 4.45:1 — SC 1.4.11
+  --ff-border-strong: #e9edf1;
+
+  --ff-link: #ff8fb0; // 8.46:1 on bg — AAA
+  --ff-link-hover: #ffb3c9; // 10.82:1 — AAA
+  --ff-accent: #ff5c8a;
+  --ff-fill: #ff7aa2; // 7.38:1 with the dark label — AAA
+  --ff-fill-hover: #ff8fb0; // 8.46:1 — AAA
+
+  --ff-success: #6ee08a;
+  --ff-success-bg: #16241b;
+  --ff-warning: #f0b84a;
+  --ff-warning-bg: #2a2116;
+  --ff-danger: #ff8d8d;
+  --ff-danger-bg: #2b1819;
+  --ff-info: #8ab4ff;
+  --ff-info-bg: #15203a;
+
+  --ff-focus-ring: #ffcc33;
+  --ff-focus-halo: #14161a;
+
+  --ff-logo-plate: #ffffff;
+  --ff-logo-plate-pad: 0.75rem;
+
+  --ff-shadow-sm: none;
+  --ff-shadow-md: none;
+  --ff-shadow-lg: 0 6px 20px rgba(0, 0, 0, 0.6);
+
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-ff-theme="light"]) {
+    @include ff-dark-tokens;
+  }
+}
+
+:root[data-ff-theme="dark"] {
+  @include ff-dark-tokens;
+}
+
+// ==========================================================================
+//  Increased contrast
+//
+//  For visitors who ask their OS for more contrast we go to the extremes:
+//  pure black/white text, solid borders on every control, no soft shadows.
+// ==========================================================================
+
+@media (prefers-contrast: more) {
+  :root:not([data-ff-theme="dark"]) {
+    --ff-bg: #ffffff;
+    --ff-bg-subtle: #ffffff;
+    --ff-bg-sunken: #f2f2f2;
+    --ff-bg-tint: #ffffff;
+    --ff-text: #000000;
+    --ff-text-muted: #000000;
+    --ff-border: #000000;
+    --ff-border-ui: #000000;
+    --ff-link: #8a0038; // 9.82:1 — AAA
+    --ff-link-hover: #000000;
+    --ff-fill: #8a0038;
+    --ff-fill-hover: #000000;
+    --ff-shadow-sm: none;
+    --ff-shadow-md: none;
+    --ff-shadow-lg: none;
+  }
+
+  :root[data-ff-theme="dark"] {
+    --ff-bg: #000000;
+    --ff-bg-subtle: #000000;
+    --ff-bg-sunken: #0c0c0c;
+    --ff-bg-tint: #000000;
+    --ff-text: #ffffff;
+    --ff-text-muted: #ffffff;
+    --ff-border: #ffffff;
+    --ff-border-ui: #ffffff;
+    --ff-link: #ffb0cc; // 12.33:1 — AAA
+    --ff-link-hover: #ffffff;
+    --ff-fill: #ffb0cc;
+    --ff-fill-hover: #ffffff;
+    --ff-shadow-sm: none;
+    --ff-shadow-md: none;
+    --ff-shadow-lg: none;
+  }
+}

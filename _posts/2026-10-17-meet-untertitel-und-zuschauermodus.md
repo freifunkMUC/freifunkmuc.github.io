@@ -4,9 +4,10 @@ title: "Neu bei meet.ffmuc.net: Live-Untertitel und Zuschauermodus"
 date: 2026-10-17 12:00:00 +0200
 categories: freifunk meet dienste
 translations: [en, fr, es, ua]
+description: "Wir haben meet.ffmuc.net auf Jitsi Meet Release 11248 aktualisiert und dabei auch die Betriebssysteme aller Server auf den neuesten Stand gebracht. Mit dem…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## Neu bei meet.ffmuc.net: Live-Untertitel und Zuschauermodus
 
@@ -64,7 +65,7 @@ Das ist praktisch, wenn ihr z. B. einen Vortrag streamt und den Link öffentlich
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## New on meet.ffmuc.net: live subtitles and visitor mode
 
@@ -122,7 +123,7 @@ This is handy if you are streaming a talk and sharing the link publicly.
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Nouveau sur meet.ffmuc.net : sous-titres en direct et mode spectateur
 
@@ -180,7 +181,7 @@ C'est pratique si vous diffusez une conférence et partagez le lien publiquement
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Novedades en meet.ffmuc.net: subtítulos en directo y modo espectador
 
@@ -238,7 +239,7 @@ Es práctico si retransmites una charla y compartes el enlace públicamente.
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Нове на meet.ffmuc.net: субтитри в реальному часі та режим глядача
 

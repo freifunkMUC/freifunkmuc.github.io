@@ -1,0 +1,182 @@
+// ==========================================================================
+//  Buttons
+//
+//  `.btn` keeps the theme's class name so Liquid in the layouts and the
+//  markdown in the pages carry on working. Every variant's label/fill pair
+//  is contrast-checked; see the table in _tokens.scss.
+// ==========================================================================
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  padding: var(--ff-space-3) var(--ff-space-5);
+  border: 2px solid transparent;
+  border-radius: var(--ff-radius);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--ff-speed) var(--ff-ease),
+    border-color var(--ff-speed) var(--ff-ease);
+
+  &:hover,
+  &:focus,
+  &:visited {
+    text-decoration: none;
+  }
+}
+
+.btn--primary {
+  background: var(--ff-fill);
+  border-color: var(--ff-fill);
+  color: var(--ff-text-on-accent);
+
+  &:visited {
+    color: var(--ff-text-on-accent);
+  }
+
+  &:hover,
+  &:focus-visible {
+    background: var(--ff-fill-hover);
+    border-color: var(--ff-fill-hover);
+    color: var(--ff-text-on-accent);
+  }
+}
+
+.btn--outline,
+.btn--inverse {
+  background: transparent;
+  border-color: var(--ff-link);
+  color: var(--ff-link);
+
+  &:visited {
+    color: var(--ff-link);
+  }
+
+  &:hover,
+  &:focus-visible {
+    background: var(--ff-fill);
+    border-color: var(--ff-fill);
+    color: var(--ff-text-on-accent);
+  }
+}
+
+.btn--quiet {
+  background: var(--ff-bg-subtle);
+  border-color: var(--ff-border-ui);
+  color: var(--ff-text);
+
+  &:visited {
+    color: var(--ff-text);
+  }
+
+  &:hover,
+  &:focus-visible {
+    background: var(--ff-bg-sunken);
+    border-color: var(--ff-text);
+    color: var(--ff-text);
+  }
+}
+
+.btn--large {
+  padding: var(--ff-space-4) var(--ff-space-6);
+  font-size: 1.06rem;
+}
+
+.btn--small {
+  padding: var(--ff-space-2) var(--ff-space-3);
+  font-size: 0.9rem;
+}
+
+.btn--block {
+  display: flex;
+  width: 100%;
+}
+
+// Buttons drawn over the hero photograph. A solid, opaque fill is the only
+// way to promise a contrast ratio on top of an arbitrary image.
+.btn--on-image {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #8c003f; // 9.60:1 on white — AAA
+
+  &:visited {
+    color: #8c003f;
+  }
+
+  &:hover,
+  &:focus-visible {
+    background: #ffcc33;
+    border-color: #ffcc33;
+    color: #15181d; // 11.81:1 on the CI yellow — AAA
+  }
+}
+
+.btn--on-image-quiet {
+  background: rgba(10, 11, 13, 0.82);
+  border-color: #ffffff;
+  color: #ffffff;
+
+  &:visited {
+    color: #ffffff;
+  }
+
+  &:hover,
+  &:focus-visible {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #8c003f;
+  }
+}
+
+// Row of buttons that wraps without leaving orphans.
+.ff-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ff-space-3);
+
+  @media (max-width: 29.9375em) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+// --- Share buttons (theme markup) ----------------------------------------
+// The theme colours these per network; several brand colours fail against a
+// white label, so every share button gets the same accessible treatment and
+// the network is named by its icon and text instead.
+.page__share {
+  margin-top: var(--ff-space-7);
+  padding-top: var(--ff-space-5);
+  border-top: 1px solid var(--ff-border);
+}
+
+.page__share-title {
+  margin-bottom: var(--ff-space-3);
+  font-size: 1rem;
+  color: var(--ff-text-muted);
+}
+
+.page__share .btn {
+  margin: 0 var(--ff-space-2) var(--ff-space-2) 0;
+  background: var(--ff-bg-subtle);
+  border-color: var(--ff-border-ui);
+  color: var(--ff-text);
+  font-size: 0.92rem;
+
+  &:visited {
+    color: var(--ff-text);
+  }
+
+  &:hover,
+  &:focus-visible {
+    background: var(--ff-fill);
+    border-color: var(--ff-fill);
+    color: var(--ff-text-on-accent);
+  }
+}

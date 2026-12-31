@@ -4,9 +4,10 @@ title: "Europäische DNS-Server einfach einrichten & neuer IP Lookup Service"
 date: 2026-02-16 15:00:00 +0100
 categories: services dns
 translations: [en, fr, es, ua]
+description: "Jedes Mal, wenn ihr eine Webseite aufruft, fragt euer Gerät einen DNS-Server, welche IP-Adresse sich hinter dem Namen verbirgt. Standardmäßig läuft das über…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## Europäische DNS-Server einfach einrichten
 
@@ -44,7 +45,7 @@ Bei Fragen oder Anmerkungen könnt ihr euch jederzeit bei uns im Chat melden: <h
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Set up European DNS servers in minutes
 
@@ -82,7 +83,7 @@ If you have questions or comments, feel free to reach out to us in our chat: <ht
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Configurer des serveurs DNS européens en quelques minutes
 
@@ -120,7 +121,7 @@ Pour toute question ou remarque, n'hésitez pas à nous contacter dans notre cha
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Configura servidores DNS europeos en minutos
 
@@ -158,7 +159,7 @@ Si tienes preguntas o comentarios, puedes contactarnos en nuestro chat en cualqu
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Налаштуйте європейські DNS-сервери за кілька хвилин
 

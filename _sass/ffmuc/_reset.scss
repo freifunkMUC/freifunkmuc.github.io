@@ -1,0 +1,88 @@
+// ==========================================================================
+//  Reset
+// ==========================================================================
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  // `smooth` only for people who did not ask for less motion; see _a11y.
+  scroll-behavior: smooth;
+  // Anchored headings must clear the sticky masthead.
+  scroll-padding-top: calc(var(--ff-masthead-h, 4rem) + 1rem);
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--ff-bg);
+  color: var(--ff-text);
+  overflow-wrap: break-word;
+}
+
+img,
+picture,
+video,
+canvas,
+svg,
+iframe {
+  display: block;
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+ul,
+ol {
+  padding-left: 1.4em;
+}
+
+a {
+  color: var(--ff-link);
+  text-decoration-thickness: max(1px, 0.07em);
+  text-underline-offset: 0.18em;
+
+  &:hover {
+    color: var(--ff-link-hover);
+    text-decoration-thickness: max(2px, 0.12em);
+  }
+}
+
+hr {
+  height: 1px;
+  border: 0;
+  background: var(--ff-border);
+  margin: var(--ff-space-6) 0;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+::selection {
+  background: var(--ff-yellow);
+  color: #15181d;
+}

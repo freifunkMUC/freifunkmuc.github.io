@@ -4,9 +4,10 @@ title: "Digital Independence Day: Dein erster Schritt mit Freifunk München"
 date: 2026-11-01 10:00:00 +0100
 categories: freifunkmuc services
 translations: [en, fr, es, ua]
+description: "Heute ist Digital Independence Day (DI.DAY). Er ist jeden ersten Sonntag im Monat. Die Idee ist einfach: Wechsle an diesem Tag einen Dienst von einem großen…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 Heute ist **Digital Independence Day** ([DI.DAY](https://di.day/de)). Er ist jeden ersten Sonntag im Monat. Die Idee ist einfach: Wechsle an diesem Tag **einen** Dienst von einem großen Tech-Konzern zu einer freien Alternative. Nur einen. Nächsten Monat kommt der nächste.
 
@@ -130,7 +131,7 @@ Hast du heute einen Dienst gewechselt? Erzähl es weiter, zum Beispiel mit **#DI
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 Today is **Digital Independence Day** ([DI.DAY](https://di.day/en)). It is on the first Sunday of every month. The idea is simple: on this day, move **one** service from a big tech company to a free alternative. Only one. Next month, do the next one.
 
@@ -254,7 +255,7 @@ Did you switch a service today? Tell others, for example with **#DIDit**.
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 Aujourd'hui, c'est le **Digital Independence Day** ([DI.DAY](https://di.day/en)). Il a lieu le premier dimanche de chaque mois. L'idée est simple : ce jour-là, remplace **un** service d'une grande entreprise technologique par une alternative libre. Un seul. Le mois prochain, tu fais le suivant.
 
@@ -378,7 +379,7 @@ As-tu changé un service aujourd'hui ? Parles-en autour de toi, par exemple avec
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 Hoy es el **Digital Independence Day** ([DI.DAY](https://di.day/en)). Es el primer domingo de cada mes. La idea es sencilla: ese día, cambia **un** servicio de una gran empresa tecnológica por una alternativa libre. Solo uno. El mes que viene, el siguiente.
 
@@ -502,7 +503,7 @@ Todos los servicios son gratuitos, pero mantenerlos cuesta dinero. Como asociaci
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 Сьогодні **Digital Independence Day** ([DI.DAY](https://di.day/en)) — День цифрової незалежності. Він відбувається щопершої неділі місяця. Ідея проста: цього дня заміни **один** сервіс великої технологічної компанії на вільну альтернативу. Лише один. Наступного місяця — наступний.
 

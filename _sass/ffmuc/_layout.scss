@@ -1,0 +1,211 @@
+// ==========================================================================
+//  Page shell
+//
+//  Posts and content pages are one centred column. Text, headings, tables
+//  and boxes all fill it, so they share both edges. The homepage lays out its
+//  own sections and gets the wide shell instead.
+// ==========================================================================
+
+.ff-shell,
+.masthead__inner-wrap,
+.ff-masthead__inner,
+.ff-footer__inner {
+  width: 100%;
+  max-width: var(--ff-shell);
+  margin-inline: auto;
+  padding-inline: var(--ff-gutter);
+
+  @media (min-width: 48em) {
+    padding-inline: var(--ff-space-6);
+  }
+}
+
+:root {
+  --ff-masthead-h: 3.5rem;
+
+  @media (min-width: 48em) {
+    --ff-masthead-h: 4rem;
+  }
+}
+
+// --- Main region ----------------------------------------------------------
+#main {
+  display: block;
+}
+
+.initial-content {
+  display: block;
+}
+
+// Theme layouts wrap content in `.page` / `.archive`; both become our shell.
+.page,
+.archive {
+  width: 100%;
+}
+
+.page__inner-wrap,
+.page__related {
+  width: 100%;
+  max-width: calc(var(--ff-column) + 2 * var(--ff-gutter));
+  margin-inline: auto;
+  padding-inline: var(--ff-gutter);
+}
+
+.page__inner-wrap {
+  padding-block: var(--ff-space-5) var(--ff-space-7);
+}
+
+.layout--home .page__inner-wrap {
+  max-width: var(--ff-shell-wide);
+
+  @media (min-width: 48em) {
+    padding-inline: var(--ff-space-6);
+  }
+}
+
+// The archive layout has no inner wrap of its own.
+.archive {
+  max-width: var(--ff-shell);
+  margin-inline: auto;
+  padding-inline: var(--ff-gutter);
+  padding-block: var(--ff-space-5) var(--ff-space-7);
+
+  @media (min-width: 48em) {
+    padding-inline: var(--ff-space-6);
+  }
+}
+
+.layout--home .archive,
+.wide .archive {
+  max-width: var(--ff-shell-wide);
+}
+
+// --- Utilities ------------------------------------------------------------
+.ff-stack > * + * {
+  margin-top: var(--ff-space-4);
+}
+
+.ff-section {
+  margin-block: var(--ff-space-6);
+
+  &:first-child {
+    margin-top: var(--ff-space-5);
+  }
+
+  @media (min-width: 56em) {
+    margin-block: var(--ff-space-7);
+  }
+}
+
+.ff-section__head {
+  margin-bottom: var(--ff-space-4);
+  max-width: var(--ff-measure);
+}
+
+.ff-section__title {
+  margin-bottom: var(--ff-space-2);
+  padding-bottom: var(--ff-space-2);
+  border-bottom: 2px solid var(--ff-text);
+}
+
+.ff-section__intro {
+  color: var(--ff-text-muted);
+  max-width: var(--ff-measure);
+}
+
+// On a content page the column is the measure already.
+.layout--single .ff-section__intro {
+  max-width: none;
+}
+
+.ff-lede {
+  font-size: 1.12rem;
+  line-height: 1.55;
+  color: var(--ff-text-muted);
+  max-width: 58ch;
+}
+
+.ff-center {
+  text-align: center;
+}
+
+.ff-full {
+  max-width: none !important;
+}
+
+// Old theme sidebar: the site sets `author_profile: false` everywhere, and
+// the webcam moved into the homepage flow, so no page needs the column.
+.sidebar,
+.sidebar__right:not(.ff-keep) {
+  display: none;
+}
+
+// --- Two-part section -----------------------------------------------------
+// A wide column and a narrow one, not an even grid of equal cards. The split
+// is what gives a page hierarchy: the thing most people came for gets the
+// room, the rest gets a list.
+.ff-split {
+  display: grid;
+  gap: var(--ff-space-4);
+  max-width: none;
+
+  @media (min-width: 52em) {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: var(--ff-space-6);
+  }
+}
+
+.ff-split__main {
+  min-width: 0;
+
+  > * + * {
+    margin-top: var(--ff-space-2);
+  }
+
+  > h3:first-child {
+    margin-top: 0;
+  }
+}
+
+.ff-split__aside {
+  min-width: 0;
+
+  > * + * {
+    margin-top: var(--ff-space-2);
+  }
+
+  h3 {
+    margin-top: var(--ff-space-4);
+
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+
+  // No divider rule: the boxes inside already separate the columns, and a
+  // hairline running alongside a box edge just reads as a misprint.
+  @media (min-width: 52em) {
+    padding-left: 0;
+  }
+}
+
+// --- Definition list used for service descriptions ------------------------
+.ff-deflist {
+  max-width: var(--ff-measure);
+  margin-block: var(--ff-space-3);
+
+  dt {
+    margin-top: var(--ff-space-4);
+    font-size: 1.1rem;
+    font-weight: 700;
+
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+
+  dd {
+    margin-left: 0;
+    margin-top: var(--ff-space-2);
+  }
+}

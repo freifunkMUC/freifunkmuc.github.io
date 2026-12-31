@@ -3,6 +3,7 @@ layout: posts
 title: "Neue Server am Standort München seit 09.03.2024"
 date: 2024-03-09 20:00:00
 categories: freifunkmuc
+description: "Neue Server am Standort München seit 09.03.2024"
 ---
 
 **Neue Server am Standort München seit 09.03.2024**

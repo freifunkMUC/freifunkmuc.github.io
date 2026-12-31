@@ -4,9 +4,10 @@ title: "DENIC DNSSEC-Störung behoben – DNSSEC-Validierung wieder aktiv"
 date: 2026-05-06 06:00:00 +0200
 categories: freifunk infrastruktur
 translations: [en, fr, es, ua]
+description: "Update zur gestrigen Meldung: Die DNSSEC-Störung bei der DENIC ist behoben. Alle .de-Domains sind wieder normal erreichbar."
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## DENIC DNSSEC-Störung behoben – DNSSEC-Validierung wieder aktiv
 
@@ -42,7 +43,7 @@ Quelle: [DENIC Blog](https://blog.denic.de/en/denic-reports-resolved-dnssec-disr
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## DENIC DNSSEC Outage Resolved – DNSSEC Validation Re-enabled
 
@@ -78,7 +79,7 @@ Source: [DENIC Blog](https://blog.denic.de/en/denic-reports-resolved-dnssec-disr
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Panne DNSSEC chez DENIC résolue – Validation DNSSEC réactivée
 
@@ -114,7 +115,7 @@ Source : [Blog DENIC](https://blog.denic.de/en/denic-reports-resolved-dnssec-dis
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Fallo DNSSEC en DENIC resuelto – Validación DNSSEC reactivada
 
@@ -150,7 +151,7 @@ Fuente: [Blog DENIC](https://blog.denic.de/en/denic-reports-resolved-dnssec-disr
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Збій DNSSEC у DENIC усунено – Валідацію DNSSEC відновлено
 

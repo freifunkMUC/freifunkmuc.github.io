@@ -1,0 +1,30 @@
+{%- comment -%}
+  Colour scheme control.
+
+  Three buttons rather than one cycling button: `aria-pressed` tells a screen
+  reader which scheme is active, and nobody has to click twice to find out
+  what the control does. "Automatisch" hands the decision back to the OS.
+{%- endcomment -%}
+<div
+  class="ff-theme-toggle"
+  role="group"
+  aria-label="Farbschema"
+  data-ff-theme-toggle
+  data-label-auto="Farbschema: automatisch, folgt dem Betriebssystem"
+  data-label-light="Farbschema: hell"
+  data-label-dark="Farbschema: dunkel"
+>
+  <button type="button" class="ff-theme-toggle__btn" data-ff-theme-value="auto" aria-pressed="true">
+    <i class="fas fa-circle-half-stroke ff-theme-toggle__icon" aria-hidden="true"></i>
+    <span class="visually-hidden">Automatisch</span>
+  </button>
+  <button type="button" class="ff-theme-toggle__btn" data-ff-theme-value="light" aria-pressed="false">
+    <i class="fas fa-sun ff-theme-toggle__icon" aria-hidden="true"></i>
+    <span class="visually-hidden">Hell</span>
+  </button>
+  <button type="button" class="ff-theme-toggle__btn" data-ff-theme-value="dark" aria-pressed="false">
+    <i class="fas fa-moon ff-theme-toggle__icon" aria-hidden="true"></i>
+    <span class="visually-hidden">Dunkel</span>
+  </button>
+</div>
+<p id="ff-theme-status" class="visually-hidden" role="status" aria-live="polite"></p>

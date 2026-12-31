@@ -4,9 +4,10 @@ title: "Parker wird stabiler: Jetzt brauchen wir mehr Tester"
 date: 2026-11-21 12:00:00 +0100
 categories: freifunkmuc firmware
 translations: [en, fr, es, ua]
+description: "Kurz gesagt: Vor ein paar Tagen haben wir Parker als sehr experimentelle Firmware vorgestellt (erster Beitrag). Seitdem ist viel passiert: Die großen Fehler…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 **Kurz gesagt:** Vor ein paar Tagen haben wir **Parker** als sehr experimentelle Firmware vorgestellt ([erster Beitrag]({% post_url 2026-11-18-parker-experimentelle-tests %})). Seitdem ist viel passiert: **Die großen Fehler sind behoben.** Einige **große Installationen laufen schon auf Parker, mit großem Erfolg**. Parker verlässt jetzt die reine Experimentierphase und kommt in stabilere Umgebungen. **Darum suchen wir jetzt mehr Tester.**
 
@@ -48,7 +49,7 @@ Das geht jederzeit: Spiele das normale FFMUC-Image (**stable**) von [firmware.ff
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Parker is getting more stable: now we need more testers
 
@@ -92,7 +93,7 @@ You can do this at any time: install the normal FFMUC image (**stable**) from [f
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Parker devient plus stable : nous cherchons plus de testeurs
 
@@ -136,7 +137,7 @@ C'est possible à tout moment : installez l'image FFMUC normale (**stable**) dep
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Parker es más estable: ahora buscamos más testers
 
@@ -180,7 +181,7 @@ Puedes hacerlo en cualquier momento: instala la imagen normal de FFMUC (**stable
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Parker стає стабільнішим: тепер нам потрібно більше тестувальників
 

@@ -4,9 +4,10 @@ title: "Freifunk Meet: Reservierte Räume mit Zuschauer-Modus, ganz ohne Anmeldu
 date: 2026-10-17 20:00:00 +0200
 categories: freifunkmuc meet
 translations: [en, fr, es, ua]
+description: "Ihr habt euch das schon lange gewünscht: reservierte Räume auf meet.ffmuc.net. Einen eigenen Raum, in dem du sicher die Moderation hast und den dir niemand…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 > **Update 19.10.2026:** Reservierte Räume lassen sich jetzt bis zu ein Jahr im Voraus verlängern, und die Links bleiben dabei gleich. Neu sind außerdem kürzere Links, eine Kalendererinnerung, neue Links per Klick und das Löschen von Räumen. Bestehende Links funktionieren weiter.
 
@@ -54,7 +55,7 @@ Die Seite gibt es auf Deutsch, Englisch, Französisch, Spanisch und Ukrainisch, 
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 > **Update 19 Oct 2026:** Reserved rooms can now be extended up to a year ahead, and the links stay the same. Also new: shorter links, a calendar reminder, new links in one click and deleting rooms. Existing links keep working.
 
@@ -100,7 +101,7 @@ The page is available in German, English, French, Spanish and Ukrainian and work
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 > **Mise à jour du 19/10/2026 :** les salles réservées peuvent désormais être prolongées jusqu'à un an à l'avance, et les liens restent les mêmes. Nouveau aussi : des liens plus courts, un rappel dans le calendrier, de nouveaux liens en un clic et la suppression des salles. Les liens existants continuent de fonctionner.
 
@@ -139,7 +140,7 @@ Les salles normales sur meet.ffmuc.net fonctionnent bien sûr exactement comme a
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 > **Actualización del 19/10/2026:** las salas reservadas ahora se pueden ampliar hasta un año por adelantado, y los enlaces no cambian. Además hay enlaces más cortos, un recordatorio para el calendario, enlaces nuevos con un clic y la opción de borrar salas. Los enlaces existentes siguen funcionando.
 
@@ -178,7 +179,7 @@ Las salas normales de meet.ffmuc.net siguen funcionando exactamente igual. Cuán
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 > **Оновлення від 19.10.2026:** зарезервовані кімнати тепер можна продовжувати до року наперед, і посилання при цьому не змінюються. Також нове: коротші посилання, нагадування в календарі, нові посилання одним кліком і видалення кімнат. Наявні посилання й далі працюють.
 

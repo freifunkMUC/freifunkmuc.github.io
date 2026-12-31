@@ -3,6 +3,7 @@ layout: posts
 title: "Firmware für TP-Link TL-WR841N(D) v10"
 date: 2016-01-09 10:13:00
 categories: freifunkmuc
+description: "Um die aktuelle Routerversion v10 des beliebten Modells TP-Link TL-WR841N(D) nutzen zu können, bitten wir vorerst die experimentelle Version unserer nächsten…"
 ---
 
 Um die aktuelle Routerversion v10 des beliebten Modells TP-Link TL-WR841N(D) nutzen

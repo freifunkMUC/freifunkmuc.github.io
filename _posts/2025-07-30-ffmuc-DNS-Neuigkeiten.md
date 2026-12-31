@@ -3,6 +3,7 @@ layout: posts
 title: "Freifunk München DNS Neuigkeiten"
 date: 2025-09-08 10:00:00
 categories: freifunkmuc
+description: "Wir haben unsere DNS-over-HTTPS (DoH) Server von NGINX auf HAProxy umgestellt. Mit dieser Umstellung können unsere DoH-Server nun HTTP/3 sowie das moderne…"
 ---
 
 ## Umstellung unserer DoH-Server auf HAProxy bringt HTTP/3 und QUIC Unterstützung

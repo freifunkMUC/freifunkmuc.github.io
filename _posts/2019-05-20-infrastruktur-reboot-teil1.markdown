@@ -3,6 +3,7 @@ layout: posts
 title: "Infrastruktur Reboot Teil 1"
 date: 2019-05-20 12:00:00
 categories: freifunkmuc
+description: "Nachdem wir die letzten Monate damit zugebracht haben die Freifunk München Infrastruktur komplett zu erneuern und die ersten sichtbaren Änderungen auch schon…"
 ---
 
 Nachdem wir die letzten Monate damit zugebracht haben die Freifunk München Infrastruktur komplett zu erneuern und die ersten sichtbaren Änderungen auch schon bei euch ankamen ([neue Karte](https://map.ffmuc.net), [neues Grafana](https://stats.ffmuc.net)) machen wir nun weiter mit den großen Änderungen.
@@ -11,7 +12,7 @@ Dazu wurde eine neue [Firmware](https://firmware.ffmuc.net) gebaut, welche aktue
 
 Folgende Aenderungen erwarten euch:
 
-- [Mehr Segmente](http://umap.openstreetmap.fr/en/map/ffmuc-sites_319166#9/47.9421/10.6128) zur besseren Verteilung der Knoten (muc_cty, muc_nord, muc_ost, muc_sued, muc_west, uml_nord, uml_ost, uml_sued, uml_west und welt).
+- [Mehr Segmente](https://umap.openstreetmap.fr/en/map/ffmuc-sites_319166#9/47.9421/10.6128) zur besseren Verteilung der Knoten (muc_cty, muc_nord, muc_ost, muc_sued, muc_west, uml_nord, uml_ost, uml_sued, uml_west und welt).
 - Die neuen Segmente besitzen jeweils eine eigene SSID (muenchen.freifunk.net/segment), um schnelleres Einwählen bei einem Segmentwechsel zu ermöglichen. Das bedeutet aber auch, ihr müsst euch neu mit eurem Knoten verbinden.
 - Außerdem setzen wir nun VXLAN zum Meshing ein, was dazu führt, dass versehntliches Bridgen und Loops bauen zwischen den Segmenten nicht mehr passiert.
 - Neue virtualisierte Gateways, die neuen Gateways lauten gw01.ext.ffmuc.net und gw02.ext.ffmuc.net.
@@ -20,7 +21,7 @@ Ihr koennt die neuen Segmente bequem im Setup des Knotens auswaehlen:
 
 ![Segmente Auswahl](/assets/posts/2019-05-20-new_segments.png)
 
-Eine Anleitung wie man das Segment per SSH wechselt findet ihr im [Wiki](https://ffmuc.net/wiki/p/Routerkonfiguration_via_SSH#site.conf.2FSegment_.C3.A4ndern).
+Eine Anleitung wie man das Segment per SSH wechselt findet ihr im [Wiki](https://ffmuc.net/wiki/knb:ssh#aendern_der_domain_des_segments).
 
 Die Segmentierung wurde vor Allem wegen dem viel zu hohen Management Traffic angegangen. Welche signifikante Änderung im Management Traffic diese Segmentierung hat, seht ihr im folgenden Screenshot.
 

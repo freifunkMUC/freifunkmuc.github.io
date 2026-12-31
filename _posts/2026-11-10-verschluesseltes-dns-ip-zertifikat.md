@@ -4,9 +4,10 @@ title: "Verschlüsseltes DNS: Dein Gerät schaltet jetzt von selbst um"
 date: 2026-11-10 08:00:00 +0100
 categories: services dns
 translations: [en, fr, es, ua]
+description: "Kurz gesagt: Wer unsere DNS-Server nutzt, ist ab sofort noch privater unterwegs. Viele moderne Geräte erkennen jetzt von selbst, dass sie mit uns…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 **Kurz gesagt:** Wer unsere DNS-Server nutzt, ist ab sofort noch privater unterwegs. Viele moderne Geräte erkennen jetzt von selbst, dass sie mit uns verschlüsselt sprechen können, und schalten automatisch um. **Du musst dafür nichts einstellen.**
 
@@ -89,7 +90,7 @@ Warum unser DNS?
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 **In short:** If you use our DNS servers, you are now even more private. Many modern devices now find out by themselves that they can talk to us encrypted, and switch over automatically. **You do not have to change any setting.**
 
@@ -172,7 +173,7 @@ Why our DNS?
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 **En bref :** Si vous utilisez nos serveurs DNS, votre vie privée est désormais encore mieux protégée. De nombreux appareils modernes découvrent maintenant d'eux-mêmes qu'ils peuvent communiquer avec nous de façon chiffrée, et basculent automatiquement. **Vous n'avez aucun réglage à faire.**
 
@@ -255,7 +256,7 @@ Pourquoi notre DNS ?
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 **En resumen:** Si usas nuestros servidores DNS, tu privacidad está ahora aún mejor protegida. Muchos dispositivos modernos descubren ahora por sí solos que pueden hablar con nosotros de forma cifrada, y cambian automáticamente. **No tienes que cambiar ningún ajuste.**
 
@@ -338,7 +339,7 @@ DDR es compatible, por ejemplo, con versiones recientes de Windows 11 y de dispo
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 **Коротко:** Якщо ви користуєтеся нашими DNS-серверами, ваша приватність тепер захищена ще краще. Багато сучасних пристроїв тепер самі дізнаються, що можуть спілкуватися з нами зашифровано, і автоматично перемикаються. **Вам не потрібно нічого налаштовувати.**
 

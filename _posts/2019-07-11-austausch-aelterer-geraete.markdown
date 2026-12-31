@@ -3,6 +3,7 @@ layout: posts
 title: "Austausch älterer Router"
 date: 2019-07-11 14:00:00
 categories: freifunkmuc
+description: "Wie ihr vielleicht schon in unserem Chat mitbekommen habt, werden manche Geräte demnächst nicht mehr unterstützt. Unter anderem fallen diese Geräte durch…"
 ---
 
 Wie ihr vielleicht schon in unserem [Chat](https://chat.ffmuc.net) mitbekommen habt, werden manche Geräte demnächst nicht mehr unterstützt. Unter anderem fallen diese Geräte durch gelegentliche Neustarts bei vielen Clients, schlechter Performance und geringen Durchsatz auf.

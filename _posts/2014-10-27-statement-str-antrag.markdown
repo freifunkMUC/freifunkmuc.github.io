@@ -3,6 +3,7 @@ layout: posts
 title: "Statement Stadtratsantrag Freifunk-Router auf städtischen Gebäuden"
 date: 2014-10-27 20:23:42
 categories: meta
+description: "Freifunk München erlebt gerade einen Neustart - gerade deswegen sollte auch die lokale Politik auf uns aufmerksam werden. Daher sehen wir es als unsere…"
 ---
 
 Freifunk München erlebt gerade einen Neustart - gerade deswegen sollte auch die lokale Politik auf uns aufmerksam werden. Daher sehen wir es als unsere Pflicht, aktuelle Stellung zu einem Stadtratsantrag vom November 2012 zu nehmen.

@@ -14,7 +14,7 @@ Achte auf deine Sicherheit!
 Das Netzwerk ist, wie das Internet, unverschlüsselt und offen. Jede teilnehmende Person ist selbst für die Sicherheit ihrer Verbindungen und ihrer Endgeräte verantwortlich.
 Keine rechtswidrige Nutzung!
 Das Netzwerk darf nicht für Handlungen missbraucht werden, welche gesetzliche Bestimmungen oder die Rechte Dritter verletzen. Es dürfen keine Inhalte übertragen werden, welche gegen geltendes Recht verstoßen.
-Die Basis der Regeln untereinander bildet das Pico Peering Agreement. Bitte halte Dich daran, sonst kann ein soziales Projekt nicht funktionieren.
+Die Basis der Regeln untereinander bildet das [Pico Peering Agreement](https://picopeer.net). Bitte halte Dich daran, sonst kann ein soziales Projekt nicht funktionieren.
 
 ## Pico Peering Agreement v1.0
 
@@ -50,8 +50,13 @@ Das PPA wird auf [https://picopeer.net](https://picopeer.net) von einer Gruppe F
 5. Lokale Zusätze für Freifunk München \\
    Das Betreiben von Routern in Verbindung mit der Freifunk-München Netzwerkinfrastruktur ist nur gestattet, solange die folgenden zwei Bedingungen erfüllt sind:
 
-- die SSID des Client-Netzes auf "muenchen.freifunk.net/(Segmentname)" lautet
-- die Mesh-BSSID/SSID denen, der in den offiziellen Firmware-Images veröffentlichten, entspricht
+- die SSID des Client-Netzes der offiziellen Firmware entspricht. Mit der
+  Firmware **Parker** lautet sie in München `muenchen.freifunk.net`, mit der
+  älteren Firmware `muenchen.freifunk.net/(Segmentname)`, zum Beispiel
+  `muenchen.freifunk.net/muc_sued`. Knoten anderer Gruppen tragen den Namen
+  ihrer Gruppe.
+- die Mesh-SSID und die Mesh-BSSID denen der offiziellen Firmware-Images
+  entsprechen
 
 ### Begriffserklärungen
 
@@ -74,4 +79,4 @@ Das PPA wird auf [https://picopeer.net](https://picopeer.net) von einer Gruppe F
   Im Sinne des PPA ist ein Zusätzlicher Dienst alles, was über freien Transit hinaus geht. Zum Beispiel die Bereitstellung eines DHCP-Servers, WEB-Servers oder Mail-Servers.\\
   Das PPA soll nach vereinbarten Standards in maschinenlesbarer Form in Community-Node-Datenbanken (nodeDBs) eingebaut werden, um die automatische Vernetzung solcher Knoten (Nodes) zu ermöglichen
 
-Quelle: [Freifunk Magdeburg (CC BY-SA 4.0)](https://md.freifunk.net)
+Quelle: [Freifunk Magdeburg (CC BY-SA 4.0)](https://web.archive.org/web/20231210114145/https://md.freifunk.net/)

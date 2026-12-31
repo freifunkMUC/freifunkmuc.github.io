@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{%- comment -%}
+  Listing page (categories, tags). Same single-landmark structure as `single`.
+{%- endcomment -%}
+<main id="main">
+  <div class="archive">
+    {%- if page.title %}
+      <h1 id="page-title" class="page__title"{% if page.locale %} lang="{{ page.locale }}"{% endif %}>{{ page.title }}</h1>
+    {%- endif %}
+    <div class="page__content">
+      {{ content }}
+    </div>
+  </div>
+</main>

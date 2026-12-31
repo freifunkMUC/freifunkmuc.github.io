@@ -1,43 +1,24 @@
 ---
-layout: archive
+layout: default
 ---
+{%- comment -%}
+  Homepage.
 
-{{ content }}
+  Built on `default` rather than on the theme's `archive`, so the hero can run
+  full width while the sections below stay inside the shell.
 
-{% if paginator %}
-  {% assign posts = paginator.posts %}
-{% else %}
-  {% assign posts = site.posts | sort: 'date' | reverse %}
-{% endif %}
+  The news list is capped at the newest few items with a link to /archiv/.
+  The old setup paginated the homepage, which produced twenty-one near-identical
+  copies of it at /page/2/ … /page/21/ — every one of them carrying the hero,
+  the cards and the donation banner again.
+{%- endcomment -%}
 
-<div class="entries-list">
-  {% for post in posts %}
-    {% include post-item-with-languages.html post=post %}
-  {% endfor %}
-</div>
+{% include ff-hero.html %}
 
-<p class="news-archive-link">
-  <a href="{{ '/archiv/' | relative_url }}"><i class="fas fa-fw fa-newspaper" aria-hidden="true"></i> Alle Neuigkeiten im Archiv</a>
-</p>
-
-{% if paginator %}
-  {% if paginator.total_pages > 1 %}
-    <nav class="pagination pagination--news" aria-label="Seitennavigation">
-      {% if paginator.previous_page %}
-        <a href="{{ paginator.previous_page_path | relative_url }}" class="pagination--pager" rel="prev">&laquo; {{ site.data.ui-text[site.locale].pagination_previous | default: "Vorherige" }}</a>
-      {% else %}
-        <span class="pagination--pager disabled" aria-disabled="true">&laquo; {{ site.data.ui-text[site.locale].pagination_previous | default: "Vorherige" }}</span>
-      {% endif %}
-
-      <span class="pagination--page" aria-current="page">
-        {{ paginator.page }} {{ site.data.ui-text[site.locale].pagination_of | default: "von" }} {{ paginator.total_pages }}
-      </span>
-
-      {% if paginator.next_page %}
-        <a href="{{ paginator.next_page_path | relative_url }}" class="pagination--pager" rel="next">{{ site.data.ui-text[site.locale].pagination_next | default: "Nächste" }} &raquo;</a>
-      {% else %}
-        <span class="pagination--pager disabled" aria-disabled="true">{{ site.data.ui-text[site.locale].pagination_next | default: "Nächste" }} &raquo;</span>
-      {% endif %}
-    </nav>
-  {% endif %}
-{% endif %}
+<main id="main">
+  <div class="page__inner-wrap">
+    <div class="page__content">
+      {{ content }}
+    </div>
+  </div>
+</main>

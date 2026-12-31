@@ -1,0 +1,266 @@
+@use "mixins" as *;
+
+// ==========================================================================
+//  News lists, archive, pagination
+// ==========================================================================
+
+.entries-list {
+  display: grid;
+  gap: var(--ff-space-4);
+  max-width: none;
+}
+
+.archive__item {
+  @include ff-surface;
+  padding: var(--ff-space-5);
+  box-shadow: var(--ff-shadow-sm);
+  transition: border-color var(--ff-speed) var(--ff-ease),
+    box-shadow var(--ff-speed) var(--ff-ease);
+
+  &:hover {
+    border-color: var(--ff-border-ui);
+    box-shadow: var(--ff-shadow-md);
+  }
+
+  > * + * {
+    margin-top: var(--ff-space-2);
+  }
+}
+
+.archive__item-title {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.3;
+
+  a {
+    color: var(--ff-text);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--ff-link);
+      text-decoration: underline;
+    }
+  }
+}
+
+.archive__item-excerpt {
+  color: var(--ff-text-muted);
+  font-size: 0.97rem;
+
+  p {
+    margin: 0;
+  }
+}
+
+.archive__item-teaser {
+  margin-bottom: var(--ff-space-3);
+  border-radius: var(--ff-radius);
+  overflow: hidden;
+
+  img {
+    width: 100%;
+  }
+}
+
+// --- Flat archive index ---------------------------------------------------
+.archive-posts {
+  list-style: none;
+  padding-left: 0;
+  margin: 0 0 var(--ff-space-5);
+  max-width: none;
+}
+
+.archive-post {
+  padding-block: var(--ff-space-2);
+  border-bottom: 1px solid var(--ff-border);
+
+  @media (min-width: 40em) {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: var(--ff-space-1) var(--ff-space-4);
+  }
+}
+
+.archive-post__date {
+  color: var(--ff-text-muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.archive-post__link {
+  font-weight: 600;
+}
+
+// --- Translation markers --------------------------------------------------
+.translation-indicators-inline,
+.ff-translations {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--ff-space-2);
+  margin-left: var(--ff-space-2);
+  font-size: 0.8rem;
+
+  @media (min-width: 40em) {
+    .archive-post & {
+      grid-column: 2;
+      margin-left: 0;
+    }
+  }
+}
+
+.translation-lang-inline {
+  padding: 0.05em 0.45em;
+  border: 1px solid var(--ff-border);
+  border-radius: var(--ff-radius-sm);
+  color: var(--ff-text-muted);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+a.translation-lang-inline {
+  border-color: var(--ff-border-ui);
+  color: var(--ff-link);
+
+  &:hover {
+    background: var(--ff-bg-tint);
+    text-decoration: none;
+  }
+}
+
+// --- Pagination -----------------------------------------------------------
+.pagination,
+.ff-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: var(--ff-space-3);
+  margin-top: var(--ff-space-6);
+  padding: 0;
+  list-style: none;
+  max-width: none;
+}
+
+.ff-pager__link,
+.pagination--pager {
+  flex: 1 1 10rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+  padding: var(--ff-space-3) var(--ff-space-4);
+  border: 2px solid var(--ff-border-ui);
+  border-radius: var(--ff-radius);
+  background: var(--ff-bg);
+  color: var(--ff-text);
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    background: var(--ff-fill);
+    border-color: var(--ff-fill);
+    color: var(--ff-text-on-accent);
+    text-decoration: none;
+  }
+}
+
+.ff-pager__link[aria-disabled="true"],
+.pagination--pager.disabled {
+  border-style: dashed;
+  border-color: var(--ff-border);
+  background: var(--ff-bg-subtle);
+  color: var(--ff-text-muted);
+  cursor: default;
+  pointer-events: none;
+}
+
+.ff-pager__status,
+.pagination--page {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: var(--ff-space-3);
+  color: var(--ff-text-muted);
+  font-size: 0.93rem;
+  white-space: nowrap;
+
+  @media (max-width: 36em) {
+    flex: 1 0 100%;
+    order: -1;
+  }
+}
+
+// --- Related posts --------------------------------------------------------
+.page__related {
+  margin-top: var(--ff-space-7);
+  padding-top: var(--ff-space-5);
+}
+
+.page__related-title {
+  margin-bottom: var(--ff-space-4);
+  font-size: 1.15rem;
+  color: var(--ff-text-muted);
+}
+
+.grid__wrapper {
+  @include ff-grid(16rem, var(--ff-space-4));
+}
+
+// The card is the `.archive__item` inside; the wrapper only holds the grid cell.
+.grid__item {
+  .archive__item {
+    height: 100%;
+    padding: var(--ff-space-4);
+  }
+
+  .archive__item-title {
+    font-size: 1.02rem;
+  }
+
+  .archive__item-excerpt {
+    font-size: 0.9rem;
+  }
+}
+
+// --- Post navigation ------------------------------------------------------
+// Older on the left, newer on the right, each with the title it leads to.
+.ff-postnav {
+  display: grid;
+  gap: var(--ff-space-3);
+  margin-top: var(--ff-space-6);
+
+  @media (min-width: 40em) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.ff-postnav__link {
+  padding: var(--ff-space-3) var(--ff-space-4);
+  border: 1px solid var(--ff-border-ui);
+  border-radius: var(--ff-radius);
+  color: var(--ff-link);
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    background: var(--ff-bg-tint);
+    text-decoration: underline;
+  }
+}
+
+.ff-postnav__link--newer {
+  @media (min-width: 40em) {
+    grid-column: 2;
+    text-align: right;
+  }
+}
+
+.ff-postnav__label {
+  display: block;
+  color: var(--ff-text-muted);
+  font-size: 0.9rem;
+}

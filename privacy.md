@@ -4,129 +4,129 @@ title: Datenschutzerklärung / Privacy Policy
 permalink: /privacy/
 ---
 
-<h1 class="adsimple-311166442">Datenschutzerklärung</h1>
-<h2 class="adsimple-311166442">Datenschutz</h2>
-<p>Wir haben diese Datenschutzerklärung (Fassung 01.04.2020-311166442) verfasst, um Ihnen gemäß der Vorgaben der <a class="adsimple-311166442" href="https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=celex%3A32016R0679&amp;tid=311166442" target="_blank" rel="noopener">Datenschutz-Grundverordnung (EU) 2016/679</a> zu erklären, welche Informationen wir sammeln, wie wir Daten verwenden und welche Entscheidungsmöglichkeiten Sie als Besucher dieser Webseite haben.</p>
+
+<h2>Datenschutz</h2>
+<p>Wir haben diese Datenschutzerklärung (Fassung 01.04.2020-311166442) verfasst, um Ihnen gemäß der Vorgaben der <a href="https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=celex%3A32016R0679&amp;tid=311166442" target="_blank" rel="noopener">Datenschutz-Grundverordnung (EU) 2016/679</a> zu erklären, welche Informationen wir sammeln, wie wir Daten verwenden und welche Entscheidungsmöglichkeiten Sie als Besucher dieser Webseite haben.</p>
 <p>Leider liegt es in der Natur der Sache, dass diese Erklärungen sehr technisch klingen, wir haben uns bei der Erstellung jedoch bemüht die wichtigsten Dinge so einfach und klar wie möglich zu beschreiben.</p>
 <p><strong>Für Informationen zu unserem DNS-Dienst und DNS-Privacy, siehe: <a href="/dns-privacy/">DNS-Privacy Erklärung</a></strong></p>
-<h2 class="adsimple-311166442">Cookies</h2>
+<h2>Cookies</h2>
 <p>Unsere Website verwendet HTTP-Cookies um nutzerspezifische Daten zu speichern.<br />
 Im Folgenden erklären wir, was Cookies sind und warum Sie genutzt werden, damit Sie die folgende Datenschutzerklärung besser verstehen.</p>
-<h3 class="adsimple-311166442">Was genau sind Cookies?</h3>
+<h3>Was genau sind Cookies?</h3>
 <p>Immer wenn Sie durch das Internet surfen, verwenden Sie einen Browser. Bekannte Browser sind beispielsweise Chrome, Safari, Firefox, Internet Explorer und Microsoft Edge. Die meisten Webseiten speichern kleine Text-Dateien in Ihrem Browser. Diese Dateien nennt man Cookies.</p>
 <p>Eines ist nicht von der Hand zu weisen: Cookies sind echt nützliche Helferlein. Fast alle Webseiten verwenden Cookies. Genauer gesprochen sind es HTTP-Cookies, da es auch noch andere Cookies für andere Anwendungsbereiche gibt. HTTP-Cookies sind kleine Dateien, die von unserer Website auf Ihrem Computer gespeichert werden. Diese Cookie-Dateien werden automatisch im Cookie-Ordner, quasi dem &#8220;Hirn&#8221; Ihres Browsers, untergebracht. Ein Cookie besteht aus einem Namen und einem Wert. Bei der Definition eines Cookies müssen zusätzlich ein oder mehrere Attribute angegeben werden.</p>
 <p>Cookies speichern gewisse Nutzerdaten von Ihnen, wie beispielsweise Sprache oder persönliche Seiteneinstellungen. Wenn Sie unsere Seite wieder aufrufen, übermittelt Ihr Browser die „userbezogenen“ Informationen an unsere Seite zurück. Dank der Cookies weiß unsere Website, wer Sie sind und bietet Ihnen Ihre gewohnte Standardeinstellung. In einigen Browsern hat jedes Cookie eine eigene Datei, in anderen wie beispielsweise Firefox sind alle Cookies in einer einzigen Datei gespeichert.</p>
 <p>Es gibt sowohl Erstanbieter Cookies als auch Drittanbieter-Cookies. Erstanbieter-Cookies werden direkt von unserer Seite erstellt, Drittanbieter-Cookies werden von Partner-Webseiten (z.B. Google Analytics) erstellt. Jedes Cookie ist individuell zu bewerten, da jedes Cookie andere Daten speichert. Auch die Ablaufzeit eines Cookies variiert von ein paar Minuten bis hin zu ein paar Jahren. Cookies sind keine Software-Programme und enthalten keine Viren, Trojaner oder andere „Schädlinge“. Cookies können auch nicht auf Informationen Ihres PCs zugreifen.</p>
 <p>So können zum Beispiel Cookie-Daten aussehen:</p>
-<ul class="adsimple-311166442">
-<li class="adsimple-311166442">Name: _ga</li>
-<li class="adsimple-311166442">Ablaufzeit: 2 Jahre</li>
-<li class="adsimple-311166442">Verwendung: Unterscheidung der Webseitenbesucher</li>
-<li class="adsimple-311166442">Beispielhafter Wert: GA1.2.1326744211.152311166442</li>
+<ul>
+<li>Name: _ga</li>
+<li>Ablaufzeit: 2 Jahre</li>
+<li>Verwendung: Unterscheidung der Webseitenbesucher</li>
+<li>Beispielhafter Wert: GA1.2.1326744211.152311166442</li>
 </ul>
 <p>Ein Browser sollte folgende Mindestgrößen unterstützen:</p>
-<ul class="adsimple-311166442">
-<li class="adsimple-311166442">Ein Cookie soll mindestens 4096 Bytes enthalten können</li>
-<li class="adsimple-311166442">Pro Domain sollen mindestens 50 Cookies gespeichert werden können</li>
-<li class="adsimple-311166442">Insgesamt sollen mindestens 3000 Cookies gespeichert werden können</li>
+<ul>
+<li>Ein Cookie soll mindestens 4096 Bytes enthalten können</li>
+<li>Pro Domain sollen mindestens 50 Cookies gespeichert werden können</li>
+<li>Insgesamt sollen mindestens 3000 Cookies gespeichert werden können</li>
 </ul>
-<h3 class="adsimple-311166442">Welche Arten von Cookies gibt es?</h3>
+<h3>Welche Arten von Cookies gibt es?</h3>
 <p>Die Frage welche Cookies wir im Speziellen verwenden, hängt von den verwendeten Diensten ab und wird in der folgenden Abschnitten der Datenschutzerklärung geklärt. An dieser Stelle möchten wir kurz auf die verschiedenen Arten von HTTP-Cookies eingehen.</p>
 <p>Man kann 4 Arten von Cookies unterscheiden:</p>
 <p>
-<strong class="adsimple-311166442">Unbedingt notwendige Cookies<br />
+<strong>Unbedingt notwendige Cookies<br />
 </strong>Diese Cookies sind nötig, um grundlegende Funktionen der Website sicherzustellen. Zum Beispiel braucht es diese Cookies, wenn ein User ein Produkt in den Warenkorb legt, dann auf anderen Seiten weitersurft und später erst zur Kasse geht. Durch diese Cookies wird der Warenkorb nicht gelöscht, selbst wenn der User sein Browserfenster schließt.</p>
 <p>
-<strong class="adsimple-311166442">Funktionelle Cookies<br />
+<strong>Funktionelle Cookies<br />
 </strong>Diese Cookies sammeln Infos über das Userverhalten und ob der User etwaige Fehlermeldungen bekommt. Zudem werden mithilfe dieser Cookies auch die Ladezeit und das Verhalten der Website bei verschiedenen Browsern gemessen.</p>
 <p>
-<strong class="adsimple-311166442">Zielorientierte Cookies<br />
+<strong>Zielorientierte Cookies<br />
 </strong>Diese Cookies sorgen für eine bessere Nutzerfreundlichkeit. Beispielsweise werden eingegebene Standorte, Schriftgrößen oder Formulardaten gespeichert.</p>
 <p>
-<strong class="adsimple-311166442">Werbe-Cookies<br />
+<strong>Werbe-Cookies<br />
 </strong>Diese Cookies werden auch Targeting-Cookies genannt. Sie dienen dazu dem User individuell angepasste Werbung zu liefern. Das kann sehr praktisch, aber auch sehr nervig sein.</p>
 <p>Üblicherweise werden Sie beim erstmaligen Besuch einer Webseite gefragt, welche dieser Cookiearten Sie zulassen möchten. Und natürlich wird diese Entscheidung auch in einem Cookie gespeichert.</p>
-<h3 class="adsimple-311166442">Wie kann ich Cookies löschen?</h3>
+<h3>Wie kann ich Cookies löschen?</h3>
 <p>Wie und ob Sie Cookies verwenden wollen, entscheiden Sie selbst. Unabhängig von welchem Service oder welcher Website die Cookies stammen, haben Sie immer die Möglichkeit Cookies zu löschen, nur teilweise zuzulassen oder zu deaktivieren. Zum Beispiel können Sie Cookies von Drittanbietern blockieren, aber alle anderen Cookies zulassen.</p>
 <p>Wenn Sie feststellen möchten, welche Cookies in Ihrem Browser gespeichert wurden, wenn Sie Cookie-Einstellungen ändern oder löschen wollen, können Sie dies in Ihren Browser-Einstellungen finden:</p>
 <p>
-<a class="adsimple-311166442" href="https://support.google.com/chrome/answer/95647?tid=311166442" target="_blank" rel="noopener">Chrome: Cookies in Chrome löschen, aktivieren und verwalten</a>
+<a href="https://support.google.com/chrome/answer/95647?tid=311166442" target="_blank" rel="noopener">Chrome: Cookies in Chrome löschen, aktivieren und verwalten</a>
 </p>
 <p>
-<a class="adsimple-311166442" href="https://support.apple.com/de-at/guide/safari/sfri11471/mac?tid=311166442" target="_blank" rel="noopener">Safari: Verwalten von Cookies und Websitedaten mit Safari</a>
+<a href="https://support.apple.com/de-at/guide/safari/sfri11471/mac?tid=311166442" target="_blank" rel="noopener">Safari: Verwalten von Cookies und Websitedaten mit Safari</a>
 </p>
 <p>
-<a class="adsimple-311166442" href="https://support.mozilla.org/de/kb/cookies-und-website-daten-in-firefox-loschen?tid=311166442" target="_blank" rel="noopener">Firefox: Cookies löschen, um Daten zu entfernen, die Websites auf Ihrem Computer abgelegt haben</a>
+<a href="https://support.mozilla.org/de/kb/cookies-und-website-daten-in-firefox-loschen?tid=311166442" target="_blank" rel="noopener">Firefox: Cookies löschen, um Daten zu entfernen, die Websites auf Ihrem Computer abgelegt haben</a>
 </p>
 <p>
-<a class="adsimple-311166442" href="https://support.microsoft.com/de-at/help/17442/windows-internet-explorer-delete-manage-cookies?tid=311166442" target="_blank" rel="noopener">Internet Explorer: Löschen und Verwalten von Cookies</a>
+<a href="https://support.microsoft.com/de-at/help/17442/windows-internet-explorer-delete-manage-cookies?tid=311166442" target="_blank" rel="noopener">Internet Explorer: Löschen und Verwalten von Cookies</a>
 </p>
 <p>
-<a class="adsimple-311166442" href="https://support.microsoft.com/de-at/help/4027947/windows-delete-cookies?tid=311166442" target="_blank" rel="noopener">Microsoft Edge: Löschen und Verwalten von Cookies</a>
+<a href="https://support.microsoft.com/de-at/help/4027947/windows-delete-cookies?tid=311166442" target="_blank" rel="noopener">Microsoft Edge: Löschen und Verwalten von Cookies</a>
 </p>
 <p>Falls Sie grundsätzlich keine Cookies haben wollen, können Sie Ihren Browser so einrichten, dass er Sie immer informiert, wenn ein Cookie gesetzt werden soll. So können Sie bei jedem einzelnen Cookie entscheiden, ob Sie das Cookie erlauben oder nicht. Die Vorgangsweise ist je nach Browser verschieden. Am besten ist es Sie suchen die Anleitung in Google mit dem Suchbegriff “Cookies löschen Chrome” oder &#8220;Cookies deaktivieren Chrome&#8221; im Falle eines Chrome Browsers oder tauschen das Wort &#8220;Chrome&#8221; gegen den Namen Ihres Browsers, z.B. Edge, Firefox, Safari aus.</p>
-<h3 class="adsimple-311166442">Wie sieht es mit meinem Datenschutz aus?</h3>
+<h3>Wie sieht es mit meinem Datenschutz aus?</h3>
 <p>Seit 2009 gibt es die sogenannten „Cookie-Richtlinien“. Darin ist festgehalten, dass das Speichern von Cookies eine Einwilligung des Website-Besuchers (also von Ihnen) verlangt. Innerhalb der EU-Länder gibt es allerdings noch sehr unterschiedliche Reaktionen auf diese Richtlinien. In Deutschland wurden die Cookie-Richtlinien nicht als nationales Recht umgesetzt. Stattdessen erfolgte die Umsetzung dieser Richtlinie weitgehend in § 15 Abs.3 des Telemediengesetzes (TMG).</p>
-<p>Wenn Sie mehr über Cookies wissen möchten und vor technischen Dokumentationen nicht zurückscheuen, empfehlen wir <a class="adsimple-311166442" href="https://tools.ietf.org/html/rfc6265" target="_blank" rel="nofollow noopener">https://tools.ietf.org/html/rfc6265</a>, dem Request for Comments der Internet Engineering Task Force (IETF) namens &#8220;HTTP State Management Mechanism&#8221;.</p>
-<h2 class="adsimple-311166442">Rechte laut Datenschutzgrundverordnung</h2>
+<p>Wenn Sie mehr über Cookies wissen möchten und vor technischen Dokumentationen nicht zurückscheuen, empfehlen wir <a href="https://tools.ietf.org/html/rfc6265" target="_blank" rel="nofollow noopener">https://tools.ietf.org/html/rfc6265</a>, dem Request for Comments der Internet Engineering Task Force (IETF) namens &#8220;HTTP State Management Mechanism&#8221;.</p>
+<h2>Rechte laut Datenschutzgrundverordnung</h2>
 <p>Ihnen stehen laut den Bestimmungen der DSGVO grundsätzlich die folgende Rechte zu:</p>
-<ul class="adsimple-311166442">
-<li class="adsimple-311166442">Recht auf Berichtigung (Artikel 16 DSGVO)</li>
-<li class="adsimple-311166442">Recht auf Löschung („Recht auf Vergessenwerden“) (Artikel 17 DSGVO)</li>
-<li class="adsimple-311166442">Recht auf Einschränkung der Verarbeitung (Artikel 18 DSGVO)</li>
-<li class="adsimple-311166442">Recht auf Benachrichtigung &#8211; Mitteilungspflicht im Zusammenhang mit der Berichtigung oder Löschung personenbezogener Daten oder der Einschränkung der Verarbeitung (Artikel 19 DSGVO)</li>
-<li class="adsimple-311166442">Recht auf Datenübertragbarkeit (Artikel 20 DSGVO)</li>
-<li class="adsimple-311166442">Widerspruchsrecht (Artikel 21 DSGVO)</li>
-<li class="adsimple-311166442">Recht, nicht einer ausschließlich auf einer automatisierten Verarbeitung — einschließlich Profiling — beruhenden Entscheidung unterworfen zu werden (Artikel 22 DSGVO)</li>
+<ul>
+<li>Recht auf Berichtigung (Artikel 16 DSGVO)</li>
+<li>Recht auf Löschung („Recht auf Vergessenwerden“) (Artikel 17 DSGVO)</li>
+<li>Recht auf Einschränkung der Verarbeitung (Artikel 18 DSGVO)</li>
+<li>Recht auf Benachrichtigung &#8211; Mitteilungspflicht im Zusammenhang mit der Berichtigung oder Löschung personenbezogener Daten oder der Einschränkung der Verarbeitung (Artikel 19 DSGVO)</li>
+<li>Recht auf Datenübertragbarkeit (Artikel 20 DSGVO)</li>
+<li>Widerspruchsrecht (Artikel 21 DSGVO)</li>
+<li>Recht, nicht einer ausschließlich auf einer automatisierten Verarbeitung — einschließlich Profiling — beruhenden Entscheidung unterworfen zu werden (Artikel 22 DSGVO)</li>
 </ul>
-<p>Wenn Sie glauben, dass die Verarbeitung Ihrer Daten gegen das Datenschutzrecht verstößt oder Ihre datenschutzrechtlichen Ansprüche sonst in einer Weise verletzt worden sind, können Sie sich an die <a class="adsimple-311166442" class="311166442" href="https://www.bfdi.bund.de" target="_blank" rel="noopener">Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (BfDI)</a> wenden.</p>
-<h2 class="adsimple-311166442">TLS-Verschlüsselung mit https</h2>
-<p>Wir verwenden https um Daten abhörsicher im Internet zu übertragen (Datenschutz durch Technikgestaltung <a class="adsimple-311166442" href="https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679&amp;from=DE&#038;tid=311166442" target="_blank" rel="noopener">Artikel 25 Absatz 1 DSGVO</a>). Durch den Einsatz von TLS (Transport Layer Security), einem Verschlüsselungsprotokoll zur sicheren Datenübertragung im Internet können wir den Schutz vertraulicher Daten sicherstellen. Sie erkennen die Benutzung dieser Absicherung der Datenübertragung am kleinen Schloßsymbol links oben im Browser und der Verwendung des Schemas https (anstatt http) als Teil unserer Internetadresse.</p>
-<h2 class="adsimple-311166442">Automatische Datenspeicherung</h2>
+<p>Wenn Sie glauben, dass die Verarbeitung Ihrer Daten gegen das Datenschutzrecht verstößt oder Ihre datenschutzrechtlichen Ansprüche sonst in einer Weise verletzt worden sind, können Sie sich an die <a class="311166442" href="https://www.bfdi.bund.de" target="_blank" rel="noopener">Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (BfDI)</a> wenden.</p>
+<h2>TLS-Verschlüsselung mit https</h2>
+<p>Wir verwenden https um Daten abhörsicher im Internet zu übertragen (Datenschutz durch Technikgestaltung <a href="https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679&amp;from=DE&#038;tid=311166442" target="_blank" rel="noopener">Artikel 25 Absatz 1 DSGVO</a>). Durch den Einsatz von TLS (Transport Layer Security), einem Verschlüsselungsprotokoll zur sicheren Datenübertragung im Internet können wir den Schutz vertraulicher Daten sicherstellen. Sie erkennen die Benutzung dieser Absicherung der Datenübertragung am kleinen Schloßsymbol links oben im Browser und der Verwendung des Schemas https (anstatt http) als Teil unserer Internetadresse.</p>
+<h2>Automatische Datenspeicherung</h2>
 <p>Wenn Sie heutzutage Webseiten besuchen, werden gewisse Informationen automatisch erstellt und gespeichert, so auch auf dieser Webseite.</p>
 <p>Wenn Sie unsere Webseite so wie jetzt gerade besuchen, speichert unser Webserver (Computer auf dem diese Webseite gespeichert ist) automatisch Daten wie</p>
-<ul class="adsimple-311166442">
-<li class="adsimple-311166442">die Adresse (URL) der aufgerufenen Webseite</li>
-<li class="adsimple-311166442">Browser und Browserversion</li>
-<li class="adsimple-311166442">die Adresse (URL) der zuvor besuchten Seite (Referrer URL)</li>
-<li class="adsimple-311166442">die Subnetmaske des Anwenders</li>
-<li class="adsimple-311166442">Datum und Uhrzeit</li>
+<ul>
+<li>die Adresse (URL) der aufgerufenen Webseite</li>
+<li>Browser und Browserversion</li>
+<li>die Adresse (URL) der zuvor besuchten Seite (Referrer URL)</li>
+<li>die Subnetmaske des Anwenders</li>
+<li>Datum und Uhrzeit</li>
 </ul>
 <p>in Dateien (Webserver-Logfiles).</p>
 <p>In der Regel werden Webserver-Logfiles zwei Wochen gespeichert und danach automatisch gelöscht. Wir geben diese Daten nicht weiter, können jedoch nicht ausschließen, dass diese Daten beim Vorliegen von rechtswidrigem Verhalten eingesehen werden.</p>
 
 <strong> Der folgende Passus betrifft nur das Frontend von meet.ffmuc.net. Videos werden nicht per Cloudflare übertragen.</strong>
 
-<h2 class="adsimple-311166442">Cloudflare Datenschutzerklärung</h2>
+<h2>Cloudflare Datenschutzerklärung</h2>
 <p><strong>Wichtiger Hinweis:</strong> Cloudflare wird von uns <strong>nicht standardmäßig</strong> eingesetzt. Wir verwenden Cloudflare der Firma Cloudflare, Inc. (101 Townsend St., San Francisco, CA 94107, USA) <strong>ausschließlich im Falle eines DDoS-Angriffs zur Abwehr und zum Schutz unserer Infrastruktur</strong>. Nur während eines aktiven Angriffs wird Cloudflare aktiviert und fungiert dann als Schutzmechanismus zwischen User und unserem Hosting-Anbieter.</p>
-<p>Cloudflare, Inc. ist eine amerikanische Firma, die ein Content Delivery Network und diverse Sicherheitsdienste bereitstellt. Diese Dienste können bei Bedarf als <a class="adsimple-311166442" href="https://de.wikipedia.org/wiki/Reverse_Proxy" target="_blank" rel="noopener">Reverse Proxy</a> für Webseiten fungieren. Was das alles genau bedeutet, versuchen wir im Folgenden genauer zu erläutern.</p>
-<h3 class="adsimple-311166442">Was ist Cloudflare?</h3>
+<p>Cloudflare, Inc. ist eine amerikanische Firma, die ein Content Delivery Network und diverse Sicherheitsdienste bereitstellt. Diese Dienste können bei Bedarf als <a href="https://de.wikipedia.org/wiki/Reverse_Proxy" target="_blank" rel="noopener">Reverse Proxy</a> für Webseiten fungieren. Was das alles genau bedeutet, versuchen wir im Folgenden genauer zu erläutern.</p>
+<h3>Was ist Cloudflare?</h3>
 <p>Ein Content Delivery Network (CDN), wie es die Firma Cloudflare bereitstellt, ist nichts anderes als ein Netzwerk aus über das Internet verbundenen Servern. Cloudflare hat auf der ganzen Welt solche Server verteilt, um Webseiten schneller auf Ihren Bildschirm zu bringen. Ganz einfach gesagt, legt Cloudflare Kopien unserer Website an und platziert sie auf ihren eigenen Servern. Wenn Sie jetzt unsere Webseite besuchen, stellt ein System der Lastenverteilung sicher, dass die größten Teile unsere Webseite von jenem Server ausgeliefert werden, der Ihnen unsere Webseite am schnellsten anzeigen kann. Die Strecke der Datenübertragung zu Ihrem Browser wird durch ein CDN deutlich verkürzt. Somit wird Ihnen der Content unserer Webseite durch Cloudflare nicht nur von unserem Hosting-Server geliefert, sondern von Servern aus der ganzen Welt. Besonders hilfreich wird der Einsatz von Cloudflare für User aus dem Ausland, da hier die Seite von einem Server in der Nähe ausgeliefert werden kann. Neben dem schnellen Ausliefern von Webseiten bietet Cloudflare auch diverse Sicherheitsdienste, wie den DDoS-Schutz oder die Web Application Firewall an.</p>
-<h3 class="adsimple-311166442">Warum wir Cloudflare auf unserer Website verwenden?</h3>
-<p>Cloudflare wird von uns <strong>ausschließlich als Notfallmaßnahme bei DDoS-Angriffen</strong> eingesetzt. Im normalen Betrieb läuft unsere Webseite ohne Cloudflare. Nur wenn wir einem Angriff ausgesetzt sind, der unsere Infrastruktur gefährdet, aktivieren wir Cloudflare temporär als Schutzmechanismus. In diesem Fall bietet Cloudflare Sicherheitsdienste wie DDoS-Schutz und Web-Firewall an. Cloudflare blockiert dann Bedrohungen und begrenzt missbräuchliche Bots und Crawler, die unsere Bandbreite und Serverressourcen verschwenden. Durch die Einstellung „I´m Under Attack Mode" („Ich werde angegriffen"-Modus) können laut Cloudflare Angriffe abgeschwächt werden, indem eine JavaScript-Rechenaufgabe angezeigt wird, die man lösen muss, bevor ein User auf eine Webseite zugreifen kann. Sobald der Angriff vorbei ist, wird Cloudflare wieder deaktiviert.</p> Cloudflare bietet uns sowohl Web-Optimierungen als auch Sicherheitsdienste, wie DDoS-Schutz und Web-Firewall, an. Dazu gehören auch ein <a class="adsimple-311166442" href="https://de.wikipedia.org/wiki/Reverse_Proxy" target="_blank" rel="noopener">Reverse-Proxy</a> und das Content-Verteilungsnetzwerk (CDN). Cloudflare blockiert Bedrohungen und begrenzt missbräuchliche Bots und Crawler, die unsere Bandbreite und Serverressourcen verschwenden. Durch das Speichern unserer Webseite auf lokalen Datenzentren und das Blockieren von Spam-Software ermöglicht Cloudflare, unsere Bandbreitnutzung etwa um 60% zu reduzieren. Das Bereitstellen von Inhalten über ein Datenzentrum in Ihrer Nähe und einiger dort durchgeführten Web-Optimierungen reduziert die durchschnittliche Ladezeit einer Website etwa um die Hälfte. Durch die Einstellung „I´m Under Attack Mode“ („Ich werde angegriffen“-Modus) können laut Cloudflare weitere Angriffe abgeschwächt werden, indem eine JavaScript-Rechenaufgabe angezeigt wird, die man lösen muss, bevor ein User auf eine Webseite zugreifen kann. Insgesamt wird dadurch unsere Website deutlich leistungsstärker und weniger anfällig auf Spam oder andere Angriffe.</p>
-<h3 class="adsimple-311166442">Welche Daten werden von Cloudflare gespeichert?</h3>
+<h3>Warum wir Cloudflare auf unserer Website verwenden?</h3>
+<p>Cloudflare wird von uns <strong>ausschließlich als Notfallmaßnahme bei DDoS-Angriffen</strong> eingesetzt. Im normalen Betrieb läuft unsere Webseite ohne Cloudflare. Nur wenn wir einem Angriff ausgesetzt sind, der unsere Infrastruktur gefährdet, aktivieren wir Cloudflare temporär als Schutzmechanismus. In diesem Fall bietet Cloudflare Sicherheitsdienste wie DDoS-Schutz und Web-Firewall an. Cloudflare blockiert dann Bedrohungen und begrenzt missbräuchliche Bots und Crawler, die unsere Bandbreite und Serverressourcen verschwenden. Durch die Einstellung „I´m Under Attack Mode" („Ich werde angegriffen"-Modus) können laut Cloudflare Angriffe abgeschwächt werden, indem eine JavaScript-Rechenaufgabe angezeigt wird, die man lösen muss, bevor ein User auf eine Webseite zugreifen kann. Sobald der Angriff vorbei ist, wird Cloudflare wieder deaktiviert.</p> Cloudflare bietet uns sowohl Web-Optimierungen als auch Sicherheitsdienste, wie DDoS-Schutz und Web-Firewall, an. Dazu gehören auch ein <a href="https://de.wikipedia.org/wiki/Reverse_Proxy" target="_blank" rel="noopener">Reverse-Proxy</a> und das Content-Verteilungsnetzwerk (CDN). Cloudflare blockiert Bedrohungen und begrenzt missbräuchliche Bots und Crawler, die unsere Bandbreite und Serverressourcen verschwenden. Durch das Speichern unserer Webseite auf lokalen Datenzentren und das Blockieren von Spam-Software ermöglicht Cloudflare, unsere Bandbreitnutzung etwa um 60% zu reduzieren. Das Bereitstellen von Inhalten über ein Datenzentrum in Ihrer Nähe und einiger dort durchgeführten Web-Optimierungen reduziert die durchschnittliche Ladezeit einer Website etwa um die Hälfte. Durch die Einstellung „I´m Under Attack Mode“ („Ich werde angegriffen“-Modus) können laut Cloudflare weitere Angriffe abgeschwächt werden, indem eine JavaScript-Rechenaufgabe angezeigt wird, die man lösen muss, bevor ein User auf eine Webseite zugreifen kann. Insgesamt wird dadurch unsere Website deutlich leistungsstärker und weniger anfällig auf Spam oder andere Angriffe.</p>
+<h3>Welche Daten werden von Cloudflare gespeichert?</h3>
 <p>Cloudflare leitet im Allgemeinen nur jene Daten weiter, die von Websitebetreibern gesteuert werden. Die Inhalte werden also nicht von Cloudflare bestimmt, sondern immer vom Websitebetreiber selbst. Zudem erfasst Cloudflare unter Umständen bestimmte Informationen zur Nutzung unserer Webseite und verarbeitet Daten, die von uns versendet werden oder für die Cloudflare entsprechende Anweisungen erhalten hat. In den meisten Fällen erhält Cloudflare Daten wie Kontaktinformationen, IP-Adressen, Sicherheitsfingerabdrücke, DNS-Protokolldaten und Leistungsdaten für Webseiten, die aus der Browseraktivitäten abgeleitet werden. Protokolldaten helfen Cloudflare beispielsweise dabei, neue Bedrohungen zu erkennen. So kann Cloudflare einen hohen Sicherheitsschutz für unsere Webseite gewährleisten. Cloudflare verarbeitet diese Daten im Rahmen der Services unter Einhaltung der geltenden Gesetze. Dazu zählt natürlich auch die Datenschutzgrundverordnung (DSGVO).</p>
 <p>Aus Sicherheitsgründen verwendet Cloudflare auch ein Cookie. Das Cookie (__cfduid) wird verwendet, um einzelne User hinter einer gemeinsam genutzten IP-Adresse zu identifizieren und Sicherheitseinstellungen für jeden einzelnen User anzuwenden. Sehr nützlich wird dieses Cookie beispielweise, wenn Sie unsere Webseite aus einem Lokal benutzen, in dem sich eine Reihe infizierter Computer befinden. Wenn aber Ihr Computer vertrauenswürdig ist, können wir dies anhand des Cookies erkennen. So können Sie, trotz infizierter PCs im Umfeld, ungehindert durch unsere Webseite surfen. Wichtig zu wissen ist auch noch, dass dieses Cookie keine personenbezogenen Daten speichert. Dieses Cookie ist für die Cloudflare-Sicherheitsfunktionen unbedingt erforderlich und kann nicht deaktiviert werden.</p>
-<h3 class="adsimple-311166442">Cookies von Cloudflare</h3>
-<ul class="adsimple-311166442">
-<li class="adsimple-311166442">__cfduid
-<ul class="adsimple-311166442">
-<li class="adsimple-311166442">Ablaufzeit: 1 Jahr</li>
-<li class="adsimple-311166442">Verwendung: Sicherheitseinstellungen für jeden einzelnen Besucher</li>
-<li class="adsimple-311166442">Beispielhafter Wert: d798bf7df9c1ad5b7583eda5cc5e78311166442</li>
+<h3>Cookies von Cloudflare</h3>
+<ul>
+<li>__cfduid
+<ul>
+<li>Ablaufzeit: 1 Jahr</li>
+<li>Verwendung: Sicherheitseinstellungen für jeden einzelnen Besucher</li>
+<li>Beispielhafter Wert: d798bf7df9c1ad5b7583eda5cc5e78311166442</li>
 </ul>
 </li>
 </ul>
 <p>Cloudflare arbeitet auch mit Drittanbietern zusammen. Diese dürfen personenbezogene Daten nur unter Anweisung der Firma Cloudflare und in Übereinstimmung mit den Datenschutzrichtlinien und anderer Vertraulichkeits- und Sicherheitsmaßnahmen verarbeiten. Ohne explizite Einwilligung von uns gibt Cloudflare keine personenbezogenen Daten weiter.</p>
-<h3 class="adsimple-311166442">Wie lange und wo werden die Daten gespeichert?</h3>
+<h3>Wie lange und wo werden die Daten gespeichert?</h3>
 <p>Cloudflare speichert Ihre Informationen hauptsächlich in den USA und im Europäischen Wirtschaftsraum. Cloudflare kann die oben beschriebenen Informationen aus der ganzen Welt übertragen und darauf zugreifen. Im Allgemeinen speichert Cloudflare Daten auf User-Ebene für Domains in den Versionen Free, Pro und Business für weniger als 24 Stunden. Für Enterprise Domains, die Cloudflare Logs (früher Enterprise LogShare oder ELS) aktiviert haben, können die Daten bis zu 7 Tage gespeichert werden. Wenn allerdings IP-Adressen bei Cloudflare Sicherheitswarnungen auslösen, kann es zu Ausnahmen der oben angeführten Speicherungsdauer kommen.</p>
-<h3 class="adsimple-311166442">Wie kann ich meine Daten löschen bzw. die Datenspeicherung verhindern?</h3>
-<p>Cloudflare bewahrt Daten-Protokolle nur solange wie nötig auf und diese Daten werden auch in den meisten Fällen innerhalb von 24 Stunden wieder gelöscht. Cloudflare speichert auch keine personenbezogenen Daten, wie beispielsweise Ihre IP-Adresse. Es gibt allerdings Informationen, die Cloudflare als Teil seiner permanenten Protokolle auf unbestimmte Zeit speichert, um so die Gesamtleistung von Cloudflare Resolver zu verbessern und etwaige Sicherheitsrisiken zu erkennen. Welche permanenten Protokolle genau speichert werden, können Sie auf <a class="adsimple-311166442" href="https://developers.cloudflare.com/1.1.1.1/commitment-to-privacy/privacy-policy/privacy-policy/" target="_blank" rel="noopener">https://developers.cloudflare.com/1.1.1.1/commitment-to-privacy/privacy-policy/privacy-policy/</a> nachlesen. Alle Daten, die Cloudflare sammelt (temporär oder permanent), werden von allen personenbezogenen Daten bereinigt. Alle permanenten Protokolle werden zudem von Cloudflare anonymisiert.</p>
+<h3>Wie kann ich meine Daten löschen bzw. die Datenspeicherung verhindern?</h3>
+<p>Cloudflare bewahrt Daten-Protokolle nur solange wie nötig auf und diese Daten werden auch in den meisten Fällen innerhalb von 24 Stunden wieder gelöscht. Cloudflare speichert auch keine personenbezogenen Daten, wie beispielsweise Ihre IP-Adresse. Es gibt allerdings Informationen, die Cloudflare als Teil seiner permanenten Protokolle auf unbestimmte Zeit speichert, um so die Gesamtleistung von Cloudflare Resolver zu verbessern und etwaige Sicherheitsrisiken zu erkennen. Welche permanenten Protokolle genau speichert werden, können Sie auf <a href="https://developers.cloudflare.com/1.1.1.1/commitment-to-privacy/privacy-policy/privacy-policy/" target="_blank" rel="noopener">https://developers.cloudflare.com/1.1.1.1/commitment-to-privacy/privacy-policy/privacy-policy/</a> nachlesen. Alle Daten, die Cloudflare sammelt (temporär oder permanent), werden von allen personenbezogenen Daten bereinigt. Alle permanenten Protokolle werden zudem von Cloudflare anonymisiert.</p>
 <p>Cloudflare geht in Ihrer Datenschutzerklärung darauf ein, dass sie für die Inhalte, die sie erhalten nicht verantwortlich sind. Wenn Sie beispielsweise bei Cloudflare anfragen, ob sie Ihre Inhalte aktualisieren oder löschen können, verweist Cloudflare grundsätzlich auf uns als Websitebetreiber. Sie können auch die gesamte Erfassung und Verarbeitung Ihrer Daten durch Cloudflare komplett unterbinden, indem Sie die Ausführung von Script-Code in Ihrem Browser deaktivieren oder einen Script-Blocker in Ihren Browser einbinden.</p>
-<p>Cloudflare ist aktiver Teilnehmer beim EU-U.S. Privacy Shield Framework wodurch der korrekte und sichere Datentransfer persönlicher Daten geregelt wird. Mehr Informationen dazu finden Sie auf <a class="adsimple-311166442" href="https://www.privacyshield.gov/participant?id=a2zt0000000GnZKAA0&amp;tid=311166442" target="_blank" rel="noopener">https://www.privacyshield.gov/participant?id=a2zt0000000GnZKAA0</a>.<br />
-Mehr Informationen zum Datenschutz bei Cloudflare finden Sie auf <a class="adsimple-311166442" href="https://www.cloudflare.com/de-de/privacypolicy/?tid=311166442" target="_blank" rel="noopener">https://www.cloudflare.com/de-de/privacypolicy/</a>
+<p>Der EU-U.S. Privacy Shield, auf den sich frühere Fassungen dieser Erklärung beriefen, wurde im Juli 2020 vom Europäischen Gerichtshof für ungültig erklärt. An seine Stelle ist das EU-U.S. Data Privacy Framework getreten. Cloudflare gibt an, danach zertifiziert zu sein; die offizielle Teilnehmerliste des US-Handelsministeriums finden Sie auf <a href="https://www.dataprivacyframework.gov/list" target="_blank" rel="noopener">dataprivacyframework.gov<span class="visually-hidden">: Teilnehmerliste des Data Privacy Framework</span></a>.<br />
+Mehr Informationen zum Datenschutz bei Cloudflare finden Sie auf <a href="https://www.cloudflare.com/de-de/privacypolicy/?tid=311166442" target="_blank" rel="noopener">https://www.cloudflare.com/de-de/privacypolicy/</a>
 </p>
-<p style="margin-top:15px;">Quelle: Erstellt mit dem <a title="Datenschutz Generator Deutschland" href="https://www.adsimple.de/datenschutz-generator/" target="_blank" rel="follow" style="text-decoration:none;">Datenschutz Generator</a> von AdSimple in Kooperation mit <a href="https://www.bauenwir.de" target="_blank" rel="follow" title="">bauenwir.de</a>
+<p style="margin-top:15px;">Quelle: Erstellt mit dem <a title="Datenschutz Generator Deutschland" href="https://www.adsimple.de/datenschutz-generator/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Datenschutz Generator</a> von AdSimple
 </p>
 
 <h2>Privacy Policy</h2>
@@ -137,7 +137,7 @@ Mehr Informationen zum Datenschutz bei Cloudflare finden Sie auf <a class="adsim
 
 <p>As the controller, the Freie Netze München e.V. has implemented numerous technical and organizational measures to ensure the most complete protection of personal data processed through this website. However, Internet-based data transmissions may in principle have security gaps, so absolute protection may not be guaranteed. For this reason, every data subject is free to transfer personal data to us via alternative means, e.g. by telephone. </p>
 
-<h4>1. Definitions</h4>
+<h3>1. Definitions</h3>
 <p>The data protection declaration of the Freie Netze München e.V. is based on the terms used by the European legislator for the adoption of the General Data Protection Regulation (GDPR). Our data protection declaration should be legible and understandable for the general public, as well as our customers and business partners. To ensure this, we would like to first explain the terminology used.</p>
 
 <p>In this data protection declaration, we use, inter alia, the following terms:</p>
@@ -178,7 +178,7 @@ Mehr Informationen zum Datenschutz bei Cloudflare finden Sie auf <a class="adsim
 </li>
 </ul>
 
-<h4>2. Name and Address of the controller</h4>
+<h3>2. Name and Address of the controller</h3>
 <p>Controller for the purposes of the General Data Protection Regulation (GDPR), other data protection laws applicable in Member states of the European Union and other provisions related to data protection is:
 
 </p>
@@ -190,7 +190,7 @@ Mehr Informationen zum Datenschutz bei Cloudflare finden Sie auf <a class="adsim
 <p>Email: hilfe@ffmuc.net</p>
 <p>Website: www.ffmuc.net</p>
 
-<h4>3. Cookies</h4>
+<h3>3. Cookies</h3>
 <p>The Internet pages of the Freie Netze München e.V. use cookies. Cookies are text files that are stored in a computer system via an Internet browser.</p>
 
 <p>Many Internet sites and servers use cookies. Many cookies contain a so-called cookie ID. A cookie ID is a unique identifier of the cookie. It consists of a character string through which Internet pages and servers can be assigned to the specific Internet browser in which the cookie was stored. This allows visited Internet sites and servers to differentiate the individual browser of the dats subject from other Internet browsers that contain other cookies. A specific Internet browser can be recognized and identified using the unique cookie ID.</p>
@@ -201,20 +201,20 @@ Mehr Informationen zum Datenschutz bei Cloudflare finden Sie auf <a class="adsim
 
 <p>The data subject may, at any time, prevent the setting of cookies through our website by means of a corresponding setting of the Internet browser used, and may thus permanently deny the setting of cookies. Furthermore, already set cookies may be deleted at any time via an Internet browser or other software programs. This is possible in all popular Internet browsers. If the data subject deactivates the setting of cookies in the Internet browser used, not all functions of our website may be entirely usable.</p>
 
-<h4>4. Collection of general data and information</h4>
+<h3>4. Collection of general data and information</h3>
 <p>The website of the Freie Netze München e.V. collects a series of general data and information when a data subject or automated system calls up the website. This general data and information are stored in the server log files. Collected may be (1) the browser types and versions used, (2) the operating system used by the accessing system, (3) the website from which an accessing system reaches our website (so-called referrers), (4) the sub-websites, (5) the date and time of access to the Internet site, (6) an Internet protocol subnet, (7) the Internet service provider of the accessing system, and (8) any other similar data and information that may be used in the event of attacks on our information technology systems.</p>
 
 <p>When using these general data and information, the Freie Netze München e.V. does not draw any conclusions about the data subject. Rather, this information is needed to (1) deliver the content of our website correctly, (2) optimize the content of our website as well as its advertisement, (3) ensure the long-term viability of our information technology systems and website technology, and (4) provide law enforcement authorities with the information necessary for criminal prosecution in case of a cyber-attack. Therefore, the Freie Netze München e.V. analyzes anonymously collected data and information statistically, with the aim of increasing the data protection and data security of our enterprise, and to ensure an optimal level of protection for the personal data we process. The anonymous data of the server log files are stored separately from all personal data provided by a data subject.</p>
 
-<h4>5. Contact possibility via the website </h4>
+<h3>5. Contact possibility via the website </h3>
 <p>The website of the Freie Netze München e.V. contains information that enables a quick electronic contact to our enterprise, as well as direct communication with us, which also includes a general address of the so-called electronic mail (e-mail address). If a data subject contacts the controller by e-mail or via a contact form, the personal data transmitted by the data subject are automatically stored. Such personal data transmitted on a voluntary basis by a data subject to the data controller are stored for the purpose of processing or contacting the data subject. There is no transfer of this personal data to third parties.</p>
 
-<h4>6. Routine erasure and blocking of personal data</h4>
+<h3>6. Routine erasure and blocking of personal data</h3>
 <p>The data controller shall process and store the personal data of the data subject only for the period necessary to achieve the purpose of storage, or as far as this is granted by the European legislator or other legislators in laws or regulations to which the controller is subject to.</p>
 
 <p>If the storage purpose is not applicable, or if a storage period prescribed by the European legislator or another competent legislator expires, the personal data are routinely blocked or erased in accordance with legal requirements.</p>
 
-<h4>7. Rights of the data subject</h4>
+<h3>7. Rights of the data subject</h3>
 <ul style="list-style: none;">
 <li><h4>a) Right of confirmation</h4>
 <p>Each data subject shall have the right granted by the European legislator to obtain from the controller the confirmation as to whether or not personal data concerning him or her are being processed. If a data subject wishes to avail himself of this right of confirmation, he or she may, at any time, contact any employee of the controller.</p>
@@ -305,19 +305,19 @@ Mehr Informationen zum Datenschutz bei Cloudflare finden Sie auf <a class="adsim
 
 </li>
 </ul>
-<h4>8. Legal basis for the processing </h4>
+<h3>8. Legal basis for the processing </h3>
 <p>Art. 6(1) lit. a GDPR serves as the legal basis for processing operations for which we obtain consent for a specific processing purpose. If the processing of personal data is necessary for the performance of a contract to which the data subject is party, as is the case, for example, when processing operations are necessary for the supply of goods or to provide any other service, the processing is based on Article 6(1) lit. b GDPR. The same applies to such processing operations which are necessary for carrying out pre-contractual measures, for example in the case of inquiries concerning our products or services. Is our company subject to a legal obligation by which processing of personal data is required, such as for the fulfillment of tax obligations, the processing is based on Art. 6(1) lit. c GDPR.
 In rare cases, the processing of personal data may be necessary to protect the vital interests of the data subject or of another natural person. This would be the case, for example, if a visitor were injured in our company and his name, age, health insurance data or other vital information would have to be passed on to a doctor, hospital or other third party. Then the processing would be based on Art. 6(1) lit. d GDPR.
 Finally, processing operations could be based on Article 6(1) lit. f GDPR. This legal basis is used for processing operations which are not covered by any of the abovementioned legal grounds, if processing is necessary for the purposes of the legitimate interests pursued by our company or by a third party, except where such interests are overridden by the interests or fundamental rights and freedoms of the data subject which require protection of personal data. Such processing operations are particularly permissible because they have been specifically mentioned by the European legislator. He considered that a legitimate interest could be assumed if the data subject is a client of the controller (Recital 47 Sentence 2 GDPR).
 </p>
 
-<h4>9. The legitimate interests pursued by the controller or by a third party</h4>
+<h3>9. The legitimate interests pursued by the controller or by a third party</h3>
 <p>Where the processing of personal data is based on Article 6(1) lit. f GDPR our legitimate interest is to carry out our business in favor of the well-being of all our employees and the shareholders.</p>
 
-<h4>10. Period for which the personal data will be stored</h4>
+<h3>10. Period for which the personal data will be stored</h3>
 <p>The criteria used to determine the period of storage of personal data is the respective statutory retention period. After expiration of that period, the corresponding data is routinely deleted, as long as it is no longer necessary for the fulfillment of the contract or the initiation of a contract.</p>
 
-<h4>11. Provision of personal data as statutory or contractual requirement; Requirement necessary to enter into a contract; Obligation of the data subject to provide the personal data; possible consequences of failure to provide such data </h4>
+<h3>11. Provision of personal data as statutory or contractual requirement; Requirement necessary to enter into a contract; Obligation of the data subject to provide the personal data; possible consequences of failure to provide such data </h3>
 <p>We clarify that the provision of personal data is partly required by law (e.g. tax regulations) or can also result from contractual provisions (e.g. information on the contractual partner).
 
 Sometimes it may be necessary to conclude a contract that the data subject provides us with personal data, which must subsequently be processed by us. The data subject is, for example, obliged to provide us with personal data when our company signs a contract with him or her. The non-provision of the personal data would have the consequence that the contract with the data subject could not be concluded.
@@ -326,7 +326,7 @@ Before personal data is provided by the data subject, the data subject must cont
 
 </p>
 
-<h4>12. Existence of automated decision-making</h4>
+<h3>12. Existence of automated decision-making</h3>
 <p>As a responsible company, we do not use automatic decision-making or profiling.</p>
 
-<p>Developed by the specialists for <a href="https://willing-able.com/">LegalTech</a> at Willing & Able that also developed the system for <a href="https://abletocontract.com/">sign pdf online</a>. The legal texts contained in our privacy policy generator have been provided and published by <a href="https://dg-datenschutz.de/">Prof. Dr. h.c. Heiko Jonny Maniero</a> from the German Association for Data Protection and <a href="https://www.wbs-law.de/" rel="nofollow">Christian Solmecke</a> from WBS law.</p>
+<p>Developed by the specialists for LegalTech at Willing &amp; Able. The legal texts contained in our privacy policy generator have been provided and published by <a href="https://dg-datenschutz.de/">Prof. Dr. h.c. Heiko Jonny Maniero</a> from the German Association for Data Protection and <a href="https://www.wbs-law.de/" rel="nofollow">Christian Solmecke</a> from WBS law.</p>

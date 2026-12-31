@@ -4,6 +4,7 @@ title: 'Stellungnahme zur Wiedereinführung der anlasslosen Chatkontrolle durch 
 date: 2026-07-12 16:00:00 +0200
 categories: politik freifunk gesetzgebung
 author: Freifunk München / Freie Netze München e.V.
+description: "Der Verein Freie Netze München e.V. betreibt unter dem Namen Freifunk München eines der größten ehrenamtlich getragenen, gemeinnützigen WLAN-Netze in…"
 ---
 
 ## Vorbemerkung
@@ -12,7 +13,7 @@ Der Verein Freie Netze München e.V. betreibt unter dem Namen **Freifunk Münche
 
 Am **9. Juli 2026** hat das Europäische Parlament in einem umstrittenen Eilverfahren die Wiedereinführung der sogenannten „Chatkontrolle 1.0" beschlossen – jener Ausnahmeregelung (Verordnung (EU) 2021/1232), die es Anbietern von Kommunikations- und Hostingdiensten erlaubt, die Inhalte ihrer Nutzerinnen und Nutzer anlasslos und automatisiert zu durchsuchen. Wir nehmen hierzu Stellung.
 
-Bereits in unseren Stellungnahmen zur [Mindestspeicherung von IP-Adressen](/politik/freifunk/gesetzgebung/2025/11/10/stellungnahme-mindestspeicherung) (November 2025) und zum [Referentenentwurf zur IP-Adressspeicherung](/politik/freifunk/gesetzgebung/2026/02/11/weitere-stellungnahme) (Februar 2026) haben wir vor anlassloser Massenüberwachung gewarnt. Die Chatkontrolle folgt derselben verfehlten Logik – und geht noch einen Schritt weiter: Sie greift nicht nur auf Verkehrsdaten, sondern auf die **Inhalte vertraulicher Kommunikation** zu.
+Bereits in unseren Stellungnahmen zur [Mindestspeicherung von IP-Adressen]({% post_url 2025-11-10-stellungnahme-mindestspeicherung %}) (November 2025) und zum [Referentenentwurf zur IP-Adressspeicherung]({% post_url 2026-02-11-stellungnahme-referentenentwurf-ip-adressspeicherung %}) (Februar 2026) haben wir vor anlassloser Massenüberwachung gewarnt. Die Chatkontrolle folgt derselben verfehlten Logik – und geht noch einen Schritt weiter: Sie greift nicht nur auf Verkehrsdaten, sondern auf die **Inhalte vertraulicher Kommunikation** zu.
 
 ---
 

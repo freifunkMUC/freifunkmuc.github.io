@@ -1,0 +1,30 @@
+// ==========================================================================
+//  Mixins
+// ==========================================================================
+
+@mixin ff-visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+// A raised panel: card, banner, well. One definition so every surface in the
+// site ages together.
+@mixin ff-surface($bg: var(--ff-bg), $radius: var(--ff-radius-lg)) {
+  background: $bg;
+  border: 1px solid var(--ff-border);
+  border-radius: $radius;
+}
+
+@mixin ff-grid($min: 16rem, $gap: var(--ff-space-4)) {
+  display: grid;
+  gap: $gap;
+  grid-template-columns: repeat(auto-fit, minmax(min(#{$min}, 100%), 1fr));
+}

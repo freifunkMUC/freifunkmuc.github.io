@@ -4,9 +4,10 @@ title: "Parker ist da (experimentell): Wir suchen Tester für Knoten und Meshes"
 date: 2026-11-18 08:00:00 +0100
 categories: freifunkmuc firmware
 translations: [en, fr, es, ua]
+description: "Kurz gesagt: Wir testen eine neue Technik für unser Freifunk-Netz: Parker. Sie kommt von Freifunk Braunschweig. Die Firmware ist sehr experimentell. Wir…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 **Kurz gesagt:** Wir testen eine neue Technik für unser Freifunk-Netz: **Parker**. Sie kommt von Freifunk Braunschweig. Die Firmware ist **sehr experimentell**. Wir suchen jetzt **Tester**: für einzelne Knoten **und für ganze Meshes**. Ein Mesh sind mehrere Knoten, die sich über WLAN oder Kabel verbinden.
 
@@ -113,7 +114,7 @@ Der Knoten fragt den Konfigurationsdienst (wgkex-Broker, `broker.ffmuc.net`, Any
 
 ![Multi-Site: MUC01 und VIE01, Active/Standby](/assets/posts/2026-11-18-parker-multi-site.png)
 
-| | MUC01 | VIE01 |
+| Merkmal | MUC01 | VIE01 |
 |---|---|---|
 | Gateway | pgw01 | pgw03 |
 | Präfixe aus | `2001:678:ed0::/48` | `2001:678:e68::/48` |
@@ -129,7 +130,7 @@ Die Parker-Pakete sind im Review bei Gluon: [freifunk-gluon/community-packages#1
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Parker is here (experimental): we need testers for nodes and meshes
 
@@ -238,7 +239,7 @@ The node asks the config service (wgkex broker, `broker.ffmuc.net`, anycast). It
 
 ![Multi-site: MUC01 and VIE01, active/standby](/assets/posts/2026-11-18-parker-multi-site.png)
 
-| | MUC01 | VIE01 |
+| Merkmal | MUC01 | VIE01 |
 |---|---|---|
 | Gateway | pgw01 | pgw03 |
 | Prefixes from | `2001:678:ed0::/48` | `2001:678:e68::/48` |
@@ -254,7 +255,7 @@ The Parker packages are in review at Gluon: [freifunk-gluon/community-packages#1
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Parker est là (expérimental) : nous cherchons des testeurs pour nœuds et meshes
 
@@ -363,7 +364,7 @@ Le nœud interroge le service de configuration (broker wgkex, `broker.ffmuc.net`
 
 ![Multi-site : MUC01 et VIE01, actif/veille](/assets/posts/2026-11-18-parker-multi-site.png)
 
-| | MUC01 | VIE01 |
+| Merkmal | MUC01 | VIE01 |
 |---|---|---|
 | Passerelle | pgw01 | pgw03 |
 | Préfixes de | `2001:678:ed0::/48` | `2001:678:e68::/48` |
@@ -379,7 +380,7 @@ Les paquets Parker sont en revue chez Gluon : [freifunk-gluon/community-packages
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Parker ya está aquí (experimental): buscamos testers para nodos y meshes
 
@@ -488,7 +489,7 @@ El nodo consulta el servicio de configuración (broker wgkex, `broker.ffmuc.net`
 
 ![Multi-sitio: MUC01 y VIE01, activo/reserva](/assets/posts/2026-11-18-parker-multi-site.png)
 
-| | MUC01 | VIE01 |
+| Merkmal | MUC01 | VIE01 |
 |---|---|---|
 | Gateway | pgw01 | pgw03 |
 | Prefijos de | `2001:678:ed0::/48` | `2001:678:e68::/48` |
@@ -504,7 +505,7 @@ Los paquetes de Parker están en revisión en Gluon: [freifunk-gluon/community-p
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Parker вже тут (експериментально): шукаємо тестувальників для вузлів і mesh-мереж
 
@@ -613,7 +614,7 @@ Parker — спільна робота багатьох спільнот. **Дя
 
 ![Мультисайт: MUC01 і VIE01, активний/резервний](/assets/posts/2026-11-18-parker-multi-site.png)
 
-| | MUC01 | VIE01 |
+| Merkmal | MUC01 | VIE01 |
 |---|---|---|
 | Шлюз | pgw01 | pgw03 |
 | Префікси з | `2001:678:ed0::/48` | `2001:678:e68::/48` |

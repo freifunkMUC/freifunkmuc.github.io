@@ -3,6 +3,7 @@ layout: posts
 title: "Bitte Firmware aktualisieren auf v2018.1"
 date: 2019-03-28 08:00:00
 categories: freifunkmuc
+description: "im Moment arbeiten wir hart daran, die Infrastruktur auf einen modernen und automatisierten Stand zu bekommen. Außerdem haben wir den Plan die Hardware auf…"
 ---
 
 Hallo zusammen,

@@ -1,15 +1,12 @@
 ---
 layout: single
 title: Wiki
+permalink: /wiki/
+redirect_to: https://ffmuc.net/wiki/
 sitemap: false
+classes: wide
+description: "Das Wiki von Freifunk München mit Anleitungen, FAQ, Protokollen der Treffen und der Dokumentation zur Technik."
 ---
 
-<head>
-  <meta http-equiv='refresh' content='0; URL=https://ffmuc.net/wiki/'>
-</head>
-<script language="javascript" type="text/javascript">
-     <!--
-     window.setTimeout('window.open("https://ffmuc.net/wiki")',2000);
-     // -->
- </script>
-Unser Wiki findest du unter: https://ffmuc.net/wiki
+Unser Wiki liegt unter [ffmuc.net/wiki](https://ffmuc.net/wiki/). Falls dich
+dein Browser nicht automatisch weiterleitet, folge einfach dem Link.

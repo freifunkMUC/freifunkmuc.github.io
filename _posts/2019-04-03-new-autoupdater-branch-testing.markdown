@@ -3,6 +3,7 @@ layout: posts
 title: "Neuer Branch für autoupdater: testing"
 date: 2019-04-03 20:00:00
 categories: freifunkmuc
+description: "Wir richten einen 3. Branch für den autoupdater ein. In Zukunft wird es also stable, testing und experimental geben. Das hat folgendene Gründe:"
 ---
 
 Hallo zusammen,

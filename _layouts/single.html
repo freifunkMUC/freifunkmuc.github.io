@@ -1,0 +1,104 @@
+---
+layout: default
+---
+{%- comment -%}
+  Standard content page and news post.
+
+  Replaces the theme's `single` layout. What changed and why:
+
+  * The theme emits a `div#main[role=main]` while our `default` layout wrapped
+    another one around it: two main landmarks and a duplicate id on every
+    page. There is exactly one `<main>` here, and it is a real element rather
+    than a div with a role.
+  * The theme wraps the page footer in `<h4 class="page__meta-title">`, which
+    made every post jump from h1 straight to h4. It is a plain label now.
+  * The author sidebar is gone: `author_profile` is false everywhere, so it
+    only ever rendered an empty column that the stylesheet then had to hide.
+{%- endcomment -%}
+{%- assign locale = page.locale | default: site.locale -%}
+
+<main id="main">
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork"{% if page.locale %} lang="{{ page.locale }}"{% endif %}>
+    {%- if page.title %}<meta itemprop="headline" content="{{ page.title | replace: '|', '&#124;' | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
+    {%- if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
+    {%- if page.date %}<meta itemprop="datePublished" content="{{ page.date | date_to_xmlschema }}">{% endif %}
+    {%- if page.last_modified_at %}<meta itemprop="dateModified" content="{{ page.last_modified_at | date_to_xmlschema }}">{% endif %}
+
+    <div class="page__inner-wrap">
+      {%- if page.title %}
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>
+          {%- if page.description and page.show_description != false and page.date == nil %}
+            <p class="page__lead">{{ page.description }}</p>
+          {%- endif %}
+          {%- if page.date %}
+            <p class="page__meta">
+              <time datetime="{{ page.date | date_to_xmlschema }}" class="dt-published" itemprop="datePublished">
+                <i class="fas fa-calendar-day" aria-hidden="true"></i>
+                <span class="visually-hidden">Veröffentlicht am </span>{{ page.date | date: "%d.%m.%Y" }}
+              </time>
+              {%- if page.read_time and content %}
+                {%- assign words = content | strip_html | number_of_words -%}
+                <span class="page__meta-readtime">
+                  <i class="far fa-clock" aria-hidden="true"></i>
+                  {% if words < site.words_per_minute %}1{% else %}{{ words | divided_by: site.words_per_minute }}{% endif %}&nbsp;Min. Lesezeit
+                </span>
+              {%- endif %}
+            </p>
+          {%- endif %}
+        </header>
+      {%- endif %}
+
+      {%- if page.toc %}
+        <aside class="ff-keep sidebar__right">
+          <nav class="toc" aria-label="Inhalt dieser Seite">
+            <h2 class="nav__title">Inhalt</h2>
+            {% include toc.html sanitize=true html=content h_min=2 h_max=3 class="toc__menu" skip_no_ids=true %}
+          </nav>
+        </aside>
+      {%- endif %}
+
+      <div class="page__content e-content" itemprop="text">
+        {{ content }}
+      </div>
+
+      {%- comment -%}
+        When a post was edited after publication, say so and when. The date
+        comes from git, set by _plugins/post_modified.rb, and only counts a
+        commit that changed the text itself: a formatting or markup sweep
+        across every post would otherwise read as "all of them changed today"
+        and the line would stop meaning anything.
+      {%- endcomment -%}
+      {%- if page.date and page.last_modified_at %}
+        <p class="ff-revised">
+          <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">
+            Zuletzt geändert am {{ page.last_modified_at | date: "%d.%m.%Y" }}
+          </time>
+          <span class="ff-revised__note">
+            Veröffentlicht am {{ page.date | date: "%d.%m.%Y" }}.
+            Was sich geändert hat, steht in der
+            <a href="https://github.com/freifunkMUC/freifunkmuc.github.io/commits/main/{{ page.path }}" rel="noopener">Versionsgeschichte dieses Beitrags</a>.
+          </span>
+        </p>
+      {%- endif %}
+
+      {%- if page.categories.size > 0 or page.tags.size > 0 %}
+        <footer class="page__meta">
+          <h2 class="page__meta-label">Eingeordnet unter</h2>
+          {% include page__taxonomy.html locale=locale %}
+        </footer>
+      {%- endif %}
+
+      {%- if page.share %}{% include social-share.html locale=locale %}{% endif %}
+
+      {%- if page.collection == "posts" %}
+        {% include post-nav.html %}
+      {%- endif %}
+    </div>
+  </article>
+
+  {%- if page.id and page.related %}
+    {%- assign related = site.related_posts | default: site.posts -%}
+    {% include page__related.html locale=locale posts=related %}
+  {%- endif %}
+</main>

@@ -1,0 +1,46 @@
+{%- comment -%}
+  Freifunk groups that run on our infrastructure.
+
+  A table, because the useful comparison runs across three columns at once,
+  and because three of these groups have no website of their own and would
+  make a conspicuously empty card.
+
+  The organisational form is the point of the middle column: these are not
+  our branch offices. Some are registered associations in their own right.
+{%- endcomment -%}
+<table>
+  <caption>Gruppen, die über unsere Infrastruktur funken. Stand Dezember 2026.</caption>
+  <thead>
+    <tr>
+      <th scope="col">Gruppe</th>
+      <th scope="col">Gegend</th>
+      <th scope="col">Organisation</th>
+      <th scope="col">Kontakt</th>
+    </tr>
+  </thead>
+  <tbody>
+    {%- for c in site.data.communities %}
+      <tr>
+        <th scope="row">{{ c.name }}</th>
+        <td>{{ c.region }}</td>
+        <td>
+          {%- case c.org_type -%}
+            {%- when 'verein' -%}
+              Eigener Verein: {{ c.org }}
+            {%- when 'traeger' -%}
+              Initiative von {{ c.org }}
+            {%- else -%}
+              Ehrenamtliche vor Ort
+          {%- endcase -%}
+        </td>
+        <td>
+          {%- if c.url -%}
+            <a href="{{ c.url }}" rel="noopener">{{ c.url_label | default: "Website" }}<span class="visually-hidden"> von {{ c.name }}</span></a>
+          {%- else -%}
+            über unseren <a href="https://chat.ffmuc.net" rel="noopener">Chat</a>
+          {%- endif -%}
+        </td>
+      </tr>
+    {%- endfor %}
+  </tbody>
+</table>

@@ -3,6 +3,7 @@ layout: posts
 title: "Supportende von 8/64 Routern"
 date: 2023-12-08 14:00:00
 categories: freifunkmuc
+description: "Wie ihr vielleicht schon in unserem Chat mitbekommen habt, werden manche Geräte demnächst nicht mehr unterstützt. Unter anderem fallen diese Geräte durch…"
 ---
 
 Wie ihr vielleicht schon in unserem [Chat](https://chat.ffmuc.net) mitbekommen habt, werden manche Geräte demnächst

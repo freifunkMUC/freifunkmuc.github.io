@@ -1,0 +1,123 @@
+# Unterstützer / Sponsoren von Freifunk München
+#
+# Eine Zeile pro Organisation. Gerendert von _includes/supporters.html
+# auf /unterstuetzer/ und als Kurzleiste auf der Startseite.
+#
+# Felder
+#   name     Pflicht. Wird immer als Text ausgegeben, nicht nur als Logo –
+#            damit die Wand auch mit Screenreader und ohne Bilder funktioniert.
+#   url      Pflicht. Website der Organisation.
+#   logo     Pfad unter /assets/unterstuetzung/. Fehlt er, erscheint der Name
+#            als Schriftzug. Das ist kein Fehler, nur weniger hübsch.
+#   logo_dark  Optional: eigene Datei für dunklen Hintergrund. Ohne sie wird
+#            das Logo im Dunkelmodus auf eine weiße Fläche gesetzt.
+#   role     Optional, eine kurze Zeile: was die Organisation beisteuert
+#            ("Transit", "Peering", "Rechenzentrum", "Hardware", …).
+#            Bewusst leer gelassen – bitte vom Team ausfüllen, wir wollen
+#            hier nichts behaupten, was nicht abgestimmt ist.
+#   featured true, wenn der Eintrag in der Kurzleiste auf der Startseite
+#            erscheinen soll.
+#
+# Schreibweisen stammen von der jeweiligen Firmenseite und, wo vorhanden,
+# aus deren Presskit. Stand Dezember 2026. Bitte nicht "korrigieren": Gcore,
+# FLEXOPTIX, WIIT und meerfarbig schreiben sich genau so.
+#
+# Logos gegen die offiziellen Dateien geprüft (Dezember 2026):
+#   Arista      byte-identisch mit dem offiziellen Logo-Paket der Firma
+#   DE-CIX      byte-identisch mit der Datei aus DE-CIX' eigener Bildergalerie
+#               (dort liegt auch DE-CIX_brief_logo_guidelines.pdf)
+#   Xantaro     byte-identisch mit der aktuellen Datei ihrer Seite; das Logo
+#               ist von Januar 2023, wir haben also schon die neue Fassung
+#   EMC         byte-identisch mit der Datei ihrer Seite
+#   Gcore       gleiches Logo wie im Media-Kit, nur andere Optimierung
+#   PHILUNET    gleiches Logo wie auf ihrer Seite
+#   LWLcom      ERSETZT: wir hatten das alte Logo ("connecting you.", helles
+#               Grau auf grauem JPEG-Kasten). Jetzt der aktuelle Schriftzug.
+#   FLEXOPTIX   ERSETZT: PNG mit altem gefuelltem Kreis -> aktuelles SVG
+#   Inter.link  wir haben die quadratische Kachel, auf ihrer Seite laeuft ein
+#               liegender Schriftzug. Deren Datei holt die Farben aus dem
+#               Site-CSS und rendert allein fast unsichtbar: saubere Datei
+#               bei inter.link anfragen, statt Farben zu raten.
+#   Anexia, Cloudflare, meerfarbig, WIIT
+#               kein Presskit auffindbar, nicht gegengeprueft
+#
+# Reihenfolge: alphabetisch.
+
+- name: "Anexia Internetdienstleistungs GmbH"
+  short: "Anexia"
+  url: "https://www.anexia.com/"
+  logo: "/assets/unterstuetzung/anexia.jpg"
+  featured: true
+
+- name: "Arista Networks Inc"
+  short: "Arista Networks"
+  url: "https://www.arista.com/"
+  logo: "/assets/unterstuetzung/arista-logo-color-RGB.png"
+  featured: true
+
+- name: "Cloudflare Inc"
+  short: "Cloudflare"
+  url: "https://www.cloudflare.com/"
+  logo: "/assets/unterstuetzung/cf-logo.webp"
+  featured: true
+
+- name: "DE-CIX"
+  short: "DE-CIX"
+  url: "https://www.de-cix.net/"
+  logo: "/assets/unterstuetzung/decix_logo.svg"
+  featured: true
+
+- name: "EMC Home of Data GmbH"
+  short: "EMC Home of Data"
+  url: "https://www.emc-homeofdata.de/"
+  logo: "/assets/unterstuetzung/emc-logo.svg"
+  featured: true
+
+- name: "FLEXOPTIX GmbH"
+  short: "FLEXOPTIX"
+  url: "https://www.flexoptix.net/"
+  logo: "/assets/unterstuetzung/flexoptix.svg"
+
+- name: "Gcore"
+  short: "Gcore"
+  url: "https://gcore.com/"
+  logo: "/assets/unterstuetzung/gcore_logo.svg"
+  featured: true
+
+- name: "Inter.link GmbH"
+  short: "Inter.link"
+  # Inter.link veroeffentlicht den Schriftzug nur in Weiss, fuer dunkle
+  # Hintergruende. Auf unserer weissen Platte waere er unsichtbar, deshalb
+  # bekommt dieser eine Eintrag eine dunkle Platte in ihrem eigenen Violett.
+  # Faellt weg, sobald es von ihnen eine Positiv-Fassung gibt.
+  plate: "#3f245b"
+  url: "https://inter.link/"
+  logo: "/assets/unterstuetzung/interlink_logo.svg"
+  featured: true
+
+- name: "LWLcom GmbH"
+  short: "LWLcom"
+  url: "https://www.lwlcom.net/"
+  logo: "/assets/unterstuetzung/lwlcom.svg"
+
+- name: "meerfarbig GmbH & Co. KG"
+  short: "meerfarbig"
+  url: "https://meerfarbig.net/"
+  logo: "/assets/unterstuetzung/meerfarbig.jpeg"
+  featured: true
+
+- name: "PHILUNET GmbH"
+  short: "PHILUNET"
+  url: "https://philunet.de/"
+  logo: "/assets/unterstuetzung/philunet_logo.svg"
+
+- name: "WIIT"
+  short: "WIIT"
+  url: "https://www.wiit.cloud/"
+  logo: "/assets/unterstuetzung/wiit.png"
+
+- name: "Xantaro Deutschland GmbH"
+  short: "Xantaro"
+  url: "https://www.xantaro.net/"
+  logo: "/assets/unterstuetzung/xantaro_logo.svg"
+  featured: true

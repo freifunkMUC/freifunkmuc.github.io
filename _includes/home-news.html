@@ -1,0 +1,47 @@
+{%- comment -%}
+  Latest news, given the width: this is how the Verein communicates, so it
+  gets the wide column and the newest item gets its summary shown. Still a
+  dated list rather than a row of cards, because on a running network the
+  date carries as much information as the headline.
+
+  The narrow column holds the Mastodon feed. Short updates that never become
+  a blog post live there, so the two belong next to each other.
+{%- endcomment -%}
+<section class="ff-section" aria-labelledby="home-news-heading">
+  <h2 class="ff-section__title" id="home-news-heading">Neuigkeiten</h2>
+
+  <div class="ff-split">
+    <div class="ff-split__main">
+      {%- assign lead = site.posts.first -%}
+      {%- if lead -%}
+        <article class="ff-news-lead">
+          <time class="ff-news-lead__date" datetime="{{ lead.date | date: '%Y-%m-%d' }}">{{ lead.date | date: "%d.%m.%Y" }}</time>
+          <h3 class="ff-news-lead__title">
+            <a href="{{ lead.url | relative_url }}">{{ lead.title | escape }}</a>
+          </h3>
+          {%- if lead.description %}
+            <p class="ff-news-lead__text">{{ lead.description | strip_html | escape }}</p>
+          {%- endif %}
+          {% include post-translations.html post=lead style="short" %}
+        </article>
+      {%- endif -%}
+
+      <ul class="archive-posts archive-posts--lead">
+        {%- assign rest = site.posts | slice: 1, 6 -%}
+        {%- for post in rest -%}
+          <li class="archive-post">
+            <time class="archive-post__date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%d.%m.%Y" }}</time>
+            <a class="archive-post__link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+            {% include post-translations.html post=post style="short" %}
+          </li>
+        {%- endfor -%}
+      </ul>
+
+      <p><a href="{{ '/archiv/' | relative_url }}">Ältere Meldungen im Archiv</a> &middot; <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+    </div>
+
+    <div class="ff-split__aside">
+      {% include home-mastodon.html %}
+    </div>
+  </div>
+</section>

@@ -3,6 +3,7 @@ layout: posts
 title: "Notunterkunft in Wertingen: Internet läuft jetzt über Starlink"
 date: 2024-06-04 14:00:00
 categories: freifunkmuc
+description: "Weitere Infos finden Sie bei uns im Chat auf Twitter/X oder Mastodon"
 ---
 
 ![Internet über Starlink 1](/assets/posts/2024-06-04-Notunterkunft-Wertingen-Starlink1.jpg){: style="max-height:300px;"} | ![Internet über Starlink 2](/assets/posts/2024-06-04-Notunterkunft-Wertingen-Starlink2.jpg){: style="max-height:300px;"}

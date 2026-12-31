@@ -3,6 +3,7 @@ layout: posts
 title: "Firmware Rollout auf v2018.1 erfolgreich. Bitte manuell aktualisieren"
 date: 2019-03-29 15:00:00
 categories: freifunkmuc
+description: "Wie einige schon auf Twitter vorher und nachher sehen konnten, haben wir v2018.1 jetzt an ca. 1500 Knoten erfolgreich ausgerollt."
 ---
 
 Hallo zusammen,

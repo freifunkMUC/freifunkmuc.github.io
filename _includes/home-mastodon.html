@@ -1,0 +1,43 @@
+{%- comment -%}
+  Mastodon feed for @freifunkMUC@social.ffmuc.net.
+
+  Fetched in the browser, not embedded. social.ffmuc.net sends
+  `X-Frame-Options: DENY` and `frame-ancestors 'none'`, and the profile embed
+  endpoint is gone in current Mastodon, so an iframe is not an option.
+
+  The server's own API is read instead. It needs `connect-src
+  https://social.ffmuc.net` in the CSP, which is mirrored in `_config.yml` and
+  must also be set in ffmuc-salt-public.
+
+  Progressive enhancement: what ships in the HTML is the link to the profile.
+  If the fetch fails, or JavaScript is off, that link is all a reader sees and
+  nothing looks broken. The script never injects the API's HTML; it takes the
+  text out of it, so a compromised instance cannot inject markup here.
+{%- endcomment -%}
+<article class="ff-service ff-mastodon"
+         data-ff-mastodon
+         data-account="110219050821710120"
+         data-host="https://social.ffmuc.net"
+         data-limit="5">
+  <h3 class="ff-service__title">
+    <i class="fab fa-mastodon ff-service__icon" aria-hidden="true"></i>
+    Auf Mastodon
+  </h3>
+
+  <p class="ff-mastodon__intro">
+    Kurze Meldungen, die es nicht in einen Beitrag schaffen: Störungen,
+    Treffen, Bilder vom Dach.
+  </p>
+
+  {%- comment -%}
+    aria-live is deliberately absent: the list fills once on load, and
+    announcing six posts at that moment would talk over the page.
+  {%- endcomment -%}
+  <ol class="ff-toots" data-ff-toots hidden></ol>
+
+  <p class="ff-mastodon__status" data-ff-toots-status hidden></p>
+
+  <p class="ff-service__note">
+    <a href="https://social.ffmuc.net/@freifunkMUC" rel="me noopener">@freifunkMUC@social.ffmuc.net</a>
+  </p>
+</article>

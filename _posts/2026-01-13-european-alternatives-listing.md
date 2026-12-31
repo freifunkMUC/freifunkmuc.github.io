@@ -4,9 +4,10 @@ title: "FFMUC DNS jetzt bei European Alternatives gelistet"
 date: 2026-01-13 08:00:00 +0100
 categories: freifunk dns privacy
 translations: [en, fr, es, ua]
+description: "Unser DNS-Service ist nun offiziell bei European Alternatives gelistet!"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## FFMUC DNS jetzt bei European Alternatives gelistet
 
@@ -80,8 +81,8 @@ Die Listung bei European Alternatives hilft dabei:
 
 *iOS (Configuration Profiles):*
 - **Einfachste Methode**: Installiere ein Configuration Profile für globale DNS-Konfiguration:
-  - [DoH Profile](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmucdns-https.mobileconfig) (DNS over HTTPS)
-  - [DoT Profile](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmucdns-tls.mobileconfig) (DNS over TLS)
+  - [DoH Profile](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmuc-dns-default-https.mobileconfig) (DNS over HTTPS)
+  - [DoT Profile](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmuc-dns-default-tls.mobileconfig) (DNS over TLS)
 - **Alternative Apps**:
   - **DNSCloak** (DoH, Open Source)
   - **AdGuard DNS** (DoH, benutzerfreundlich)
@@ -108,7 +109,7 @@ Alle unsere Services werden durch Spenden finanziert. Wenn dir unser DNS-Service
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## FFMUC DNS now listed on European Alternatives
 
@@ -182,8 +183,8 @@ The listing on European Alternatives helps:
 
 *iOS (Configuration Profiles):*
 - **Easiest method**: Install a Configuration Profile for global DNS configuration:
-  - [DoH Profile](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmucdns-https.mobileconfig) (DNS over HTTPS)
-  - [DoT Profile](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmucdns-tls.mobileconfig) (DNS over TLS)
+  - [DoH Profile](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmuc-dns-default-https.mobileconfig) (DNS over HTTPS)
+  - [DoT Profile](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmuc-dns-default-tls.mobileconfig) (DNS over TLS)
 - **Alternative apps**:
   - **DNSCloak** (DoH, Open Source)
   - **AdGuard DNS** (DoH, user-friendly)
@@ -210,7 +211,7 @@ All our services are funded by donations. If you like our DNS service, we apprec
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Le DNS FFMUC maintenant répertorié sur European Alternatives
 
@@ -284,8 +285,8 @@ Le référencement sur European Alternatives aide à :
 
 *iOS (Profils de configuration) :*
 - **Méthode la plus simple** : Installez un profil de configuration pour une configuration DNS globale :
-  - [Profil DoH](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmucdns-https.mobileconfig) (DNS over HTTPS)
-  - [Profil DoT](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmucdns-tls.mobileconfig) (DNS over TLS)
+  - [Profil DoH](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmuc-dns-default-https.mobileconfig) (DNS over HTTPS)
+  - [Profil DoT](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmuc-dns-default-tls.mobileconfig) (DNS over TLS)
 - **Applications alternatives** :
   - **DNSCloak** (DoH, Open Source)
   - **AdGuard DNS** (DoH, convivial)
@@ -312,7 +313,7 @@ Tous nos services sont financés par des dons. Si vous appréciez notre service 
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## DNS FFMUC ahora listado en European Alternatives
 
@@ -386,8 +387,8 @@ La inclusión en European Alternatives ayuda a:
 
 *iOS (Perfiles de configuración):*
 - **Método más fácil**: Instala un perfil de configuración para configuración DNS global:
-  - [Perfil DoH](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmucdns-https.mobileconfig) (DNS over HTTPS)
-  - [Perfil DoT](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmucdns-tls.mobileconfig) (DNS over TLS)
+  - [Perfil DoH](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmuc-dns-default-https.mobileconfig) (DNS over HTTPS)
+  - [Perfil DoT](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmuc-dns-default-tls.mobileconfig) (DNS over TLS)
 - **Aplicaciones alternativas**:
   - **DNSCloak** (DoH, Open Source)
   - **AdGuard DNS** (DoH, fácil de usar)
@@ -414,7 +415,7 @@ Todos nuestros servicios se financian mediante donaciones. Si te gusta nuestro s
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## DNS FFMUC тепер у списку European Alternatives
 
@@ -488,8 +489,8 @@ Freifunk München уже багато років керує публічними
 
 *iOS (Профілі конфігурації):*
 - **Найпростіший метод**: Встановіть профіль конфігурації для глобального налаштування DNS:
-  - [DoH профіль](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmucdns-https.mobileconfig) (DNS over HTTPS)
-  - [DoT профіль](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmucdns-tls.mobileconfig) (DNS over TLS)
+  - [DoH профіль](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmuc-dns-default-https.mobileconfig) (DNS over HTTPS)
+  - [DoT профіль](https://github.com/paulmillr/encrypted-dns/blob/master/profiles/ffmuc-dns-default-tls.mobileconfig) (DNS over TLS)
 - **Альтернативні додатки**:
   - **DNSCloak** (DoH, Open Source)
   - **AdGuard DNS** (DoH, зручний)

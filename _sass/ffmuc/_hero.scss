@@ -1,0 +1,106 @@
+// ==========================================================================
+//  Hero
+//
+//  The old hero set white text straight on the banner photograph behind a
+//  45% black wash. Over the bright parts of that image the lede measured
+//  about 2.3:1, so it failed SC 1.4.3 outright. Here the text sits on the
+//  page's own background next to the image, which makes the contrast a
+//  property of the tokens rather than of whichever photo is in use.
+// ==========================================================================
+
+.ff-hero {
+  border-bottom: 1px solid var(--ff-border);
+}
+
+.ff-hero__inner {
+  // Below the breakpoint this is a plain stack. It used to be a grid at every
+  // width, with `grid-area: text` and `grid-area: media` set unconditionally
+  // while the areas themselves only existed above 56em. With no matching
+  // area to place them in, both items landed in the same cell and the
+  // photograph was painted straight over the opening paragraph on every
+  // phone. Named areas and the names that reference them now live together
+  // inside the one media query.
+  display: flex;
+  flex-direction: column;
+  gap: var(--ff-space-5);
+  padding-block: var(--ff-space-5) var(--ff-space-6);
+
+  @media (min-width: 56em) {
+    display: grid;
+    align-items: center;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    grid-template-areas: "text media";
+    column-gap: var(--ff-space-7);
+    padding-block: var(--ff-space-7);
+
+    .ff-hero__text {
+      grid-area: text;
+    }
+
+    .ff-hero__media {
+      grid-area: media;
+    }
+  }
+}
+
+.ff-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ff-space-3);
+
+  // One tap target per row on a narrow screen, rather than two buttons
+  // squeezed side by side.
+  @media (max-width: 26em) {
+    .btn {
+      flex: 1 1 100%;
+      justify-content: center;
+    }
+  }
+}
+
+.ff-hero__title {
+  margin-bottom: var(--ff-space-4);
+  font-size: clamp(1.75rem, 1.2rem + 1.9vw, 2.45rem);
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  max-width: 24ch;
+}
+
+.ff-hero__lede {
+  margin-bottom: var(--ff-space-5);
+  font-size: clamp(1.05rem, 1rem + 0.3vw, 1.22rem);
+  line-height: 1.5;
+  color: var(--ff-text-muted);
+  max-width: 46ch;
+}
+
+.ff-hero__media {
+  @media (max-width: 55.9375em) {
+    order: -1;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--ff-radius-lg);
+    aspect-ratio: 15 / 8;
+    object-fit: cover;
+  }
+}
+
+// --- Page header for interior pages --------------------------------------
+.ff-pagehead {
+  padding-block: var(--ff-space-6) var(--ff-space-4);
+  border-bottom: 1px solid var(--ff-border);
+  background: var(--ff-bg-subtle);
+}
+
+.ff-pagehead__title {
+  margin-bottom: var(--ff-space-2);
+}
+
+.ff-pagehead__lede {
+  color: var(--ff-text-muted);
+  max-width: var(--ff-measure);
+}

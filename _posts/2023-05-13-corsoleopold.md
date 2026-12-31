@@ -3,6 +3,7 @@ layout: posts
 title: "Besucht uns auf dem Corso Leopold am 13.-14.5.2023"
 date: 2023-05-13 10:00:00
 categories: meta
+description: "Wir freuen uns, euch mitteilen zu können, dass Freifunk München auf dem diesjährigen Corso Leopold am 13. und 14. Mai mit einem Stand vertreten sein wird! An…"
 ---
 
 Wir freuen uns, euch mitteilen zu können, dass Freifunk München auf dem diesjährigen Corso Leopold am 13. und 14. Mai mit einem Stand vertreten sein wird! An diesen beiden Tagen laden wir euch herzlich ein, uns zu besuchen und mehr über Freifunk zu erfahren.

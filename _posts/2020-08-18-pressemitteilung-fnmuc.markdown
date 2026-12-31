@@ -3,6 +3,7 @@ layout: posts
 title: "Pressemeldung Freie Netze München e.V. vom 18.08.2020"
 date: 2020-08-18 10:43:00
 categories: freifunkmuc
+description: "Der Verein Freie Netze München e.V. hat sich in seiner Mitgliederversammlung vergangenes Wochenende mit der Wahl eines neuen Vorstands stark aufgestellt."
 ---
 
 Der [Verein Freie Netze München e.V.](https://ffmuc.net/wiki/doku.php?id=ev:gruendung) hat sich in seiner Mitgliederversammlung vergangenes Wochenende mit der Wahl eines neuen Vorstands stark aufgestellt.

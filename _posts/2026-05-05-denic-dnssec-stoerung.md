@@ -4,9 +4,10 @@ title: "DENIC DNSSEC-Störung – .de-Domains nicht erreichbar"
 date: 2026-05-05 22:30:00 +0200
 categories: freifunk infrastruktur
 translations: [en, fr, es, ua]
+description: "Seit ca. 22:00 Uhr (MESZ) am 05.05.2026 besteht eine massive Störung bei der DENIC, dem deutschen Domain-Registrar. Dadurch sind alle DNSSEC-signierten…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## DENIC DNSSEC-Störung – .de-Domains nicht erreichbar
 
@@ -67,7 +68,7 @@ Sobald die Störung auf DENIC-Seite behoben ist, werden wir die DNSSEC-Validieru
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## DENIC DNSSEC Outage – .de Domains Unreachable
 
@@ -128,7 +129,7 @@ Once the issue on DENIC's side is resolved, we will re-enable DNSSEC validation.
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Panne DNSSEC chez DENIC – Domaines .de inaccessibles
 
@@ -189,7 +190,7 @@ Dès que le problème sera résolu du côté de DENIC, nous réactiverons la val
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## Fallo DNSSEC en DENIC – Dominios .de inaccesibles
 
@@ -250,7 +251,7 @@ En cuanto el problema se resuelva por parte de DENIC, reactivaremos la validaci�
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## Збій DNSSEC у DENIC – домени .de недоступні
 

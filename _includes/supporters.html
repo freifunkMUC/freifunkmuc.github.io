@@ -1,0 +1,50 @@
+{%- comment -%}
+  Logo wall for /unterstuetzer/ and the homepage strip.
+
+  Parameters
+    variant: "strip" for the compact homepage version, otherwise the full wall
+    limit:   maximum number of entries (strip uses `featured` entries)
+    heading_id: id of the heading this list belongs to
+
+  The organisation's name is always rendered as text next to the logo. A wall
+  of images alone tells a screen-reader user nothing, breaks when images are
+  blocked, and goes invisible in dark mode — which is what the old
+  heading-plus-image markup did. Partner artwork is mostly dark-on-transparent,
+  so in dark mode each logo sits on a light plate (see --ff-logo-plate).
+
+  An entry may set `plate:` to a colour. That is for a brand that publishes
+  its wordmark only in white, for dark backgrounds: on the default light
+  plate such a logo is invisible. Recolouring someone else's mark is not
+  ours to do, so the plate changes instead.
+{%- endcomment -%}
+
+{%- if include.variant == "strip" -%}
+  {%- assign entries = site.data.supporters | where: "featured", true -%}
+{%- else -%}
+  {%- assign entries = site.data.supporters -%}
+{%- endif -%}
+{%- if include.limit -%}
+  {%- assign entries = entries | slice: 0, include.limit -%}
+{%- endif -%}
+
+<div class="ff-supporters{% if include.variant == 'strip' %} ff-supporters--strip{% endif %}">
+  <ul class="ff-supporters__grid"{% if include.heading_id %} aria-labelledby="{{ include.heading_id }}"{% endif %}>
+    {%- for s in entries -%}
+      <li>
+        <a class="ff-supporter" href="{{ s.url }}" rel="noopener">
+          {%- if s.logo %}
+            <span class="ff-supporter__logo-wrap"{% if s.plate %} style="background: {{ s.plate }}"{% endif %}>
+              {%- comment -%}
+                alt="" on purpose: the name follows as text, so a description
+                here would make a screen reader read the organisation twice.
+              {%- endcomment -%}
+              <img class="ff-supporter__logo" src="{{ s.logo | relative_url }}" alt="" loading="lazy" decoding="async">
+            </span>
+          {%- endif %}
+          <span class="ff-supporter__name">{{ s.short | default: s.name }}</span>
+          {%- if s.role %}<span class="ff-supporter__role">{{ s.role }}</span>{% endif %}
+        </a>
+      </li>
+    {%- endfor -%}
+  </ul>
+</div>

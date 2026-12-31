@@ -3,6 +3,7 @@ layout: posts
 title: "Wartungsankündigung: Upgrade des Münchner Standorts am 09.03.2024"
 date: 2024-02-27 10:00:00
 categories: freifunkmuc
+description: "Wartungsankündigung für den 09. März 2024: Upgrade des Münchner Standorts"
 ---
 
 **Wartungsankündigung für den 09. März 2024: Upgrade des Münchner Standorts**

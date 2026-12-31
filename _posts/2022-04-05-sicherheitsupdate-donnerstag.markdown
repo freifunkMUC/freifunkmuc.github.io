@@ -3,6 +3,7 @@ layout: posts
 title: "Sicherheitsupdate am Donnerstag, den 05.05.2022"
 date: 2022-05-04 08:00:00
 categories: freifunkmuc
+description: "Am Donnerstag, den 05.05.2022 werden wir Updates für alle Knoten im Netzwerk ausrollen. In unserer Basis-Firmware Gluon wurde eine kritische Sicherheitslücke…"
 ---
 
 Am Donnerstag, den 05.05.2022 werden wir Updates für alle Knoten im Netzwerk ausrollen. In unserer Basis-Firmware Gluon wurde eine kritische Sicherheitslücke gefunden, die am Donnerstagabend zusammen mit dem Sicherheitsfix veröffentlicht wird.

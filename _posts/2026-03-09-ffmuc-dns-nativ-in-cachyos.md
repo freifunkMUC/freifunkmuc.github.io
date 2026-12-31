@@ -4,9 +4,10 @@ title: "Freifunk München DNS nativ in CachyOS verfügbar"
 date: 2026-03-09 12:00:00 +0100
 categories: freifunk dns community
 translations: [en, fr, es, ua]
+description: "Wir freuen uns, dass unser DNS-Resolver ab sofort nativ in CachyOS als DNS-Option verfügbar ist! CachyOS ist eine auf Performance optimierte…"
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 ## Freifunk München DNS jetzt nativ in CachyOS
 
@@ -57,7 +58,7 @@ Der Freifunk München DNS-Resolver steht allen offen — nicht nur Freifunk-Nutz
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
 ## Freifunk München DNS Now Natively Available in CachyOS
 
@@ -108,7 +109,7 @@ The Freifunk München DNS resolver is open to everyone — not just Freifunk use
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
 ## Le DNS Freifunk München désormais disponible nativement dans CachyOS
 
@@ -159,7 +160,7 @@ Le résolveur DNS Freifunk München est ouvert à tous — pas seulement aux uti
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
 ## DNS de Freifunk München ahora disponible nativamente en CachyOS
 
@@ -210,7 +211,7 @@ El resolver DNS de Freifunk München está abierto a todos — no solo a usuario
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
 ## DNS Freifunk München тепер нативно доступний у CachyOS
 

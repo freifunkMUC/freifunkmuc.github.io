@@ -3,6 +3,7 @@ layout: posts
 title: "Neue Stable Firmware v2016.0"
 date: 2016-08-05 21:56:00
 categories: freifunkmuc
+description: "Es ist endlich soweit, gerade eben wurde eine neue Version der FFMuc Software freigegeben v2016.0."
 ---
 
 Es ist endlich soweit, gerade eben wurde eine neue Version der FFMuc

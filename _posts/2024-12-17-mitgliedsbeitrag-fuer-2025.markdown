@@ -3,6 +3,7 @@ layout: posts
 title: "Erinnerung: Mitgliedsbeitrag für das Jahr 2025"
 date: 2024-12-17 12:00:00
 categories: freifunkmuc
+description: "wir möchten euch höflich daran erinnern, euren Mitgliedsbeitrag für das Jahr 2025 rechtzeitig zu überweisen. Bitte denkt daran, dies bis spätestens zum 31…"
 ---
 
 Hallo liebe Vereinsmitglieder,

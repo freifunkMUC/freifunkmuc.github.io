@@ -1,5 +1,4 @@
 {%- comment -%} Structured data: Organization and WebSite on every page. {%- endcomment -%}
-{%- assign sameas = site.author.links | where_exp: "l", "l.label != 'Chat'" -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -10,8 +9,17 @@
       "name": {{ site.name | jsonify }},
       "alternateName": {{ site.title | jsonify }},
       "url": {{ '/' | absolute_url | jsonify }},
-      "logo": {{ '/assets/favicon/android-chrome-512x512.png' | absolute_url | jsonify }},
-      "sameAs": [{% for l in sameas %}{{ l.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+      "logo": {{ '/assets/logos/ffmuc-mark.svg' | absolute_url | jsonify }},
+      "email": "presse@ffmuc.net",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Parkstraße 28",
+        "postalCode": "82131",
+        "addressLocality": "Gauting",
+        "addressCountry": "DE"
+      },
+      "areaServed": { "@type": "City", "name": "München" },
+      "sameAs": {{ site.social.links | jsonify }}
     },
     {
       "@type": "WebSite",
@@ -25,3 +33,24 @@
   ]
 }
 </script>
+
+{%- comment -%}
+  Pages that only forward somewhere else.
+
+  `redirect_to` in front matter puts the refresh in the real <head>, where it
+  belongs: these pages used to open a second <head> inside the body and then
+  try window.open() after two seconds. Browsers block the popup, the CSP
+  blocks the inline script, and the stray <head> is invalid HTML.
+
+  The delay is 0, not 3. A timed refresh a reader can notice is a WCAG 2.2.1
+  failure; an instant one behaves like a server redirect. The page still
+  carries a readable link for anyone the refresh does not move.
+
+  noindex, and canonical pointing at the destination, so the stub does not
+  compete with the page it forwards to.
+{%- endcomment -%}
+{%- if page.redirect_to -%}
+  <meta http-equiv="refresh" content="0; url={{ page.redirect_to }}">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="{{ page.redirect_to }}">
+{%- endif -%}
