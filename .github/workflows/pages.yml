@@ -19,10 +19,7 @@ name: Pages
 
 on:
   push:
-    # redesign/accessible-token-styles steht hier, weil www.freie-netze.org
-    # bewusst diesen Branch ausliefert, solange er getestet wird. Nach dem
-    # Merge faellt die Zeile weg und nur noch main veroeffentlicht.
-    branches: [main, redesign/accessible-token-styles]
+    branches: [main]
   workflow_dispatch:
     inputs:
       reason:
