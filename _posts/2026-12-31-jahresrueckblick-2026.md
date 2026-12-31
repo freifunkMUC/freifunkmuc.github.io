@@ -6,18 +6,16 @@ categories: freifunk community
 translations: [en, fr, es, ua]
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
-
-# Freifunk München - Jahresrückblick 2026
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
 Liebe Freifunkerinnen und Freifunker,
 
 dieses Jahr fing mit hängengebliebenen Routern an und endet damit, dass die meisten unserer Knoten auf einer neuen Technik laufen. Dazwischen gab es einiges an Meet und DNS zu tun, zwei Stellungnahmen und ein paar Spielereien mit Pings. All das passiert ehrenamtlich und wird durch Spenden und Mitgliedsbeiträge bezahlt.
 
-<div class="support-banner">
-  <h3 class="support-banner__title">❤️ Unterstütze freies Netz und freie Dienste!</h3>
-  <p class="support-banner__text">Server, Bandbreite und Hardware kosten Geld. Jede Spende hält Freifunk München frei, werbefrei und unabhängig.</p>
-  <div class="support-banner__actions">
+<div class="ff-banner">
+  <h2 class="ff-banner__title">❤️ Unterstütze freies Netz und freie Dienste!</h2>
+  <p class="ff-banner__text">Server, Bandbreite und Hardware kosten Geld. Jede Spende hält Freifunk München frei, werbefrei und unabhängig.</p>
+  <div class="ff-actions">
     <a class="btn btn--primary" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Jetzt spenden</a>
     <a class="btn btn--outline" href="https://mitglieder.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-users" aria-hidden="true"></i> Mitglied werden</a>
   </div>
@@ -102,18 +100,18 @@ Danke an alle, die einen Knoten betreiben, testen, spenden, Mitglied sind oder u
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
-# Freifunk Munich - Looking back at 2026
+## Freifunk Munich - Looking back at 2026
 
 Dear Freifunk friends,
 
 this year began with routers getting stuck and ends with most of our nodes running new technology. In between there was plenty to do on Meet and DNS, two public statements and some fun with pings. All of it is volunteer work, paid for by donations and membership fees.
 
-<div class="support-banner">
-  <h3 class="support-banner__title">❤️ Support a free network and free services!</h3>
-  <p class="support-banner__text">Servers, bandwidth and hardware cost money. Every donation keeps Freifunk Munich free, ad-free and independent.</p>
-  <div class="support-banner__actions">
+<div class="ff-banner">
+  <h2 class="ff-banner__title">❤️ Support a free network and free services!</h2>
+  <p class="ff-banner__text">Servers, bandwidth and hardware cost money. Every donation keeps Freifunk Munich free, ad-free and independent.</p>
+  <div class="ff-actions">
     <a class="btn btn--primary" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Donate now</a>
     <a class="btn btn--outline" href="https://mitglieder.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-users" aria-hidden="true"></i> Become a member</a>
   </div>
@@ -198,16 +196,16 @@ Thank you to everyone who runs a node, tests, donates, is a member or supports u
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
-# Freifunk Munich - Retour sur 2026
+## Freifunk Munich - Retour sur 2026
 
 L'année a commencé avec des routeurs bloqués et se termine avec la plupart de nos nœuds sur une nouvelle technique. Tout cela est fait par des bénévoles et payé par des dons et des cotisations.
 
-<div class="support-banner">
-  <h3 class="support-banner__title">❤️ Soutenez un réseau libre et des services libres !</h3>
-  <p class="support-banner__text">Chaque don garde Freifunk Munich gratuit, sans publicité et indépendant.</p>
-  <div class="support-banner__actions">
+<div class="ff-banner">
+  <h2 class="ff-banner__title">❤️ Soutenez un réseau libre et des services libres !</h2>
+  <p class="ff-banner__text">Chaque don garde Freifunk Munich gratuit, sans publicité et indépendant.</p>
+  <div class="ff-actions">
     <a class="btn btn--primary" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Faire un don</a>
     <a class="btn btn--outline" href="https://mitglieder.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-users" aria-hidden="true"></i> Devenir membre</a>
   </div>
@@ -229,16 +227,16 @@ Merci à toutes et à tous !
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
-# Freifunk Múnich - Resumen de 2026
+## Freifunk Múnich - Resumen de 2026
 
 El año empezó con routers atascados y termina con la mayoría de nuestros nodos usando una técnica nueva. Todo lo hacen voluntarios y se paga con donaciones y cuotas de socios.
 
-<div class="support-banner">
-  <h3 class="support-banner__title">❤️ ¡Apoya una red libre y servicios libres!</h3>
-  <p class="support-banner__text">Cada donación mantiene Freifunk Múnich gratuito, sin publicidad e independiente.</p>
-  <div class="support-banner__actions">
+<div class="ff-banner">
+  <h2 class="ff-banner__title">❤️ ¡Apoya una red libre y servicios libres!</h2>
+  <p class="ff-banner__text">Cada donación mantiene Freifunk Múnich gratuito, sin publicidad e independiente.</p>
+  <div class="ff-actions">
     <a class="btn btn--primary" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Donar ahora</a>
     <a class="btn btn--outline" href="https://mitglieder.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-users" aria-hidden="true"></i> Hacerse socio</a>
   </div>
@@ -260,16 +258,16 @@ Apóyanos: [spende.ffmuc.net](https://spende.ffmuc.net) · [mitglieder.ffmuc.net
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
-# Freifunk Мюнхен - підсумки 2026 року
+## Freifunk Мюнхен - підсумки 2026 року
 
 Рік почався з роутерів, що зависали, а закінчується тим, що більшість наших вузлів працює на новій технології. Усе це роблять волонтери, а оплачується з пожертв і членських внесків.
 
-<div class="support-banner">
-  <h3 class="support-banner__title">❤️ Підтримайте вільну мережу та вільні сервіси!</h3>
-  <p class="support-banner__text">Кожна пожертва допомагає Freifunk Мюнхен залишатися безкоштовним, без реклами та незалежним.</p>
-  <div class="support-banner__actions">
+<div class="ff-banner">
+  <h2 class="ff-banner__title">❤️ Підтримайте вільну мережу та вільні сервіси!</h2>
+  <p class="ff-banner__text">Кожна пожертва допомагає Freifunk Мюнхен залишатися безкоштовним, без реклами та незалежним.</p>
+  <div class="ff-actions">
     <a class="btn btn--primary" href="https://spende.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-heart" aria-hidden="true"></i> Пожертвувати</a>
     <a class="btn btn--outline" href="https://mitglieder.ffmuc.net" target="_blank" rel="noopener"><i class="fas fa-users" aria-hidden="true"></i> Стати членом</a>
   </div>
