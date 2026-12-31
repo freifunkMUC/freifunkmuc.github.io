@@ -10,16 +10,17 @@ Just copy the template below into a new post file. Replace the text in each colo
 ---
 layout: posts
 title: "Your German Title Here"
-date: 2026-01-XX 12:00:00
-categories: freifunkmuc
+description: "One or two German sentences for search engines."
+date: 2026-01-31
+categories: freifunk community
 translations: [en, fr, es, ua]
 ---
 
-<section data-lang="de" class="language-content active" markdown="1">
+<section data-lang="de" lang="de" class="language-content active" markdown="1">
 
-**German Title or Heading**
+Replace this with your German text. The title above is already the page heading.
 
-Replace this with your German text.
+## German section heading
 
 You can write normally:
 - Use bullet points
@@ -29,33 +30,33 @@ You can write normally:
 
 </section>
 
-<section data-lang="en" class="language-content" markdown="1">
+<section data-lang="en" lang="en" class="language-content" markdown="1">
 
-**English Title or Heading**
+## English title
 
 Replace this with your English translation.
 
 </section>
 
-<section data-lang="fr" class="language-content" markdown="1">
+<section data-lang="fr" lang="fr" class="language-content" markdown="1">
 
-**French Title or Heading**
+## French title
 
 Replace this with your French translation.
 
 </section>
 
-<section data-lang="es" class="language-content" markdown="1">
+<section data-lang="es" lang="es" class="language-content" markdown="1">
 
-**Spanish Title or Heading**
+## Spanish title
 
 Replace this with your Spanish translation.
 
 </section>
 
-<section data-lang="ua" class="language-content" markdown="1">
+<section data-lang="ua" lang="uk" class="language-content" markdown="1">
 
-**Ukrainian Title or Heading**
+## Ukrainian title
 
 Replace this with your Ukrainian translation.
 
@@ -64,21 +65,22 @@ Replace this with your Ukrainian translation.
 
 ## What Each Line Means (For Reference)
 
-- `{::options parse_block_html="true" /}` = Tells Jekyll "please render markdown below"
-- `data-lang="de"` = This block is German
+- `description` = Shown by search engines, without it the entry stays empty
+- `data-lang="de"` = This block is German, used by the language switcher
+- `lang="de"` = Tells screen readers which language to speak. Ukrainian is `lang="uk"`, but `data-lang="ua"`
+- `##` = Highest heading inside a post. Never use a single `#`, the title is the only one
 - `class="language-content active"` = Show this by default
 - `markdown="1"` = Render markdown inside this box
-- The language switcher in top-right handles the rest automatically
+- The language switcher at the top of the page handles the rest automatically
 
 ## That's All You Need to Know!
 
 - Just copy the template
 - Replace the 5 text sections with your translations
-- Save the file with format: `_posts/YYYY-MM-DD-your-title.markdown`
+- Save the file with format: `_posts/YYYY-MM-DD-your-title.md`
 - Done! No HTML knowledge required.
 
 The language switcher automatically:
 - Shows German by default
-- Detects user's browser language
 - Saves user's choice in their browser
-- Switches content when they click the dropdown
+- Switches content when they click a language button
