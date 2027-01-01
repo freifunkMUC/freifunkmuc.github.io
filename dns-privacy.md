@@ -67,7 +67,7 @@ The Freifunk München DNS resolvers follow a **data-minimization approach**:
 * No long-term storage of full query names linked to client IP addresses takes place.
 * The HTTPS front end (DNS over HTTPS) keeps technical access logs for legal and operational reasons. Client IP addresses in these logs are shortened (IPv4 to /24, IPv6 to /64).
 * For operational reasons (e.g. rate limiting, abuse protection), the resolvers maintain **temporary per-IP query counters**.
-* Each resolver server keeps the **last 100,000 queries and responses** (client IP address, queried name, type, time) **in memory** for troubleshooting and abuse protection. Older entries are overwritten; the buffer is not written to disk.
+* Each resolver server keeps the **most recent queries and responses** (client IP address, queried name, type, time) **in memory** for troubleshooting and abuse protection. Older entries are continuously overwritten; the buffer is not written to disk.
 * Only **aggregated statistics** (e.g. total query volume, error rates) are stored for service monitoring and capacity planning.
 
 ---
@@ -100,7 +100,7 @@ Any future filtering policies will be documented publicly.
 
 ### 8) DNSSEC
 
-DNSSEC validation is enabled: invalid or forged responses are rejected. Answers for OpenNIC names are not validated.
+If DNSSEC validation is enabled, invalid or forged responses are rejected to ensure integrity.
 
 ---
 
@@ -181,7 +181,7 @@ Die Freifunk München DNS-Resolver folgen einem **Datenminimierungsansatz**:
 * Es findet keine Langzeitspeicherung vollständiger Abfragenamen verknüpft mit Client-IP-Adressen statt.
 * Der HTTPS-Zugang (DNS over HTTPS) führt aus rechtlichen und betrieblichen Gründen technische Zugriffsprotokolle. Client-IP-Adressen werden darin gekürzt gespeichert (IPv4 auf /24, IPv6 auf /64).
 * Aus operativen Gründen (z.B. Ratenbegrenzung, Missbrauchsschutz) führen die Resolver **temporäre IP-basierte Abfragezähler**.
-* Jeder Resolver-Server hält die **letzten 100.000 Anfragen und Antworten** (Client-IP-Adresse, angefragter Name, Typ, Zeitpunkt) **im Arbeitsspeicher**, zur Fehlersuche und zum Missbrauchsschutz. Ältere Einträge werden überschrieben; der Puffer wird nicht auf die Festplatte geschrieben.
+* Jeder Resolver-Server hält die **jeweils letzten Anfragen und Antworten** (Client-IP-Adresse, angefragter Name, Typ, Zeitpunkt) **im Arbeitsspeicher**, zur Fehlersuche und zum Missbrauchsschutz. Ältere Einträge werden laufend überschrieben; der Puffer wird nicht auf die Festplatte geschrieben.
 * Nur **aggregierte Statistiken** (z.B. Gesamtabfragevolumen, Fehlerraten) werden für Service-Überwachung und Kapazitätsplanung gespeichert.
 
 ---
@@ -214,7 +214,7 @@ Zukünftige Filterrichtlinien werden öffentlich dokumentiert.
 
 ### 8) DNSSEC
 
-DNSSEC-Validierung ist aktiv: ungültige oder gefälschte Antworten werden abgelehnt. Antworten für OpenNIC-Namen werden nicht validiert.
+Wenn DNSSEC-Validierung aktiviert ist, werden ungültige oder gefälschte Antworten abgelehnt, um die Integrität sicherzustellen.
 
 ---
 
