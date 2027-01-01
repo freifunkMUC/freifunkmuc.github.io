@@ -67,6 +67,7 @@ The Freifunk München DNS resolvers follow a **data-minimization approach**:
 * No long-term storage of full query names linked to client IP addresses takes place.
 * The HTTPS front end (DNS over HTTPS) keeps technical access logs for legal and operational reasons. Client IP addresses in these logs are shortened (IPv4 to /24, IPv6 to /64).
 * For operational reasons (e.g. rate limiting, abuse protection), the resolvers maintain **temporary per-IP query counters**.
+* Each resolver server keeps the **last 100,000 queries and responses** (client IP address, queried name, type, time) **in memory** for troubleshooting and abuse protection. Older entries are overwritten; the buffer is not written to disk.
 * Only **aggregated statistics** (e.g. total query volume, error rates) are stored for service monitoring and capacity planning.
 
 ---
@@ -75,6 +76,7 @@ The Freifunk München DNS resolvers follow a **data-minimization approach**:
 
 * **Aggregate statistics:** retained as needed for operation and planning.
 * **Rate-limit counters:** retained only as long as required for technical enforcement.
+* **Query buffer in memory:** continuously overwritten, gone after a restart.
 * **Access logs of the HTTPS front end:** deleted after 14 days at the latest.
 * **Per-user historical DNS query logs:** not retained.
 
@@ -85,6 +87,7 @@ The Freifunk München DNS resolvers follow a **data-minimization approach**:
 * Freie Netze München e.V. does **not sell DNS query data**.
 * DNS data is not shared with third parties for tracking, advertising or profiling.
 * Queries are resolved directly against authoritative DNS servers on the Internet.
+* Exception: names under the **OpenNIC** top-level domains (for example `.geek`, `.libre`, `.oss`) are forwarded **unencrypted** to OpenNIC servers run by third parties. They see the queried name and the address of our server, not yours.
 
 ---
 
@@ -97,7 +100,7 @@ Any future filtering policies will be documented publicly.
 
 ### 8) DNSSEC
 
-If DNSSEC validation is enabled, invalid or forged responses are rejected to ensure integrity.
+DNSSEC validation is enabled: invalid or forged responses are rejected. Answers for OpenNIC names are not validated.
 
 ---
 
@@ -117,7 +120,7 @@ This statement will be updated whenever resolver operation or privacy practices 
 ### Short version
 
 **Freifunk München DNS / DoH / DoT / DoQ** is operated by **Freie Netze München e.V. on behalf of Freifunk München**.
-We support encrypted DNS, minimize logging, do not sell or share DNS data, and operate according to **RFC 8932**:
+We support encrypted DNS, minimize logging, do not sell DNS data or share it for tracking or advertising, and operate according to **RFC 8932**:
 [https://datatracker.ietf.org/doc/html/rfc8932](https://datatracker.ietf.org/doc/html/rfc8932)
 
 ---
@@ -178,6 +181,7 @@ Die Freifunk München DNS-Resolver folgen einem **Datenminimierungsansatz**:
 * Es findet keine Langzeitspeicherung vollständiger Abfragenamen verknüpft mit Client-IP-Adressen statt.
 * Der HTTPS-Zugang (DNS over HTTPS) führt aus rechtlichen und betrieblichen Gründen technische Zugriffsprotokolle. Client-IP-Adressen werden darin gekürzt gespeichert (IPv4 auf /24, IPv6 auf /64).
 * Aus operativen Gründen (z.B. Ratenbegrenzung, Missbrauchsschutz) führen die Resolver **temporäre IP-basierte Abfragezähler**.
+* Jeder Resolver-Server hält die **letzten 100.000 Anfragen und Antworten** (Client-IP-Adresse, angefragter Name, Typ, Zeitpunkt) **im Arbeitsspeicher**, zur Fehlersuche und zum Missbrauchsschutz. Ältere Einträge werden überschrieben; der Puffer wird nicht auf die Festplatte geschrieben.
 * Nur **aggregierte Statistiken** (z.B. Gesamtabfragevolumen, Fehlerraten) werden für Service-Überwachung und Kapazitätsplanung gespeichert.
 
 ---
@@ -186,6 +190,7 @@ Die Freifunk München DNS-Resolver folgen einem **Datenminimierungsansatz**:
 
 * **Aggregierte Statistiken:** nach Bedarf für Betrieb und Planung aufbewahrt.
 * **Ratenbegrenzungszähler:** nur so lange aufbewahrt, wie für die technische Durchsetzung erforderlich.
+* **Abfragepuffer im Arbeitsspeicher:** wird laufend überschrieben und ist nach einem Neustart leer.
 * **Zugriffsprotokolle des HTTPS-Zugangs:** werden spätestens nach 14 Tagen gelöscht.
 * **Benutzerspezifische historische DNS-Abfrage-Logs:** werden nicht aufbewahrt.
 
@@ -196,6 +201,7 @@ Die Freifunk München DNS-Resolver folgen einem **Datenminimierungsansatz**:
 * Freie Netze München e.V. **verkauft keine DNS-Abfragedaten**.
 * DNS-Daten werden nicht zu Tracking-, Werbe- oder Profilbildungszwecken an Dritte weitergegeben.
 * Abfragen werden direkt gegen autoritative DNS-Server im Internet aufgelöst.
+* Ausnahme: Namen unter den **OpenNIC**-Top-Level-Domains (zum Beispiel `.geek`, `.libre`, `.oss`) werden **unverschlüsselt** an OpenNIC-Server weitergeleitet, die Dritte betreiben. Diese sehen den angefragten Namen und die Adresse unseres Servers, nicht deine.
 
 ---
 
@@ -208,7 +214,7 @@ Zukünftige Filterrichtlinien werden öffentlich dokumentiert.
 
 ### 8) DNSSEC
 
-Wenn DNSSEC-Validierung aktiviert ist, werden ungültige oder gefälschte Antworten abgelehnt, um die Integrität sicherzustellen.
+DNSSEC-Validierung ist aktiv: ungültige oder gefälschte Antworten werden abgelehnt. Antworten für OpenNIC-Namen werden nicht validiert.
 
 ---
 
@@ -228,114 +234,7 @@ Diese Erklärung wird aktualisiert, wenn sich der Resolver-Betrieb oder die Date
 ### Kurzfassung
 
 **Freifunk München DNS / DoH / DoT / DoQ** wird von **Freie Netze München e.V. im Auftrag von Freifunk München** betrieben.
-Wir unterstützen verschlüsseltes DNS, minimieren Logging, verkaufen oder teilen keine DNS-Daten und arbeiten gemäß **RFC 8932**:
-[https://datatracker.ietf.org/doc/html/rfc8932](https://datatracker.ietf.org/doc/html/rfc8932)
-
----
-
-*(aligned with RFC 8932 – BCP 232)*
-
-**Service name:** Freifunk München Public DNS / DNS Privacy Resolver  
-**Operator:** **Freie Netze München e.V.**, operating the service on behalf of the **Freifunk München** community network  
-**Website:** [https://ffmuc.net](https://ffmuc.net)  
-**Service information:**
-
-* DNS: [https://ffmuc.net/wiki/doku.php?id=knb:dns](https://ffmuc.net/wiki/doku.php?id=knb:dns)
-* DoH / DoT / DoQ: [https://ffmuc.net/wiki/knb:dohdot](https://ffmuc.net/wiki/knb:dohdot)
-* Setup guide: [https://dns-setup.ffmuc.net](https://dns-setup.ffmuc.net)
-* **RFC 8932 – Recommendations for DNS Privacy Service Operators:**
-  [https://datatracker.ietf.org/doc/html/rfc8932](https://datatracker.ietf.org/doc/html/rfc8932)
-
----
-
-### 1) Scope
-
-This document describes how the public recursive DNS resolvers provided by Freie Netze München e.V. for the Freifunk München network are operated, including privacy, logging, and security practices.
-It follows the recommendations of **RFC 8932 – "Recommendations for DNS Privacy Service Operators (BCP 232)"**.
-
----
-
-### 2) Provided services
-
-The resolver infrastructure supports:
-
-* **Plain DNS** over UDP/TCP port 53
-* **DNS over HTTPS (DoH)**
-* **DNS over TLS (DoT)**
-* **DNS over QUIC (DoQ)**
-* **DNSCrypt** (port 8443)
-* **DNS64** (optional, encrypted only, `dns64.ffmuc.net`): synthesizes `64:ff9b::/96` AAAA records for IPv4-only names. Only useful in networks with a NAT64 gateway; all other endpoints return unmodified answers.
-
-Public endpoints and IP addresses are published on the Freifunk München wiki pages linked above.
-
----
-
-### 3) Transport security
-
-Users are encouraged to use encrypted DNS transports (DoH, DoT or DoQ).
-These protocols protect DNS traffic against passive monitoring and manipulation between client and resolver.
-
----
-
-### 4) Logging policy
-
-The Freifunk München DNS resolvers follow a **data-minimization approach**:
-
-* The service does **not retain identifiable per-user DNS query logs**.
-* No long-term storage of full query names linked to client IP addresses takes place.
-* The HTTPS front end (DNS over HTTPS) keeps technical access logs for legal and operational reasons. Client IP addresses in these logs are shortened (IPv4 to /24, IPv6 to /64).
-* For operational reasons (e.g. rate limiting, abuse protection), the resolvers maintain **temporary per-IP query counters**.
-* Only **aggregated statistics** (e.g. total query volume, error rates) are stored for service monitoring and capacity planning.
-
----
-
-### 5) Data retention
-
-* **Aggregate statistics:** retained as needed for operation and planning.
-* **Rate-limit counters:** retained only as long as required for technical enforcement.
-* **Access logs of the HTTPS front end:** deleted after 14 days at the latest.
-* **Per-user historical DNS query logs:** not retained.
-
----
-
-### 6) Data sharing
-
-* Freie Netze München e.V. does **not sell DNS query data**.
-* DNS data is not shared with third parties for tracking, advertising or profiling.
-* Queries are resolved directly against authoritative DNS servers on the Internet.
-
----
-
-### 7) Filtering and response integrity
-
-The resolver operates as a **general-purpose recursive DNS service** and does not perform content filtering or censorship by default.
-Any future filtering policies will be documented publicly.
-
----
-
-### 8) DNSSEC
-
-If DNSSEC validation is enabled, invalid or forged responses are rejected to ensure integrity.
-
----
-
-### 9) Abuse handling and legal obligations
-
-Freie Netze München e.V. handles abuse reports and lawful requests in accordance with German and EU law.
-Due to the minimal logging policy, the ability to provide historical user-specific DNS data is technically limited.
-
----
-
-### 10) Policy changes
-
-This statement will be updated whenever resolver operation or privacy practices change.
-
----
-
-### Short version
-
-**Freifunk München DNS / DoH / DoT / DoQ** is operated by **Freie Netze München e.V. on behalf of Freifunk München**.
-We support encrypted DNS, minimize logging, do not sell or share DNS data, and operate according to **RFC 8932**:
+Wir unterstützen verschlüsseltes DNS, minimieren Logging, verkaufen keine DNS-Daten, geben sie nicht zu Tracking- oder Werbezwecken weiter und arbeiten gemäß **RFC 8932**:
 [https://datatracker.ietf.org/doc/html/rfc8932](https://datatracker.ietf.org/doc/html/rfc8932)
 
 ---
