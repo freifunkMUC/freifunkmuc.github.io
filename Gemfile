@@ -31,7 +31,7 @@ gem "webrick", "~> 1.8"
 # requires bigdecimal, so without this the build dies on Ruby 3.4 with
 # "cannot load such file -- bigdecimal". On 3.3 it only warns, which is easy
 # to miss in build output.
-gem "bigdecimal", "~> 3.1"
+gem "bigdecimal", "~> 4.1"
 gem "base64", "~> 0.2"
 gem "csv", "~> 3.3"
 gem "logger", "~> 1.6"
