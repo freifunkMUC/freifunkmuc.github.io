@@ -28,8 +28,8 @@ author:
   email: "hilfe@ffmuc.net"
 
 # Social card image, used by the theme's seo.html for og:image / twitter:image.
-og_image: /assets/banner.jpg
-og_image_alt: "Blick über München mit dem Olympiaturm"
+og_image: /assets/hero.jpg
+og_image_alt: "Blick über die Dächer der Münchner Altstadt zur Frauenkirche"
 twitter:
   username: "freifunkMUC"
 
@@ -161,7 +161,7 @@ defaults:
       author_profile: false
       classes: wide
       header:
-        og_image: /assets/banner.jpg
+        og_image: /assets/hero.jpg
 
   - scope:
       path: "assets"
