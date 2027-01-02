@@ -75,6 +75,8 @@
 }
 
 .ff-hero__media {
+  margin: 0;
+
   @media (max-width: 55.9375em) {
     order: -1;
   }
@@ -86,6 +88,12 @@
     border-radius: var(--ff-radius-lg);
     aspect-ratio: 15 / 8;
     object-fit: cover;
+  }
+
+  figcaption {
+    margin-top: var(--ff-space-2);
+    color: var(--ff-text-muted);
+    font-size: 0.85rem;
   }
 }
 
